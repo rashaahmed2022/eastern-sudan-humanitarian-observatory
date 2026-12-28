@@ -1,6 +1,6 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2026-12-28T07:27:06Z  
+**Generated:** 2026-12-28T07:27:32Z  
 **Sources:** 13 of 13 feeds reachable  
 **Screened items:** 19 distinct feed items
 
