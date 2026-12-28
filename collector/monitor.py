@@ -141,7 +141,7 @@ def build_markdown(report: dict) -> str:
         f"**Sources:** {report['successful_sources']} of {report['source_count']} feeds reachable  ",
         f"**Screened items:** {report['unique_article_count']} distinct feed items",
         "",
-        "> **Automated preliminary monitoring report.** Items are drawn from public RSS feeds. Topic and geography labels are keyword-assisted discovery tags, not verified findings. Read and assess the original source before relying on a claim.",
+        "> **PRELIMINARY — REQUIRES ANALYST REVIEW.** This report is automatically generated from public RSS feeds. Headlines, geography and topic labels are discovery aids, not verified findings. Read the original source and check its date and context before relying on a claim.",
         "",
         "## Overview",
         "",
@@ -170,12 +170,14 @@ def build_markdown(report: dict) -> str:
             lines += [
                 f"### {item['title']}",
                 "",
+                f"**Editorial status:** Requires analyst review  ",
                 f"**Publisher:** {item['publisher']}  ",
                 f"**Published:** {date}  ",
                 f"**Geographic tags:** {geo}  ",
                 f"**Topic tags:** {topics}  ",
                 f"**Source:** {item['url']}",
                 "",
+                ("> " + item["excerpt"]) if item.get("excerpt") else "",
                 item["automated_note"],
                 ""
             ]
@@ -296,9 +298,14 @@ def main() -> int:
     current_articles_by_url = {a["url"]: a for a in current_articles}
     snapshot_articles = list(current_articles_by_url.values())
     snapshot_articles.sort(key=sort_key, reverse=True)
-    # Report is based on distinct items in this run, not the accumulated archive.
+    cutoff = now - timedelta(days=90)
+    report_articles = [
+        article for article in snapshot_articles
+        if not article.get("published_utc")
+        or datetime.fromisoformat(article["published_utc"].replace("Z", "+00:00")) >= cutoff
+    ]
     geography_counts, topic_counts_snapshot = Counter(), Counter()
-    for article in snapshot_articles:
+    for article in report_articles:
         geography_counts.update(article["geography"])
         topic_counts_snapshot.update(article["topics"])
     successful = sum(1 for row in results if row["status"] == "ok")
@@ -310,16 +317,16 @@ def main() -> int:
         "successful_sources": successful,
         "entries_scanned": total_entries,
         "keyword_matches": total_matches,
-        "unique_article_count": len(snapshot_articles),
+        "unique_article_count": len(report_articles),
         "geography": [{"name": k, "count": v} for k, v in geography_counts.most_common()],
         "topics": [{"name": k, "count": v} for k, v in topic_counts_snapshot.most_common()],
         "sources": [{"name": r["name"], "publisher": r["publisher"], "status": r["status"], "entries_checked": r["entries_checked"], "matches": r["keyword_matches"]} for r in results],
         "overview": (
             f"The {successful} reachable feeds returned {total_entries} entries in this snapshot. "
-            f"{len(snapshot_articles)} distinct items matched ESHO's Sudan and Eastern Africa relevance screen. "
+            f"{len(report_articles)} distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. "
             "These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people."
         ),
-        "items": snapshot_articles[:60]
+        "items": report_articles[:60]
     }
     STATUS.write_text(json.dumps({
         "last_checked_utc": now_iso,
@@ -328,7 +335,7 @@ def main() -> int:
         "successful_sources": successful,
         "entries_checked_in_feed_snapshots": total_entries,
         "keyword_matches_in_feed_snapshots": total_matches,
-        "unique_relevant_items_in_snapshot": len(snapshot_articles),
+        "unique_relevant_items_in_snapshot": len(report_articles),
         "new_unique_matches_since_previous_runs": total_new,
         "geography_tag_counts": dict(geography_counts),
         "humanitarian_topic_tag_counts": dict(topic_counts_snapshot),
