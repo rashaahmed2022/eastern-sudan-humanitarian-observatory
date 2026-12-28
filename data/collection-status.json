@@ -1,11 +1,11 @@
 {
-  "last_checked_utc": "2026-12-28T07:04:11Z",
+  "last_checked_utc": "2026-12-28T07:09:39Z",
   "collector": "public_rss_aggregate_monitor_v1",
-  "source_count": 3,
-  "successful_sources": 3,
-  "entries_checked_in_feed_snapshots": 52,
-  "keyword_matches_in_feed_snapshots": 11,
-  "new_unique_matches_since_previous_runs": 0,
+  "source_count": 13,
+  "successful_sources": 13,
+  "entries_checked_in_feed_snapshots": 152,
+  "keyword_matches_in_feed_snapshots": 70,
+  "new_unique_matches_since_previous_runs": 47,
   "review_status": "No candidate records are retained; human review of source material is required before adding any item to approved.json.",
   "sources": [
     {
@@ -31,6 +31,86 @@
       "entries_checked": 30,
       "keyword_matches": 11,
       "new_unique_matches": 0
+    },
+    {
+      "name": "FEWS NET — Sudan",
+      "feed_url": "https://fews.net/taxonomy/term/538/feed",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 10,
+      "new_unique_matches": 10
+    },
+    {
+      "name": "FEWS NET — Ethiopia",
+      "feed_url": "https://fews.net/taxonomy/term/534/feed",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 10,
+      "new_unique_matches": 8
+    },
+    {
+      "name": "FEWS NET — Horn of Africa",
+      "feed_url": "https://fews.net/taxonomy/term/616/feed",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 2,
+      "new_unique_matches": 2
+    },
+    {
+      "name": "MSF — Sudan",
+      "feed_url": "https://www.msf.org/rss/sudan",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 10,
+      "new_unique_matches": 10
+    },
+    {
+      "name": "MSF — Ethiopia",
+      "feed_url": "https://www.msf.org/rss/Ethiopia",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 9,
+      "new_unique_matches": 9
+    },
+    {
+      "name": "MSF — Eritrea",
+      "feed_url": "https://www.msf.org/rss/Eritrea",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 2,
+      "new_unique_matches": 2
+    },
+    {
+      "name": "MSF — Refugees, IDPs and people on the move",
+      "feed_url": "https://www.msf.org/rss/refugees-idps-and-people-move",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 5,
+      "new_unique_matches": 2
+    },
+    {
+      "name": "MSF — War and conflict",
+      "feed_url": "https://www.msf.org/rss/war-and-conflict",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 2,
+      "new_unique_matches": 0
+    },
+    {
+      "name": "MSF — Cholera",
+      "feed_url": "https://www.msf.org/rss/cholera",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 6,
+      "new_unique_matches": 3
+    },
+    {
+      "name": "MSF — Malnutrition",
+      "feed_url": "https://www.msf.org/rss/malnutrition",
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 3,
+      "new_unique_matches": 1
     }
   ]
 }
