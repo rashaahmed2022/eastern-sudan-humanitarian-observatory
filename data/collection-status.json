@@ -1,27 +1,25 @@
 {
-  "last_checked_utc": "2026-12-28T07:26:42Z",
+  "last_checked_utc": "2026-12-28T07:27:06Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 13,
   "successful_sources": 13,
   "entries_checked_in_feed_snapshots": 152,
   "keyword_matches_in_feed_snapshots": 59,
-  "unique_relevant_items_in_snapshot": 38,
+  "unique_relevant_items_in_snapshot": 19,
   "new_unique_matches_since_previous_runs": 0,
   "geography_tag_counts": {
     "Gedaref": 1,
-    "Sudan — other/unspecified": 22,
-    "Ethiopia": 15,
-    "Eritrea": 3
+    "Sudan — other/unspecified": 15,
+    "Ethiopia": 4,
+    "Eritrea": 1
   },
   "humanitarian_topic_tag_counts": {
-    "Displacement and mobility": 17,
-    "Health and epidemics": 15,
-    "Shelter and non-food items": 4,
-    "Food security and nutrition": 12,
-    "Livelihoods and markets": 7,
-    "WASH": 6,
-    "Humanitarian access and response": 1,
-    "Protection": 1
+    "Displacement and mobility": 8,
+    "Health and epidemics": 6,
+    "Shelter and non-food items": 2,
+    "Food security and nutrition": 7,
+    "Livelihoods and markets": 4,
+    "WASH": 3
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [

@@ -1,62 +1,55 @@
 {
   "title": "Eastern Sudan Humanitarian Monitor",
-  "generated_at_utc": "2026-12-28T07:26:42Z",
-  "reporting_window": "Latest available items in current public RSS feed snapshots",
+  "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+  "generated_at_utc": "2026-12-28T07:27:06Z",
+  "reporting_window": "Items published in the last 90 days, plus entries without a publication date",
   "source_count": 13,
   "successful_sources": 13,
   "entries_scanned": 152,
   "keyword_matches": 59,
-  "unique_article_count": 38,
+  "unique_article_count": 19,
   "geography": [
     {
       "name": "Sudan — other/unspecified",
-      "count": 22
-    },
-    {
-      "name": "Ethiopia",
       "count": 15
     },
     {
-      "name": "Eritrea",
-      "count": 3
+      "name": "Ethiopia",
+      "count": 4
     },
     {
       "name": "Gedaref",
+      "count": 1
+    },
+    {
+      "name": "Eritrea",
       "count": 1
     }
   ],
   "topics": [
     {
       "name": "Displacement and mobility",
-      "count": 17
-    },
-    {
-      "name": "Health and epidemics",
-      "count": 15
+      "count": 8
     },
     {
       "name": "Food security and nutrition",
-      "count": 12
-    },
-    {
-      "name": "Livelihoods and markets",
       "count": 7
     },
     {
-      "name": "WASH",
+      "name": "Health and epidemics",
       "count": 6
     },
     {
-      "name": "Shelter and non-food items",
+      "name": "Livelihoods and markets",
       "count": 4
     },
     {
-      "name": "Humanitarian access and response",
-      "count": 1
+      "name": "WASH",
+      "count": 3
     },
     {
-      "name": "Protection",
-      "count": 1
+      "name": "Shelter and non-food items",
+      "count": 2
     }
   ],
   "sources": [
@@ -152,7 +145,7 @@
       "matches": 3
     }
   ],
-  "overview": "The 13 reachable feeds returned 152 entries in this snapshot. 38 distinct items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
+  "overview": "The 13 reachable feeds returned 152 entries in this snapshot. 19 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
   "items": [
     {
       "id": "39f30394846bd6be",
@@ -174,7 +167,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "67a0507a516490af",
@@ -197,7 +190,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "b1166369baa0a219",
@@ -219,7 +212,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "73906b938b0db2ef",
@@ -243,7 +236,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "cef96800f3263552",
@@ -265,7 +258,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "8bd86f2c6588ac7c",
@@ -290,7 +283,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "2d57c7a5e7b3ce36",
@@ -312,7 +305,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "c25f651888b1415e",
@@ -334,7 +327,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "2db2656b9b2c4526",
@@ -359,7 +352,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Food security and nutrition, Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "6bee531e23e91ced",
@@ -382,7 +375,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "2f6539e997ca758d",
@@ -402,7 +395,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "05a90e408a45a84f",
@@ -425,7 +418,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "0805cc0f816ae4c1",
@@ -447,7 +440,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "881178be16c3e50c",
@@ -469,7 +462,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "3cd4e0e81f8faece",
@@ -491,7 +484,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "89be248f69cd1f32",
@@ -511,7 +504,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "5a880da032ee0fb4",
@@ -536,7 +529,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "f65fe17f22a8f70f",
@@ -559,7 +552,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     },
     {
       "id": "b350b3285e0985bc",
@@ -581,436 +574,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "76f21b67a0ed3871",
-      "title": "MSF teams scale up medical response as fighting resumes in Ethiopia",
-      "excerpt": "MSF teams are scaling up our response to an influx of war-wounded patients across northern Ethiopia as fighting resumes in Tigray.",
-      "published_raw": "Mon, 28 Sep 2026 15:52:08 +0000",
-      "published_utc": "2026-09-28T15:52:08Z",
-      "published_date": "2026-09-28",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/msf-teams-scale-medical-response-fighting-resumes-ethiopia",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "59f41c9c6fcd2eb9",
-      "title": "Conflict and poor rains to drive Emergency and risk of Famine during harvest",
-      "excerpt": "Conflict and poor rains to drive Emergency and risk of Famine during harvest Key Messages Emergency (IPC Phase 4) will remain widespread through the peak of the lean season (August-September) across much of Greater Darfur, Greater Kordofan, and Blue Nile driven by conflict, deteriorating economic conditions, rising food and fuel prices, and severe erosion of purchasing capacity. Some populations will face Catastrophe",
-      "published_raw": "Thu, 10 Sep 2026 18:35:01 +0000",
-      "published_utc": "2026-09-10T18:35:01Z",
-      "published_date": "2026-09-10",
-      "publisher": "FEWS NET",
-      "source_feed": "FEWS NET — Sudan",
-      "source_type": "Food security monitoring source",
-      "language": "English",
-      "url": "https://fews.net/east-africa/sudan/food-security-outlook-update/august-2026",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition",
-        "Shelter and non-food items",
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "580dc2bc66be0572",
-      "title": "Aid cuts force mass clinic closures across Sudan",
-      "excerpt": "As aid organisations pull out of Sudan, local clinics are left without the funds or medicines they need to provide people with lifesaving care.",
-      "published_raw": "Tue, 08 Sep 2026 08:19:17 +0000",
-      "published_utc": "2026-09-08T08:19:17Z",
-      "published_date": "2026-09-08",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Sudan",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/aid-cuts-force-mass-clinic-closures-across-sudan",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Health and epidemics"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "2962c45a5a670c75",
-      "title": "Sudan: Bringing water and healthcare to displaced people in South Kordofan",
-      "excerpt": "MSF teams began providing clean water and healthcare to displaced people in Abu Jubayhah, South Kordofan state, Sudan, in June 2026.",
-      "published_raw": "Tue, 01 Sep 2026 07:59:35 +0000",
-      "published_utc": "2026-09-01T07:59:35Z",
-      "published_date": "2026-09-01",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Sudan",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/sudan-bringing-water-and-healthcare-displaced-people-south-kordofan",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Health and epidemics",
-        "WASH"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "72b1e392a7e7ccf3",
-      "title": "Ethiopia: MSF launches new healthcare programme in Oromia region",
-      "excerpt": "MSF has begun a new general and specialist healthcare project for hard-to-reach communities in East Wollega and West Wollega zones in Ethiopia.",
-      "published_raw": "Thu, 20 Aug 2026 08:35:34 +0000",
-      "published_utc": "2026-08-20T08:35:34Z",
-      "published_date": "2026-08-20",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/ethiopia-msf-launches-new-healthcare-programme-oromia-region",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Health and epidemics"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "13990f1df992e9f7",
-      "title": "Sudanese cartoonists reflect on a war the world stopped watching",
-      "excerpt": "MSF collaborated with Khartoon Magazine to share stories of the war in Sudan through cartoons.",
-      "published_raw": "Wed, 05 Aug 2026 08:58:29 +0000",
-      "published_utc": "2026-08-05T08:58:29Z",
-      "published_date": "2026-08-05",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Sudan",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/sudanese-cartoonists-reflect-war-world-stopped-watching",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "ab17efa9b896b832",
-      "title": "Conflict and poor rainfall to drive Emergency and risk of Famine through January",
-      "excerpt": "Conflict and poor rainfall to drive Emergency and risk of Famine through January Key Messages Emergency (IPC Phase 4) outcomes are expected to remain widespread through September across North Darfur; parts of Central, South, and East Darfur; much of Greater Kordofan; and Blue Nile as the lean season reaches its August-September peak. Some populations are facing Catastrophe (IPC Phase 5) outcomes in Um Baru, Kernoi, a",
-      "published_raw": "Wed, 05 Aug 2026 02:41:37 +0000",
-      "published_utc": "2026-08-05T02:41:37Z",
-      "published_date": "2026-08-05",
-      "publisher": "FEWS NET",
-      "source_feed": "FEWS NET — Sudan",
-      "source_type": "Food security monitoring source",
-      "language": "English",
-      "url": "https://fews.net/east-africa/sudan/key-message-update/july-2026",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition",
-        "Livelihoods and markets",
-        "Humanitarian access and response"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Livelihoods and markets, Humanitarian access and response. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "526e429b83e5cc44",
-      "title": "No accountability for the killing of three MSF staff in Tigray",
-      "excerpt": "Five years after three of our MSF colleagues were brutally killed in central Tigray, Ethiopia, the Government of Ethiopia has shown no sign of concluding and sharing the outcomes of a credible and impartial investigation.",
-      "published_raw": "Wed, 24 Jun 2026 08:00:12 +0000",
-      "published_utc": "2026-06-24T08:00:12Z",
-      "published_date": "2026-06-24",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/no-accountability-killing-three-msf-staff-tigray",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "84e23e9b38f1d2b8",
-      "title": "Drought and displacement push millions to the brink in Somalia and Ethiopia",
-      "excerpt": "Millions of people face acute food insecurity and displacement due to a drought in Somalia and Ethiopia's Somali Region, after consecutive failed rainy seasons.",
-      "published_raw": "Mon, 11 May 2026 08:18:16 +0000",
-      "published_utc": "2026-05-11T08:18:16Z",
-      "published_date": "2026-05-11",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Malnutrition",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/drought-and-displacement-push-millions-brink-somalia-and-ethiopia",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "3dfd1a2b94484b0d",
-      "title": "Persistent Dryness and Mixed Prospects Ahead of the March–May Season",
-      "excerpt": "Persistent Dryness and Mixed Prospects Ahead of the March–May Season Figure CHIRPS cumulative rainfall, October 1 – December 31 including preliminary January and forecast data through February 15, 2026, Percent of 1991–2020 average Source: CHC/UCSB Key Messages The October–December 2025 short rains was characterized by extreme deficits across Somalia , eastern and southeastern Ethiopia , and eastern half of Kenya . T",
-      "published_raw": "Thu, 12 Feb 2026 20:24:18 +0000",
-      "published_utc": "2026-02-12T20:24:18Z",
-      "published_date": "2026-02-12",
-      "publisher": "FEWS NET",
-      "source_feed": "FEWS NET — Horn of Africa",
-      "source_type": "Food security monitoring source",
-      "language": "English",
-      "url": "https://fews.net/east-africa/seasonal-monitor/february-2026",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition",
-        "WASH",
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "6df26e480a6d7035",
-      "title": "MSF establishes a new project in Southwest Ethiopia Region",
-      "excerpt": "We have begun a new project in Southwest Ethiopia Region, Ethiopia, to strengthen disease outbreak response.",
-      "published_raw": "Thu, 12 Feb 2026 10:45:16 +0000",
-      "published_utc": "2026-02-12T10:45:16Z",
-      "published_date": "2026-02-12",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/msf-establishes-new-project-southwest-ethiopia-region",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Health and epidemics"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "7f896a46e68d923c",
-      "title": "People face extreme malnutrition in Sudan crisis",
-      "excerpt": "Our teams in Sudan are seeing high rates of malnutrition, including among people who have fled atrocities in El Fasher.",
-      "published_raw": "Tue, 11 Nov 2025 14:19:13 +0000",
-      "published_utc": "2025-11-11T14:19:13Z",
-      "published_date": "2025-11-11",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Malnutrition",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/people-face-extreme-malnutrition-sudan-crisis",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "6dcf7ecce0fa176b",
-      "title": "Ethiopia: Mental health care cannot wait in Tigray",
-      "excerpt": "Three years since the cessation of hostilities in Tigray, Ethiopia, people are living with the psychological impacts of trauma without widely available support.",
-      "published_raw": "Fri, 10 Oct 2025 11:44:44 +0000",
-      "published_utc": "2025-10-10T11:44:44Z",
-      "published_date": "2025-10-10",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/ethiopia-mental-health-care-cannot-wait-tigray",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Health and epidemics"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "6c36daf938f79a2a",
-      "title": "War fuels cholera outbreak across Sudan",
-      "excerpt": "An ongoing cholera outbreak in Sudan, fuelled by the ongoing war, is overwhelming treatment centres, with MSF teams seeing over 2,300 patients in the last week.",
-      "published_raw": "Thu, 14 Aug 2025 09:23:37 +0000",
-      "published_utc": "2025-08-14T09:23:37Z",
-      "published_date": "2025-08-14",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Cholera",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/war-fuels-cholera-outbreak-across-sudan",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Health and epidemics"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "76023ba9f2c20df1",
-      "title": "Aid cuts threaten refugee lives in Gambella, Ethiopia",
-      "excerpt": "Significant aid cuts in Ethiopia’s Gambella region are threatening refugee lives, as basic services like food distribution, healthcare, clean water, and disease prevention rapidly deteriorate.",
-      "published_raw": "Wed, 06 Aug 2025 08:23:13 +0000",
-      "published_utc": "2025-08-06T08:23:13Z",
-      "published_date": "2025-08-06",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/aid-cuts-threaten-refugee-lives-gambella-ethiopia",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Health and epidemics",
-        "WASH"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Health and epidemics, WASH. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "909554aa819ce002",
-      "title": "MSF releases findings of internal review into 2021 killing of staff in Tigray",
-      "excerpt": "Four years after the killing of our colleagues in Tigray, Ethiopia, we have released the findings of our internal review.",
-      "published_raw": "Tue, 15 Jul 2025 07:20:27 +0000",
-      "published_utc": "2025-07-15T07:20:27Z",
-      "published_date": "2025-07-15",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Ethiopia",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "acd0a859309ab2f4",
-      "title": "People affected by violence and cholera in South Sudan arrive exhausted in Ethiopia",
-      "excerpt": "Escalating violence and a widespread cholera outbreak are pushing communities to the brink on both sides of the South Sudan-Ethiopia border.",
-      "published_raw": "Mon, 31 Mar 2025 08:29:08 +0000",
-      "published_utc": "2025-03-31T08:29:08Z",
-      "published_date": "2025-03-31",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Cholera",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/people-affected-violence-and-cholera-south-sudan-arrive-exhausted-ethiopia",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Health and epidemics"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "a7f068fc3b8c0754",
-      "title": "Fighting stigma and providing mental health to Eritrean refugees",
-      "excerpt": "Every month, around 5,000 Eritreans flee their country. Half of them arrive in refugee camps in the Tigray and Afar regions of Ethiopia. Since 2015, MSF has provided health services in the area, with a focus on mental health and psychiatric care, to the population of Hitsats and Shimelba refugee camps, as well as to the host community.",
-      "published_raw": "Tue, 10 Jul 2018 14:33:48 +0000",
-      "published_utc": "2018-07-10T14:33:48Z",
-      "published_date": "2018-07-10",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Eritrea",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/fighting-stigma-and-providing-mental-health-eritrean-refugees",
-      "geography": [
-        "Ethiopia",
-        "Eritrea"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Health and epidemics",
-        "Shelter and non-food items"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for Displacement and mobility, Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
-    },
-    {
-      "id": "10c6ca604c9e677c",
-      "title": "Dying to Reach Europe: Insight into the desperate journeys Eritreans make to reach safety",
-      "excerpt": "\"It is vital that the EU, Member States and other governments provide channels to safety and protection for Eritreans, and indeed all people fleeing conflict and persecution,\" said Arjan Hehenkamp, MSF General Director.",
-      "published_raw": "Mon, 27 Feb 2017 13:22:39 +0000",
-      "published_utc": "2017-02-27T13:22:39Z",
-      "published_date": "2017-02-27",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Eritrea",
-      "source_type": "Humanitarian medical organisation",
-      "language": "English",
-      "url": "https://www.msf.org/dying-reach-europe-insight-desperate-journeys-eritreans-make-reach-safety",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Protection"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Displacement and mobility, Protection. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-28T07:26:42Z"
+      "collected_at_utc": "2026-12-28T07:27:06Z"
     }
   ]
 }
