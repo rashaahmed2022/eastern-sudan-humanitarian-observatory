@@ -1,14 +1,14 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2026-12-28T07:33:12Z  
-**Sources:** 20 of 25 feeds reachable  
-**Screened items:** 77 distinct feed items
+**Generated:** 2026-12-28T07:35:31Z  
+**Sources:** 21 of 25 feeds reachable  
+**Screened items:** 82 distinct feed items
 
 > **PRELIMINARY — REQUIRES ANALYST REVIEW.** This report is automatically generated from public RSS feeds. Headlines, geography and topic labels are discovery aids, not verified findings. Read the original source and check its date and context before relying on a claim.
 
 ## Overview
 
-The 20 reachable feeds returned 252 entries in this snapshot. 77 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
+The 21 reachable feeds returned 262 entries in this snapshot. 82 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
 
 ## What the monitored feeds are covering
 
@@ -17,16 +17,16 @@ The 20 reachable feeds returned 252 entries in this snapshot. 77 distinct recent
 - **Sudan — other/unspecified:** 59 item tags
 - **Ethiopia:** 28 item tags
 - **Gedaref:** 8 item tags
+- **Eritrea:** 7 item tags
 - **Red Sea:** 3 item tags
-- **Eritrea:** 2 item tags
 - **Kassala:** 1 item tags
 
 ### Humanitarian topics
 
 - **Displacement and mobility:** 17 item tags
 - **Food security and nutrition:** 17 item tags
+- **WASH:** 13 item tags
 - **Health and epidemics:** 13 item tags
-- **WASH:** 12 item tags
 - **Livelihoods and markets:** 12 item tags
 - **Education:** 8 item tags
 - **Shelter and non-food items:** 6 item tags
@@ -539,6 +539,66 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 > د. هشام عثمانمفكر وباحث سياسي سوداني ليست الساعة الخامسة والعشرون مجرد استعارة عن التأخر في التاريخ، وإنما هي تعبير عن تلك اللحظة التي تشرع فيها النخب السياسية في التفكير في استحقاقات كان ينبغي أن تستكمل التفكير فيها قبل أن تتطلع إلى صناعة مصائر الشعوب. ولعل البيان الختامي لاجتماع المكتب التنفيذي لتحالف صمود، المنعقد في أديس […] The post تحالف صمود: أطروحات الساعة الخامسة والعشرين appeared first on سودانايل . د. هشام
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
+### Eritrea Profile 19 December 2026
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Shabait — Eritrea Ministry of Information  
+**Published:** 2026-12-26  
+**Geographic tags:** Eritrea  
+**Topic tags:** Not classified  
+**Source:** https://shabait.com/2026/12/26/eritrea-profile-19-december-2026/
+
+> Eritrea Profile 19 December 2026 Eritrea Profile 19 December 2026
+Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Eritrea Alhaditha 26 December 2026
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Shabait — Eritrea Ministry of Information  
+**Published:** 2026-12-26  
+**Geographic tags:** Eritrea  
+**Topic tags:** Not classified  
+**Source:** https://shabait.com/2026/12/26/eritrea-alhaditha-26-december-2026/
+
+> Eritrea Alhaditha 26 December 2026 Eritrea Alhaditha 26 December 2026
+Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Above the Clouds: Asmara, Eritrea’s Sunlit Sky Island
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Shabait — Eritrea Ministry of Information  
+**Published:** 2026-12-25  
+**Geographic tags:** Eritrea  
+**Topic tags:** WASH  
+**Source:** https://shabait.com/2026/12/25/above-the-clouds-asmara-eritreas-sunlit-sky-island/
+
+> Eritrea is a nation intimately shaped by the water. Along its sweeping eastern border, more than a thousand kilometers of Red Sea coastline meet warm, crystalline waters, giving rise to the sun-drenched coral islands of the Dahlak Archipelago and historic port cities like Massawa. Yet far above the shoreline, perched over 2,300 meters into the […] Eritrea is a nation intimately shaped by the water. Along its sweeping
+Automated screening identified possible relevance to Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.
+
+### Eritrea Alhaditha 25 December 2026
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Shabait — Eritrea Ministry of Information  
+**Published:** 2026-12-25  
+**Geographic tags:** Eritrea  
+**Topic tags:** Not classified  
+**Source:** https://shabait.com/2026/12/25/eritrea-alhaditha-25-december-2026/
+
+> Eritrea Alhaditha 25 December 2026 Eritrea Alhaditha 25 December 2026
+Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Mass media training for members of Ministry of Defense
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Shabait — Eritrea Ministry of Information  
+**Published:** 2026-12-24  
+**Geographic tags:** Eritrea  
+**Topic tags:** Not classified  
+**Source:** https://shabait.com/2026/12/24/mass-media-training-for-members-of-ministry-of-defense/
+
+> Asmara, 24 December 2026 – As part of its efforts to enhance the overall capacity of its members, the Ministry of Defense has provided three months of training in mass media to 60 staff members, including 23 female members. The training, provided to members from various commands, departments and staff units of the Ministry of […] Asmara, 24 December 2026 – As part of its efforts to enhance the overall capacity of its
+Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
 ### War-torn Sudan launches polio vaccine drive in 12 states
 
 **Editorial status:** Requires analyst review  
@@ -695,66 +755,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 > Sudanhorizon – Agencies Turkish Foreign Minister Hakan Fidan announced on Sunday that the world had entered an unprecedented period of uncertainty, with global conflicts reaching their highest levels since the Second World War. He described the “Mecca Pact” defence agreement between Türkiye, Pakistan and Saudi Arabia as “a first in the modern history of the […] Sudanhorizon – Agencies Turkish Foreign Minister Hakan F
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Protection, Livelihoods and markets. This is a discovery label, not independent verification.
 
-### Youth and Sports Ministry Welcomes “Football for Peace and Hope” Initiative, Pledges Support
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-20  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/youth-and-sports-ministry-welcomes-football-for-peace-and-hope-initiative-pledges-support/
-
-> Khartoum – Sudanhorizon Federal Minister of Youth and Sports Ahmed Adam on Sunday welcomed the “Sudan 2030 – Football for Peace and Hope” initiative, launched by the Sudan Football Association on 18 December 2026. The initiative aims to submit a formal request to the Fédération Internationale de Football Association (FIFA) seeking an exceptional opportunity for […] Khartoum – Sudanhorizon Federal Minister of Youth an
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### Related-party Loans, Bad Debts Weigh on Global Bank’s Accounts
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Addis Fortune  
-**Published:** 2026-12-20  
-**Geographic tags:** Ethiopia  
-**Topic tags:** Not classified  
-**Source:** https://addisfortune.news/related-party-loans-bad-debts-weigh-on-global-banks-accounts
-
-> An advance interest payment amounting to nearly a billion Birr to fixed-term depositors has drawn a qualified audit opinion at Global Bank Ethiopia, formerly Debub...
-Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### Corporate Miner to Ship Gold to South Africa as Ore Grade Falls
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Addis Fortune  
-**Published:** 2026-12-20  
-**Geographic tags:** Ethiopia  
-**Topic tags:** Not classified  
-**Source:** https://addisfortune.news/corporate-miner-to-ship-gold-to-south-africa-as-ore-grade-falls
-
-> Akobo Minerals, one of Ethiopia’s few corporate miners, is preparing to export gold directly from its Segele underground mine in the Gambella Regional State. The...
-Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### The relocation of refugees puts pressure on essential services in Metche camp
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Médecins Sans Frontières  
-**Published:** 2026-12-18  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items  
-**Source:** https://www.msf.org/relocation-refugees-puts-pressure-essential-services-metche-camp
-
-> As thousands of Sudanese refugees continue to be transferred from Adré to Metché camp in eastern Chad, access to water, healthcare, and dignified living conditions remain a major challenge.
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Escalating violence in Sudan’s Blue Nile displaces thousands
-
-**Editorial status:** Requires analyst review  
-**Publisher:** United Nations News  
-**Published:** 2026-12-14  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Displacement and mobility  
-**Source:** https://news.un.org/feed/view/en/story/2026/12/1168997
-
-> Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
-
 
 ## Sources monitored
 
@@ -804,7 +804,7 @@ Automated screening identified possible relevance to Sudan — other/unspecified
   - Coverage note: Ethiopian and Horn of Africa developments; commentary is distinguished from straight news
 - **Addis Fortune** (English; Ethiopian business newspaper): reachable; 2 matching feed entries. [Publisher website](https://addisfortune.news/) · [RSS feed](https://addisfortune.news/feed/).
   - Coverage note: Ethiopia's business, markets and socio-economic reporting
-- **Shabait — Eritrea Ministry of Information** (English; Official Eritrean state media): unavailable at this check; 0 matching feed entries. [Publisher website](https://shabait.com/) · [RSS feed](https://shabait.com/feed/).
+- **Shabait — Eritrea Ministry of Information** (English; Official Eritrean state media): reachable; 5 matching feed entries. [Publisher website](https://shabait.com/) · [RSS feed](https://shabait.com/feed/).
   - Coverage note: Official government statements and state-published domestic news; not an independent source
 - **Asmarino Independent Media** (English / Tigrinya / multilingual; Eritrean diaspora media): reachable; 5 matching feed entries. [Publisher website](https://asmarino.com/eng) · [RSS feed](https://asmarino.com/?format=feed&type=rss).
   - Coverage note: Diaspora reporting, commentary and public debate; verify claims independently
@@ -816,4 +816,4 @@ ESHO does not automatically verify the claims in source items. The report preser
 
 ## Method
 
-This snapshot screened 252 entries across 25 configured public RSS feeds. 20 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.
+This snapshot screened 262 entries across 25 configured public RSS feeds. 21 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.
