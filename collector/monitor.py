@@ -246,7 +246,7 @@ def markdown_to_html(markdown_text: str) -> str:
             output.append("<p>" + inline(line) + "</p>")
     if in_list:
         output.append("</ul>")
-    return "\\n".join(output)
+    return "\n".join(output)
 
 def build_archive_html(report_markdown: str, report_day: str) -> str:
     body = markdown_to_html(report_markdown)
@@ -452,14 +452,14 @@ def main() -> int:
             "<content:encoded><![CDATA[" + html_content + "]]></content:encoded></item>"
         )
     feed = (
-        '<?xml version="1.0" encoding="UTF-8"?>\\n'
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>'
         '<title>Eastern Sudan Humanitarian Observatory — Reports</title>'
         '<link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/</link>'
         '<description>Daily full-content humanitarian monitoring reports. Preliminary; requires analyst review.</description>'
         '<language>en</language>' + "".join(rss_items) + '</channel></rss>'
     )
-    RSS_FEED.write_text(feed + "\\n", encoding="utf-8")
+    RSS_FEED.write_text(feed + "\n", encoding="utf-8")
     SEEN.write_text(json.dumps(sorted(set(prior_hashes) | seen_this_run)[-10000:], indent=2) + "\n", encoding="utf-8")
 
     print(f"ESHO report generated at {now_iso}")
