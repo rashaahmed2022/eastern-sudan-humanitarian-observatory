@@ -9,22 +9,26 @@ Independent multilingual monitoring and analysis of public humanitarian informat
 - Do not present rumours as facts or treat social media as representative of an entire community.
 - Exclude military/tactical intelligence, troop or equipment movements, sensitive border routes, precise locations of vulnerable people, and identifying details that could put people at risk.
 - Collection is not verification. Every public update requires explicit human approval.
-- Only records in `data/approved.json` are shown in the public Updates section. Never commit raw or pending source records to this public repository.
+- Only records in `data/approved.json` are displayed in the public Updates section. Do not commit unreviewed article excerpts or analyst notes to this public repository.
 - Do not add personal names, photos, biographies, private contact information or unrelated private-business information.
 
 ## What is automated now
 
-The hourly GitHub Actions workflow checks a small initial set of public RSS feeds, counts feed entries and keyword matches, and stores only aggregate run status plus irreversible URL hashes used for cross-run deduplication. It does **not** save titles, article text, URLs of individual items, rumours, or candidate records. The website shows these aggregate monitoring results.
+The hourly GitHub Actions workflow checks **13 public RSS feeds** from WHO/AFRO, UN News, FEWS NET and Médecins Sans Frontières. It records aggregate feed status, entries scanned, Sudan/Eastern Africa keyword matches, and preliminary geography/topic tag counts. It retains only irreversible hashes of item links for duplicate screening. It does **not** save individual article titles, excerpts or item URLs in this public repository.
 
-This is an initial monitoring heartbeat, **not yet a case-level analyst review queue**. A separate private review store and analyst interface are still needed before ESHO can retain candidate records for review. No AI translation or AI-generated analysis is performed by this workflow.
+A successful fetch or keyword match is a screening signal, not a verified humanitarian finding. Geography and topic tags are automated and can overlap or misclassify content.
+
+## Current implementation limits
+
+This is an automated monitoring and aggregate-classification stage, **not yet an article-level private analyst review queue**. A separate private repository and analyst interface are still required before ESHO can retain candidate article titles, dates, links and safe excerpts for review. The report generator and private queue have not yet been connected. No AI translation or AI-generated analysis is performed by this workflow.
 
 ## Website deployment
 
-GitHub Actions builds the public site from `index.html`, `assets/` and approved data, then deploys to GitHub Pages. The site is deliberately static and exposes only explicitly approved content.
+The public website is static and displays only explicitly approved content. Hourly RSS collection is a separate workflow from manual GitHub Pages publishing. The website has not been confirmed live on GitHub Pages until a Pages deployment run succeeds.
 
 ## Languages
 
-Arabic and English, with Amharic, Tigrinya and Afaan Oromo coverage when reliable public source material is available. Machine-assisted translation, when introduced, must be labelled and checked by a human.
+Arabic and English, with Amharic, Tigrinya and Afaan Oromo coverage when reliable public-source material is available. Machine-assisted translation, when introduced, must be labelled and checked by a human.
 
 ## Geography
 
