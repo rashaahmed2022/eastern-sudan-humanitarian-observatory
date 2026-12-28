@@ -108,13 +108,17 @@ def classify(text: str, mapping: dict) -> list[str]:
 
 def safe_item(item: dict) -> bool:
     text = (item.get("title", "") + " " + item.get("excerpt", "")).casefold()
+    excerpt = item.get("excerpt", "")
     if any(term in text for term in SENSITIVE):
         return False
-    if re.search(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", item.get("excerpt", ""), re.I):
+    if re.search(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", excerpt, re.I):
         return False
-    if re.search(r"(?:\+?\d[\d .()\-]{7,}\d)", item.get("excerpt", "")):
+    # Exclude explicitly labelled personal contact numbers, not ordinary
+    # humanitarian statistics such as displacement, caseload or funding totals.
+    if re.search(r"\b(tel|telephone|phone|mobile|whatsapp|contact)\b.{0,24}(?:\+?\d[\d .()\-]{7,}\d)", excerpt, re.I):
         return False
-    if re.search(r"\b\d{1,2}\.\d{3,}\s*[,/]\s*\d{1,3}\.\d{3,}\b", item.get("excerpt", "")):
+    # Screen coordinate-like strings from public excerpts.
+    if re.search(r"\b\d{1,2}\.\d{3,}\s*[,/]\s*\d{1,3}\.\d{3,}\b", excerpt):
         return False
     return True
 
@@ -183,6 +187,16 @@ def build_markdown(report: dict) -> str:
             ]
     else:
         lines += ["No Sudan / Eastern Africa-related items were found in the current feed snapshot.", ""]
+    lines += ["", "## Sources monitored", ""]
+    for source in report["sources"]:
+        state = "reachable" if source["status"] == "ok" else "unavailable at this check"
+        lines.append(
+            f"- **{source['publisher']}** ({source['language']}; {source['source_type']}): "
+            f"{state}; {source['matches']} matching feed entries. "
+            f"[Publisher website]({source['website_url']}) · [RSS feed]({source['feed_url']})."
+        )
+        if source.get("source_note"):
+            lines.append(f"  - Coverage note: {source['source_note']}")
     lines += [
         "## Interpretation and limitations",
         "",
@@ -222,7 +236,11 @@ def main() -> int:
     for source in sources:
         record = {
             "name": source["name"], "publisher": source.get("publisher", source["name"]),
-            "feed_url": source["feed_url"], "language": source.get("language", "unspecified"),
+            "feed_url": source["feed_url"],
+            "website_url": source.get("website_url", source["feed_url"]),
+            "language": source.get("language", "unspecified"),
+            "source_type": source.get("source_type") or source_type(source.get("publisher", source["name"])),
+            "source_note": source.get("source_note", ""),
             "status": "error", "entries_checked": 0, "keyword_matches": 0,
             "unsafe_items_skipped": 0
         }
@@ -270,7 +288,9 @@ def main() -> int:
                     "published_date": published_date,
                     "publisher": record["publisher"],
                     "source_feed": record["name"],
-                    "source_type": source_type(record["publisher"]),
+                    "source_type": record["source_type"],
+                    "source_note": record["source_note"],
+                    "source_website": record["website_url"],
                     "language": record["language"],
                     "url": url,
                     "geography": geography,
@@ -321,7 +341,13 @@ def main() -> int:
         "unique_article_count": len(report_articles),
         "geography": [{"name": k, "count": v} for k, v in geography_counts.most_common()],
         "topics": [{"name": k, "count": v} for k, v in topic_counts_snapshot.most_common()],
-        "sources": [{"name": r["name"], "publisher": r["publisher"], "status": r["status"], "entries_checked": r["entries_checked"], "matches": r["keyword_matches"]} for r in results],
+        "sources": [{
+            "name": r["name"], "publisher": r["publisher"], "website_url": r["website_url"],
+            "feed_url": r["feed_url"], "language": r["language"], "source_type": r["source_type"],
+            "source_note": r["source_note"], "status": r["status"],
+            "entries_checked": r["entries_checked"], "matches": r["keyword_matches"],
+            "unsafe_items_skipped": r["unsafe_items_skipped"]
+        } for r in results],
         "overview": (
             f"The {successful} reachable feeds returned {total_entries} entries in this snapshot. "
             f"{len(report_articles)} distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. "
