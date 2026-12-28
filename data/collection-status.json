@@ -1,26 +1,26 @@
 {
-  "last_checked_utc": "2026-12-28T07:23:41Z",
+  "last_checked_utc": "2026-12-28T07:26:42Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 13,
   "successful_sources": 13,
   "entries_checked_in_feed_snapshots": 152,
-  "keyword_matches_in_feed_snapshots": 67,
-  "unique_relevant_items_in_snapshot": 45,
+  "keyword_matches_in_feed_snapshots": 59,
+  "unique_relevant_items_in_snapshot": 38,
   "new_unique_matches_since_previous_runs": 0,
   "geography_tag_counts": {
     "Gedaref": 1,
-    "Sudan — other/unspecified": 30,
+    "Sudan — other/unspecified": 22,
     "Ethiopia": 15,
     "Eritrea": 3
   },
   "humanitarian_topic_tag_counts": {
-    "Displacement and mobility": 18,
-    "Food security and nutrition": 15,
-    "Humanitarian access and response": 4,
-    "Health and epidemics": 18,
-    "Shelter and non-food items": 5,
-    "Livelihoods and markets": 8,
-    "WASH": 7,
+    "Displacement and mobility": 17,
+    "Health and epidemics": 15,
+    "Shelter and non-food items": 4,
+    "Food security and nutrition": 12,
+    "Livelihoods and markets": 7,
+    "WASH": 6,
+    "Humanitarian access and response": 1,
     "Protection": 1
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
@@ -52,7 +52,7 @@
       "language": "English",
       "status": "ok",
       "entries_checked": 30,
-      "keyword_matches": 11,
+      "keyword_matches": 7,
       "unsafe_items_skipped": 0
     },
     {
@@ -122,7 +122,7 @@
       "language": "English",
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 5,
+      "keyword_matches": 4,
       "unsafe_items_skipped": 0
     },
     {
@@ -142,7 +142,7 @@
       "language": "English",
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 6,
+      "keyword_matches": 3,
       "unsafe_items_skipped": 0
     },
     {

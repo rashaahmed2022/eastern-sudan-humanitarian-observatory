@@ -1,33 +1,33 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2026-12-28T07:23:41Z  
+**Generated:** 2026-12-28T07:26:42Z  
 **Sources:** 13 of 13 feeds reachable  
-**Screened items:** 45 distinct feed items
+**Screened items:** 38 distinct feed items
 
 > **Automated preliminary monitoring report.** Items are drawn from public RSS feeds. Topic and geography labels are keyword-assisted discovery tags, not verified findings. Read and assess the original source before relying on a claim.
 
 ## Overview
 
-The 13 reachable feeds returned 152 entries in this snapshot. 45 distinct items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
+The 13 reachable feeds returned 152 entries in this snapshot. 38 distinct items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
 
 ## What the monitored feeds are covering
 
 ### Geographic references
 
-- **Sudan — other/unspecified:** 30 item tags
+- **Sudan — other/unspecified:** 22 item tags
 - **Ethiopia:** 15 item tags
 - **Eritrea:** 3 item tags
 - **Gedaref:** 1 item tags
 
 ### Humanitarian topics
 
-- **Displacement and mobility:** 18 item tags
-- **Health and epidemics:** 18 item tags
-- **Food security and nutrition:** 15 item tags
-- **Livelihoods and markets:** 8 item tags
-- **WASH:** 7 item tags
-- **Shelter and non-food items:** 5 item tags
-- **Humanitarian access and response:** 4 item tags
+- **Displacement and mobility:** 17 item tags
+- **Health and epidemics:** 15 item tags
+- **Food security and nutrition:** 12 item tags
+- **Livelihoods and markets:** 7 item tags
+- **WASH:** 6 item tags
+- **Shelter and non-food items:** 4 item tags
+- **Humanitarian access and response:** 1 item tags
 - **Protection:** 1 item tags
 
 ## Recent source items
@@ -41,16 +41,6 @@ The 13 reachable feeds returned 152 entries in this snapshot. 45 distinct items 
 **Source:** https://news.un.org/feed/view/en/story/2026/12/1169076
 
 Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
-
-### ‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan
-
-**Publisher:** United Nations News  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Food security and nutrition, Humanitarian access and response  
-**Source:** https://news.un.org/feed/view/en/story/2026/12/1169072
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Humanitarian access and response. This is a discovery label, not independent verification.
 
 ### War-torn Sudan launches polio vaccine drive in 12 states
 
@@ -71,16 +61,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 **Source:** https://news.un.org/feed/view/en/story/2026/12/1169061
 
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
-
-### Famine projected in three areas of South Sudan by March
-
-**Publisher:** United Nations News  
-**Published:** 2026-12-21  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Food security and nutrition, Humanitarian access and response  
-**Source:** https://news.un.org/feed/view/en/story/2026/12/1169040
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Humanitarian access and response. This is a discovery label, not independent verification.
 
 ### Security Council LIVE: Drones, displacement and a widening war in Sudan
 
@@ -112,16 +92,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.
 
-### South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches
-
-**Publisher:** United Nations News  
-**Published:** 2026-12-17  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Humanitarian access and response  
-**Source:** https://news.un.org/feed/view/en/story/2026/12/1169023
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.
-
 ### Escalating violence in Sudan’s Blue Nile displaces thousands
 
 **Publisher:** United Nations News  
@@ -141,16 +111,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 **Source:** https://www.msf.org/humanitarian-needs-soar-fighting-escalates-blue-nile-state
 
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
-
-### South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties
-
-**Publisher:** United Nations News  
-**Published:** 2026-12-10  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Food security and nutrition, Livelihoods and markets  
-**Source:** https://news.un.org/feed/view/en/story/2026/12/1168980
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.
 
 ### Meher harvest temporarily improves household food access, but needs remain high
 
@@ -221,16 +181,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 **Source:** https://www.msf.org/sudan-routine-immunisation-must-be-restored-darfur
 
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.
-
-### South Sudan: Funding cuts leave 150,000 displaced people at risk of diseases in Bentiu and Malakal
-
-**Publisher:** Médecins Sans Frontières  
-**Published:** 2026-11-04  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items  
-**Source:** https://www.msf.org/south-sudan-funding-cuts-leave-150000-displaced-people-risk-diseases-bentiu-and-malakal
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.
 
 ### People killed and 150 injured in Sudanese Armed Forces strike on Nyala
 
@@ -392,16 +342,6 @@ Automated screening identified possible relevance to Ethiopia, with topic signal
 
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.
 
-### Cholera crisis in South Sudan is a symptom of deeper failures
-
-**Publisher:** Médecins Sans Frontières  
-**Published:** 2025-10-28  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Health and epidemics  
-**Source:** https://www.msf.org/cholera-crisis-south-sudan-symptom-deeper-failures
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.
-
 ### Ethiopia: Mental health care cannot wait in Tigray
 
 **Publisher:** Médecins Sans Frontières  
@@ -442,25 +382,15 @@ Automated screening identified possible relevance to Ethiopia, with topic signal
 
 Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
-### The first 72 hours of a cholera outbreak
-
-**Publisher:** Médecins Sans Frontières  
-**Published:** 2025-04-23  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Health and epidemics  
-**Source:** https://www.msf.org/first-72-hours-cholera-outbreak
-
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.
-
 ### People affected by violence and cholera in South Sudan arrive exhausted in Ethiopia
 
 **Publisher:** Médecins Sans Frontières  
 **Published:** 2025-03-31  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
+**Geographic tags:** Ethiopia  
 **Topic tags:** Health and epidemics  
 **Source:** https://www.msf.org/people-affected-violence-and-cholera-south-sudan-arrive-exhausted-ethiopia
 
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.
+Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.
 
 ### Fighting stigma and providing mental health to Eritrean refugees
 
