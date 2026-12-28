@@ -1,0 +1,14 @@
+[
+  {
+    "name": "WHO/AFRO Emergencies and Outbreaks",
+    "feed_url": "https://www.afro.who.int/rss/emergencies.xml"
+  },
+  {
+    "name": "WHO/AFRO Featured News",
+    "feed_url": "https://www.afro.who.int/rss/featured-news.xml"
+  },
+  {
+    "name": "UN News — Africa",
+    "feed_url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"
+  }
+]
