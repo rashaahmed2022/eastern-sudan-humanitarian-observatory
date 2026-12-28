@@ -211,6 +211,58 @@ def build_markdown(report: dict) -> str:
     ]
     return "\n".join(lines)
 
+def markdown_to_html(markdown_text: str) -> str:
+    def inline(text: str) -> str:
+        value = html.escape(text)
+        value = re.sub(r"\[([^\]]+)\]\((https?://[^\s)]+)\)",
+                       r'<a href="\2" target="_blank" rel="noopener noreferrer">\1</a>', value)
+        value = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", value)
+        return value
+
+    output = []
+    in_list = False
+    for raw in markdown_text.splitlines():
+        line = raw.strip()
+        if line.startswith("- "):
+            if not in_list:
+                output.append("<ul>")
+                in_list = True
+            output.append("<li>" + inline(line[2:]) + "</li>")
+            continue
+        if in_list:
+            output.append("</ul>")
+            in_list = False
+        if not line:
+            continue
+        if line.startswith("### "):
+            output.append("<h3>" + inline(line[4:]) + "</h3>")
+        elif line.startswith("## "):
+            output.append("<h2>" + inline(line[3:]) + "</h2>")
+        elif line.startswith("# "):
+            output.append("<h1>" + inline(line[2:]) + "</h1>")
+        elif line.startswith("> "):
+            output.append("<blockquote><p>" + inline(line[2:]) + "</p></blockquote>")
+        else:
+            output.append("<p>" + inline(line) + "</p>")
+    if in_list:
+        output.append("</ul>")
+    return "\\n".join(output)
+
+def build_archive_html(report_markdown: str, report_day: str) -> str:
+    body = markdown_to_html(report_markdown)
+    return (
+        "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
+        "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        "<title>ESHO Humanitarian Monitoring Report — " + html.escape(report_day) + "</title>"
+        "<style>body{font:16px/1.75 system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#20343a}"
+        "h1,h2,h3{line-height:1.25}a{color:#176b67}blockquote{border-left:3px solid #d4a85d;padding-left:16px;color:#596b70}"
+        "li{margin:5px 0}.status{background:#fff3dc;padding:12px 16px;font-weight:700;color:#795323}</style>"
+        "</head><body><p class='status'>PRELIMINARY — REQUIRES ANALYST REVIEW</p>"
+        + body +
+        "<hr><p>Eastern Sudan Humanitarian Observatory · <a href='https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/'>ESHO homepage</a></p>"
+        "</body></html>"
+    )
+
 def main() -> int:
     now = datetime.now(timezone.utc).replace(microsecond=0)
     now_iso = now.isoformat().replace("+00:00", "Z")
@@ -376,27 +428,35 @@ def main() -> int:
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     (ARCHIVE_DIR / f"{now.date().isoformat()}.md").write_text(build_markdown(report), encoding="utf-8")
 
-    # RSS 2.0 syndication feed: one dated ESHO report per day, kept for 30 days.
+    # Create a reader-friendly daily HTML page and a full-content RSS feed for Substack import.
+    report_html_path = ARCHIVE_DIR / f"{now.date().isoformat()}.html"
+    report_html_path.write_text(build_archive_html(build_markdown(report), now.date().isoformat()), encoding="utf-8")
     rss_items = []
     for path in sorted(ARCHIVE_DIR.glob("*.md"), reverse=True)[:30]:
         day = path.stem
+        report_markdown = path.read_text(encoding="utf-8")
+        archive_html = ARCHIVE_DIR / f"{day}.html"
+        if not archive_html.exists():
+            archive_html.write_text(build_archive_html(report_markdown, day), encoding="utf-8")
         pub_date = datetime.fromisoformat(day).replace(tzinfo=timezone.utc).strftime("%a, %d %b %Y 00:00:00 GMT")
         title = f"ESHO Humanitarian Monitoring Report — {day}"
-        link = "https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/#reports"
+        link = f"https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/reports/archive/{day}.html"
         summary = "Automatically generated public-source report. PRELIMINARY — REQUIRES ANALYST REVIEW."
+        html_content = build_archive_html(report_markdown, day).replace("]]>", "]]]]><![CDATA[>")
         rss_items.append(
             "<item><title>" + html.escape(title) + "</title>"
-            "<link>" + link + "</link>"
+            "<link>" + html.escape(link) + "</link>"
             "<guid isPermaLink='false'>esho-report-" + day + "</guid>"
             "<pubDate>" + pub_date + "</pubDate>"
-            "<description>" + html.escape(summary) + "</description></item>"
+            "<description>" + html.escape(summary) + "</description>"
+            "<content:encoded><![CDATA[" + html_content + "]]></content:encoded></item>"
         )
     feed = (
         '<?xml version="1.0" encoding="UTF-8"?>\\n'
-        '<rss version="2.0"><channel>'
+        '<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>'
         '<title>Eastern Sudan Humanitarian Observatory — Reports</title>'
         '<link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/</link>'
-        '<description>Daily automated humanitarian monitoring reports. Preliminary; requires analyst review.</description>'
+        '<description>Daily full-content humanitarian monitoring reports. Preliminary; requires analyst review.</description>'
         '<language>en</language>' + "".join(rss_items) + '</channel></rss>'
     )
     RSS_FEED.write_text(feed + "\\n", encoding="utf-8")
