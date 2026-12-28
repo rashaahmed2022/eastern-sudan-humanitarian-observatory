@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Eastern Sudan Humanitarian Observatory — Reports</title><link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/</link><description>Daily full-content humanitarian monitoring reports. Preliminary; requires analyst review.</description><language>en</language><item><title>ESHO Humanitarian Monitoring Report — 2026-12-28</title><link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/reports/archive/2026-12-28.html</link><guid isPermaLink='false'>esho-report-2026-12-28</guid><pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate><description>Automatically generated public-source report. PRELIMINARY — REQUIRES ANALYST REVIEW.</description><content:encoded><![CDATA[<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ESHO Humanitarian Monitoring Report — 2026-12-28</title><style>body{font:16px/1.75 system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#20343a}h1,h2,h3{line-height:1.25}a{color:#176b67}blockquote{border-left:3px solid #d4a85d;padding-left:16px;color:#596b70}li{margin:5px 0}.status{background:#fff3dc;padding:12px 16px;font-weight:700;color:#795323}</style></head><body><p class='status'>PRELIMINARY — REQUIRES ANALYST REVIEW</p><h1>Eastern Sudan Humanitarian Monitor</h1>
-<p><strong>Generated:</strong> 2026-12-28T07:35:31Z</p>
+<p><strong>Generated:</strong> 2026-12-28T07:39:18Z</p>
 <p><strong>Sources:</strong> 21 of 25 feeds reachable</p>
 <p><strong>Screened items:</strong> 82 distinct feed items</p>
 <blockquote><p><strong>PRELIMINARY — REQUIRES ANALYST REVIEW.</strong> This report is automatically generated from public RSS feeds. Headlines, geography and topic labels are discovery aids, not verified findings. Read the original source and check its date and context before relying on a claim.</p></blockquote>
@@ -19,14 +19,14 @@
 <h3>Humanitarian topics</h3>
 <ul>
 <li><strong>Displacement and mobility:</strong> 17 item tags</li>
-<li><strong>Food security and nutrition:</strong> 17 item tags</li>
+<li><strong>Food security and nutrition:</strong> 16 item tags</li>
 <li><strong>WASH:</strong> 13 item tags</li>
 <li><strong>Health and epidemics:</strong> 13 item tags</li>
-<li><strong>Livelihoods and markets:</strong> 12 item tags</li>
+<li><strong>Livelihoods and markets:</strong> 11 item tags</li>
 <li><strong>Education:</strong> 8 item tags</li>
-<li><strong>Shelter and non-food items:</strong> 6 item tags</li>
-<li><strong>Protection:</strong> 3 item tags</li>
+<li><strong>Shelter and non-food items:</strong> 7 item tags</li>
 <li><strong>Humanitarian access and response:</strong> 2 item tags</li>
+<li><strong>Protection:</strong> 2 item tags</li>
 </ul>
 <h2>Recent source items</h2>
 <h3>الاتحاد الافريقي يدعو السودان واثيوبيا للحوار من أجل معالجة “الشواغل الأمنية”</h3>
@@ -488,6 +488,24 @@
 <p><strong>Source:</strong> https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people</p>
 <blockquote><p>In Nyala, Sudan, a drone attack hit a market and football field on 19 December, killing at least 43 people and wounding more than 150.</p></blockquote>
 <p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.</p>
+<h3>Sudan’s Banking Sector Reconstruction Fund: An Opportunity to Rebuild or a Gateway to Comprehensive Reform?</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> Sudan Horizon</p>
+<p><strong>Published:</strong> 2026-12-21</p>
+<p><strong>Geographic tags:</strong> Sudan — other/unspecified</p>
+<p><strong>Topic tags:</strong> Shelter and non-food items</p>
+<p><strong>Source:</strong> https://sudanhorizon.com/sudans-banking-sector-reconstruction-fund-an-opportunity-to-rebuild-or-a-gateway-to-comprehensive-reform/</p>
+<blockquote><p>By Dr Marwa Fouad Qabbani In light of the profound economic repercussions of the war in Sudan, and the extensive damage inflicted on the banking sector, affecting branches, headquarters, assets, technological systems and infrastructure, there is an urgent need to adopt innovative financing and institutional mechanisms to help restore the banking system’s capacity to […] By Dr Marwa Fouad Qabbani In light of the profo</p></blockquote>
+<p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.</p>
+<h3>People’s Diplomacy… Africa’s Shield</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> Sudan Horizon</p>
+<p><strong>Published:</strong> 2026-12-21</p>
+<p><strong>Geographic tags:</strong> Sudan — other/unspecified</p>
+<p><strong>Topic tags:</strong> Not classified</p>
+<p><strong>Source:</strong> https://sudanhorizon.com/peoples-diplomacy-africas-shield/</p>
+<blockquote><p>By Adel Al-Rifai Abu Al-Hassan The significance of the demonstration organised by the Sudanese community in London, in coordination with East African communities, outside the British Government’s headquarters went beyond expressing opposition to the nomination of Lana Nusseibeh for the post of Secretary-General of the United Nations. It laid the first building block for […] By Adel Al-Rifai Abu Al-Hassan The signific</p></blockquote>
+<p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.</p>
 <h3>When Will Jibril Leave the Finance Ministry… and When Will Sudan Leave the Transitional Period Behind?</h3>
 <p><strong>Editorial status:</strong> Requires analyst review</p>
 <p><strong>Publisher:</strong> Sudan Horizon</p>
@@ -551,24 +569,6 @@
 <p><strong>Source:</strong> https://sudanhorizon.com/khartoum-water-authority-chief-confirms-readiness-to-address-water-network-breakages/</p>
 <blockquote><p>Khartoum – Sudanhorizon Mohamed Ahmed Awad, Director-General of the Khartoum State Water Authority, has affirmed the authority’s full readiness to deal with water pipe bursts and breakages that may occur as a result of increased pressure on the network during winter. Water consumption rates tend to decline during this period, requiring intensified monitoring and maintenance […] Khartoum – Sudanhorizon Mohamed Ahmed A</p></blockquote>
 <p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for WASH, Shelter and non-food items. This is a discovery label, not independent verification.</p>
-<h3>Directives Issued to Address Poultry Industry Crisis, Allow Imports of Maize and Feed Inputs</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> Sudan Horizon</p>
-<p><strong>Published:</strong> 2026-12-20</p>
-<p><strong>Geographic tags:</strong> Sudan — other/unspecified</p>
-<p><strong>Topic tags:</strong> Food security and nutrition, Livelihoods and markets</p>
-<p><strong>Source:</strong> https://sudanhorizon.com/directives-issued-to-address-poultry-industry-crisis-allow-imports-of-maize-and-feed-inputs/</p>
-<blockquote><p>Khartoum – Sudanhorizon Federal Minister of Animal Resources and Fisheries Ahmed Al-Tijani Al-Mansouri has directed the adoption of urgent executive measures to address the challenges facing Sudan’s poultry industry, reduce production costs and ensure stable supplies of poultry meat and eggs. He warned that more farms could cease production and producers’ capital could be further […] Khartoum – Sudanhorizon Federal M</p></blockquote>
-<p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.</p>
-<h3>Turkish Foreign Minister: Region Enters Era of Regional Ownership, Mecca Pact Marks Historic Milestone</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> Sudan Horizon</p>
-<p><strong>Published:</strong> 2026-12-20</p>
-<p><strong>Geographic tags:</strong> Sudan — other/unspecified</p>
-<p><strong>Topic tags:</strong> Food security and nutrition, Protection, Livelihoods and markets</p>
-<p><strong>Source:</strong> https://sudanhorizon.com/turkish-foreign-minister-region-enters-era-of-regional-ownership-mecca-pact-marks-historic-milestone/</p>
-<blockquote><p>Sudanhorizon – Agencies Turkish Foreign Minister Hakan Fidan announced on Sunday that the world had entered an unprecedented period of uncertainty, with global conflicts reaching their highest levels since the Second World War. He described the “Mecca Pact” defence agreement between Türkiye, Pakistan and Saudi Arabia as “a first in the modern history of the […] Sudanhorizon – Agencies Turkish Foreign Minister Hakan F</p></blockquote>
-<p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Protection, Livelihoods and markets. This is a discovery label, not independent verification.</p>
 <h2>Sources monitored</h2>
 <ul>
 <li><strong>WHO Regional Office for Africa</strong> (English; International intergovernmental source): reachable; 0 matching feed entries. <a href="https://www.afro.who.int/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.afro.who.int/rss/emergencies.xml" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>

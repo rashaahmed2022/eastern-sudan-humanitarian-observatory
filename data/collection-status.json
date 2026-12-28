@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T07:35:31Z",
+  "last_checked_utc": "2026-12-28T07:39:18Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 25,
   "successful_sources": 21,
@@ -21,10 +21,10 @@
     "Humanitarian access and response": 2,
     "Health and epidemics": 13,
     "Education": 8,
-    "Livelihoods and markets": 12,
-    "Protection": 3,
-    "Food security and nutrition": 17,
-    "Shelter and non-food items": 6
+    "Livelihoods and markets": 11,
+    "Protection": 2,
+    "Food security and nutrition": 16,
+    "Shelter and non-food items": 7
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [

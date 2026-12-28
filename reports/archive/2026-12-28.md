@@ -1,6 +1,6 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2026-12-28T07:35:31Z  
+**Generated:** 2026-12-28T07:39:18Z  
 **Sources:** 21 of 25 feeds reachable  
 **Screened items:** 82 distinct feed items
 
@@ -24,14 +24,14 @@ The 21 reachable feeds returned 262 entries in this snapshot. 82 distinct recent
 ### Humanitarian topics
 
 - **Displacement and mobility:** 17 item tags
-- **Food security and nutrition:** 17 item tags
+- **Food security and nutrition:** 16 item tags
 - **WASH:** 13 item tags
 - **Health and epidemics:** 13 item tags
-- **Livelihoods and markets:** 12 item tags
+- **Livelihoods and markets:** 11 item tags
 - **Education:** 8 item tags
-- **Shelter and non-food items:** 6 item tags
-- **Protection:** 3 item tags
+- **Shelter and non-food items:** 7 item tags
 - **Humanitarian access and response:** 2 item tags
+- **Protection:** 2 item tags
 
 ## Recent source items
 
@@ -647,6 +647,30 @@ Automated screening identified possible relevance to Ethiopia, Sudan — other/u
 > In Nyala, Sudan, a drone attack hit a market and football field on 19 December, killing at least 43 people and wounding more than 150.
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.
 
+### Sudan’s Banking Sector Reconstruction Fund: An Opportunity to Rebuild or a Gateway to Comprehensive Reform?
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-21  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Shelter and non-food items  
+**Source:** https://sudanhorizon.com/sudans-banking-sector-reconstruction-fund-an-opportunity-to-rebuild-or-a-gateway-to-comprehensive-reform/
+
+> By Dr Marwa Fouad Qabbani In light of the profound economic repercussions of the war in Sudan, and the extensive damage inflicted on the banking sector, affecting branches, headquarters, assets, technological systems and infrastructure, there is an urgent need to adopt innovative financing and institutional mechanisms to help restore the banking system’s capacity to […] By Dr Marwa Fouad Qabbani In light of the profo
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
+
+### People’s Diplomacy… Africa’s Shield
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-21  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Not classified  
+**Source:** https://sudanhorizon.com/peoples-diplomacy-africas-shield/
+
+> By Adel Al-Rifai Abu Al-Hassan The significance of the demonstration organised by the Sudanese community in London, in coordination with East African communities, outside the British Government’s headquarters went beyond expressing opposition to the nomination of Lana Nusseibeh for the post of Secretary-General of the United Nations. It laid the first building block for […] By Adel Al-Rifai Abu Al-Hassan The signific
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
 ### When Will Jibril Leave the Finance Ministry… and When Will Sudan Leave the Transitional Period Behind?
 
 **Editorial status:** Requires analyst review  
@@ -730,30 +754,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 
 > Khartoum – Sudanhorizon Mohamed Ahmed Awad, Director-General of the Khartoum State Water Authority, has affirmed the authority’s full readiness to deal with water pipe bursts and breakages that may occur as a result of increased pressure on the network during winter. Water consumption rates tend to decline during this period, requiring intensified monitoring and maintenance […] Khartoum – Sudanhorizon Mohamed Ahmed A
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for WASH, Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Directives Issued to Address Poultry Industry Crisis, Allow Imports of Maize and Feed Inputs
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-20  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Food security and nutrition, Livelihoods and markets  
-**Source:** https://sudanhorizon.com/directives-issued-to-address-poultry-industry-crisis-allow-imports-of-maize-and-feed-inputs/
-
-> Khartoum – Sudanhorizon Federal Minister of Animal Resources and Fisheries Ahmed Al-Tijani Al-Mansouri has directed the adoption of urgent executive measures to address the challenges facing Sudan’s poultry industry, reduce production costs and ensure stable supplies of poultry meat and eggs. He warned that more farms could cease production and producers’ capital could be further […] Khartoum – Sudanhorizon Federal M
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.
-
-### Turkish Foreign Minister: Region Enters Era of Regional Ownership, Mecca Pact Marks Historic Milestone
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-20  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Food security and nutrition, Protection, Livelihoods and markets  
-**Source:** https://sudanhorizon.com/turkish-foreign-minister-region-enters-era-of-regional-ownership-mecca-pact-marks-historic-milestone/
-
-> Sudanhorizon – Agencies Turkish Foreign Minister Hakan Fidan announced on Sunday that the world had entered an unprecedented period of uncertainty, with global conflicts reaching their highest levels since the Second World War. He described the “Mecca Pact” defence agreement between Türkiye, Pakistan and Saudi Arabia as “a first in the modern history of the […] Sudanhorizon – Agencies Turkish Foreign Minister Hakan F
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Protection, Livelihoods and markets. This is a discovery label, not independent verification.
 
 
 ## Sources monitored
