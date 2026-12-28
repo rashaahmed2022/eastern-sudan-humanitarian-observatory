@@ -1,0 +1,37 @@
+name: ESHO public website deployment
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: esho-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Prepare public approved website files
+        run: |
+          mkdir -p _site/assets _site/data
+          cp index.html _site/index.html
+          cp assets/style.css _site/assets/style.css
+          cp assets/app.js _site/assets/app.js
+          cp data/approved.json _site/data/approved.json
+          cp data/collection-status.json _site/data/collection-status.json
+          cp -R reports _site/reports
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
