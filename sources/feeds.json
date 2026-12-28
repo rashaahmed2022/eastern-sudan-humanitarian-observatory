@@ -1,15 +1,227 @@
 [
- {"name":"WHO/AFRO Emergencies and Outbreaks","feed_url":"https://www.afro.who.int/rss/emergencies.xml","publisher":"WHO Regional Office for Africa","language":"English","geo_focus":["Africa","Sudan","Ethiopia","Eritrea"],"topics":["health","epidemics","humanitarian emergencies"]},
- {"name":"WHO/AFRO Featured News","feed_url":"https://www.afro.who.int/rss/featured-news.xml","publisher":"WHO Regional Office for Africa","language":"English","geo_focus":["Africa","Sudan","Ethiopia","Eritrea"],"topics":["health","humanitarian response"]},
- {"name":"UN News — Africa","feed_url":"https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml","publisher":"United Nations News","language":"English","geo_focus":["Africa","Sudan","Ethiopia","Eritrea"],"topics":["humanitarian","displacement","protection","health","food security"]},
- {"name":"FEWS NET — Sudan","feed_url":"https://fews.net/taxonomy/term/538/feed","publisher":"FEWS NET","language":"English","geo_focus":["Sudan","Eastern Sudan"],"topics":["food security","markets","livelihoods","climate"]},
- {"name":"FEWS NET — Ethiopia","feed_url":"https://fews.net/taxonomy/term/534/feed","publisher":"FEWS NET","language":"English","geo_focus":["Ethiopia","cross-border context"],"topics":["food security","markets","livelihoods","climate"]},
- {"name":"FEWS NET — Horn of Africa","feed_url":"https://fews.net/taxonomy/term/616/feed","publisher":"FEWS NET","language":"English","geo_focus":["Horn of Africa","Sudan","Ethiopia","Eritrea"],"topics":["food security","markets","livelihoods","climate"]},
- {"name":"MSF — Sudan","feed_url":"https://www.msf.org/rss/sudan","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Sudan","Eastern Sudan"],"topics":["health","nutrition","displacement","protection"]},
- {"name":"MSF — Ethiopia","feed_url":"https://www.msf.org/rss/Ethiopia","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Ethiopia","cross-border context"],"topics":["health","nutrition","displacement","protection"]},
- {"name":"MSF — Eritrea","feed_url":"https://www.msf.org/rss/Eritrea","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Eritrea","cross-border context"],"topics":["health","nutrition","displacement","protection"]},
- {"name":"MSF — Refugees, IDPs and people on the move","feed_url":"https://www.msf.org/rss/refugees-idps-and-people-move","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["displacement","protection","refugees","IDPs"]},
- {"name":"MSF — War and conflict","feed_url":"https://www.msf.org/rss/war-and-conflict","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["protection","health","conflict-related humanitarian impact"]},
- {"name":"MSF — Cholera","feed_url":"https://www.msf.org/rss/cholera","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["health","epidemics","WASH"]},
- {"name":"MSF — Malnutrition","feed_url":"https://www.msf.org/rss/malnutrition","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["nutrition","food security","health"]}
+  {
+    "name": "WHO/AFRO Emergencies and Outbreaks",
+    "feed_url": "https://www.afro.who.int/rss/emergencies.xml",
+    "publisher": "WHO Regional Office for Africa",
+    "language": "English",
+    "source_type": "International intergovernmental source",
+    "source_note": "Africa-wide health emergency reporting",
+    "website_url": "https://www.afro.who.int/"
+  },
+  {
+    "name": "WHO/AFRO Featured News",
+    "feed_url": "https://www.afro.who.int/rss/featured-news.xml",
+    "publisher": "WHO Regional Office for Africa",
+    "language": "English",
+    "source_type": "International intergovernmental source",
+    "source_note": "Africa-wide health and humanitarian updates",
+    "website_url": "https://www.afro.who.int/"
+  },
+  {
+    "name": "UN News — Africa",
+    "feed_url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
+    "publisher": "United Nations News",
+    "language": "English",
+    "source_type": "International intergovernmental source",
+    "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
+    "website_url": "https://news.un.org/"
+  },
+  {
+    "name": "FEWS NET — Sudan",
+    "feed_url": "https://fews.net/taxonomy/term/538/feed",
+    "publisher": "FEWS NET",
+    "language": "English",
+    "source_type": "Food-security early-warning source",
+    "source_note": "Sudan food security, markets, livelihoods and climate",
+    "website_url": "https://fews.net/"
+  },
+  {
+    "name": "FEWS NET — Ethiopia",
+    "feed_url": "https://fews.net/taxonomy/term/534/feed",
+    "publisher": "FEWS NET",
+    "language": "English",
+    "source_type": "Food-security early-warning source",
+    "source_note": "Ethiopia food security and cross-border context",
+    "website_url": "https://fews.net/"
+  },
+  {
+    "name": "FEWS NET — Horn of Africa",
+    "feed_url": "https://fews.net/taxonomy/term/616/feed",
+    "publisher": "FEWS NET",
+    "language": "English",
+    "source_type": "Food-security early-warning source",
+    "source_note": "Horn of Africa food security and climate context",
+    "website_url": "https://fews.net/"
+  },
+  {
+    "name": "MSF — Sudan",
+    "feed_url": "https://www.msf.org/rss/sudan",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Medical and humanitarian reporting about Sudan",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "MSF — Ethiopia",
+    "feed_url": "https://www.msf.org/rss/Ethiopia",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Medical and humanitarian reporting about Ethiopia",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "MSF — Eritrea",
+    "feed_url": "https://www.msf.org/rss/Eritrea",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Medical and humanitarian reporting about Eritrea",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "MSF — Refugees, IDPs and people on the move",
+    "feed_url": "https://www.msf.org/rss/refugees-idps-and-people-move",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Global displacement feed screened for ESHO geography",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "MSF — War and conflict",
+    "feed_url": "https://www.msf.org/rss/war-and-conflict",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Global health and conflict feed screened for ESHO geography",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "MSF — Cholera",
+    "feed_url": "https://www.msf.org/rss/cholera",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Global cholera feed screened for ESHO geography",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "MSF — Malnutrition",
+    "feed_url": "https://www.msf.org/rss/malnutrition",
+    "publisher": "Médecins Sans Frontières",
+    "language": "English",
+    "source_type": "International humanitarian NGO",
+    "source_note": "Global malnutrition feed screened for ESHO geography",
+    "website_url": "https://www.msf.org/"
+  },
+  {
+    "name": "Radio Dabanga — Arabic",
+    "feed_url": "https://www.dabangasudan.org/ar/feed/",
+    "publisher": "Radio Dabanga",
+    "language": "Arabic",
+    "source_type": "Independent Sudanese media",
+    "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+    "website_url": "https://www.dabangasudan.org/ar"
+  },
+  {
+    "name": "Sudanile — Arabic",
+    "feed_url": "https://sudanile.com/feed/",
+    "publisher": "Sudanile",
+    "language": "Arabic",
+    "source_type": "Sudanese non-profit online newspaper",
+    "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+    "website_url": "https://sudanile.com/"
+  },
+  {
+    "name": "Darfur24 — Arabic",
+    "feed_url": "https://darfur24.com/feed/",
+    "publisher": "Darfur24",
+    "language": "Arabic",
+    "source_type": "Independent Sudanese media",
+    "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+    "website_url": "https://darfur24.com/"
+  },
+  {
+    "name": "Alrakoba — Arabic",
+    "feed_url": "https://www.alrakoba.net/feed/",
+    "publisher": "Alrakoba",
+    "language": "Arabic",
+    "source_type": "Sudanese online news publisher",
+    "source_note": "Sudanese news and commentary; attribute reports to the publisher",
+    "website_url": "https://www.alrakoba.net/"
+  },
+  {
+    "name": "Sudan Tribune — English",
+    "feed_url": "https://sudantribune.com/feed",
+    "publisher": "Sudan Tribune",
+    "language": "English",
+    "source_type": "Sudanese digital news outlet",
+    "source_note": "Sudan, South Sudan and neighbouring-country news; South Sudan-only stories excluded from ESHO relevance matching",
+    "website_url": "https://sudantribune.com/"
+  },
+  {
+    "name": "Sudan Horizon — English",
+    "feed_url": "https://sudanhorizon.com/feed/",
+    "publisher": "Sudan Horizon",
+    "language": "English",
+    "source_type": "Sudanese news publisher",
+    "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+    "website_url": "https://sudanhorizon.com/"
+  },
+  {
+    "name": "Addis Standard — English",
+    "feed_url": "https://addisstandard.com/feed/",
+    "publisher": "Addis Standard",
+    "language": "English",
+    "source_type": "Ethiopian independent news publication",
+    "source_note": "Ethiopian public-interest, socio-political and regional reporting",
+    "website_url": "https://addisstandard.com/"
+  },
+  {
+    "name": "Ethiopian Monitor — English",
+    "feed_url": "https://ethiopianmonitor.com/feed/",
+    "publisher": "Ethiopian Monitor",
+    "language": "English",
+    "source_type": "Ethiopian news publisher",
+    "source_note": "Local and regional news, economy, health and public affairs",
+    "website_url": "https://ethiopianmonitor.com/"
+  },
+  {
+    "name": "Borkena — English",
+    "feed_url": "https://borkena.com/feed/",
+    "publisher": "Borkena",
+    "language": "English",
+    "source_type": "Ethiopian news and commentary outlet",
+    "source_note": "Ethiopian and Horn of Africa developments; commentary is distinguished from straight news",
+    "website_url": "https://borkena.com/"
+  },
+  {
+    "name": "Addis Fortune — English",
+    "feed_url": "https://addisfortune.news/feed/",
+    "publisher": "Addis Fortune",
+    "language": "English",
+    "source_type": "Ethiopian business newspaper",
+    "source_note": "Ethiopia's business, markets and socio-economic reporting",
+    "website_url": "https://addisfortune.news/"
+  },
+  {
+    "name": "Shabait — English",
+    "feed_url": "https://shabait.com/feed/",
+    "publisher": "Shabait — Eritrea Ministry of Information",
+    "language": "English",
+    "source_type": "Official Eritrean state media",
+    "source_note": "Official government statements and state-published domestic news; not an independent source",
+    "website_url": "https://shabait.com/"
+  },
+  {
+    "name": "Asmarino — multilingual",
+    "feed_url": "https://asmarino.com/?format=feed&type=rss",
+    "publisher": "Asmarino Independent Media",
+    "language": "English / Tigrinya / multilingual",
+    "source_type": "Eritrean diaspora media",
+    "source_note": "Diaspora reporting, commentary and public debate; verify claims independently",
+    "website_url": "https://asmarino.com/eng"
+  }
 ]
