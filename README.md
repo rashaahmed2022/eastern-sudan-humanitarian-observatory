@@ -1,37 +1,34 @@
 # Eastern Sudan Humanitarian Observatory (ESHO)
 
-Independent multilingual monitoring and analysis of public humanitarian information relevant to Gedaref, Kassala and Red Sea State, with regional context from Ethiopia and Eritrea.
+A public-source humanitarian information observatory focused on Gedaref, Kassala and Red Sea State, with relevant cross-border context from Ethiopia and Eritrea.
 
-## Safety and editorial rules
+## Automated collection and reporting
 
-- Public-source monitoring only. Do not bypass logins, paywalls, access controls, rate limits or publisher restrictions.
-- Distinguish verified facts, official statements/claims, media reports, public narratives and unverified reports. Preserve attribution and uncertainty.
-- Do not present rumours as facts or treat social media as representative of an entire community.
-- Exclude military/tactical intelligence, troop or equipment movements, sensitive border routes, precise locations of vulnerable people, and identifying details that could put people at risk.
-- Collection is not verification. Every public update requires explicit human approval.
-- Only records in `data/approved.json` are displayed in the public Updates section. Do not commit unreviewed article excerpts or analyst notes to this public repository.
-- Do not add personal names, photos, biographies, private contact information or unrelated private-business information.
+- GitHub Actions checks the configured public RSS feeds hourly.
+- The source register includes Sudanese Arabic media, Sudanese English media, Ethiopian publishers, Eritrean publishers, official state media, humanitarian organisations and food-security early-warning sources.
+- The collector retains article titles, dates, publisher names, short RSS excerpts, original article links, language and preliminary geography/topic tags.
+- Duplicate URLs are removed. South Sudan-only stories are excluded from Sudan relevance matching.
+- The website automatically publishes a readable report, a publisher/source register and source-linked article cards. Readers do not need to copy reports from ChatGPT.
 
-## What is automated now
+## Editorial status
 
-The hourly GitHub Actions workflow checks **13 public RSS feeds** from WHO/AFRO, UN News, FEWS NET and Médecins Sans Frontières. It records aggregate feed status, entries scanned, Sudan/Eastern Africa keyword matches, and preliminary geography/topic tag counts. It retains only irreversible hashes of item links for duplicate screening. It does **not** save individual article titles, excerpts or item URLs in this public repository.
+All automatically generated reports and source classifications are labelled **PRELIMINARY — REQUIRES ANALYST REVIEW**. Keyword matches are not verified incidents, and counts do not measure affected people, need severity or response coverage. Claims remain attributed to their original publishers. Official/state media, independent outlets, diaspora media, humanitarian organisations and analytical sources are identified as different source types.
 
-A successful fetch or keyword match is a screening signal, not a verified humanitarian finding. Geography and topic tags are automated and can overlap or misclassify content.
+The public report is open for readers to inspect; it is not a private analyst dashboard. Readers and analysts should check the original sources before relying on claims. The public website does not display personal details about the project owner.
 
-## Current implementation limits
+## Public reader links
 
-This is an automated monitoring and aggregate-classification stage, **not yet an article-level private analyst review queue**. A separate private repository and analyst interface are still required before ESHO can retain candidate article titles, dates, links and safe excerpts for review. The report generator and private queue have not yet been connected. No AI translation or AI-generated analysis is performed by this workflow.
+- Website: https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/
+- Latest report: https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/#reports
+- Source articles: https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/#articles
+- Publisher/source register: https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/#sources
+- Report RSS feed: https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/feed.xml
+- Repository: https://github.com/rashaahmed2022/eastern-sudan-humanitarian-observatory
 
-## Website deployment
+## Scope and protection
 
-The public website is static and displays only explicitly approved content. Hourly RSS collection is a separate workflow from manual GitHub Pages publishing. The website has not been confirmed live on GitHub Pages until a Pages deployment run succeeds.
+Public sources only. Do not bypass logins, paywalls, access controls, rate limits or publisher restrictions. Exclude military/tactical intelligence, troop/equipment movements, sensitive border routes, precise sensitive locations and identifying details that could expose vulnerable people. ESHO does not treat social media posts as representative of entire communities.
 
-## Languages
+## Language coverage
 
-Arabic and English, with Amharic, Tigrinya and Afaan Oromo coverage when reliable public-source material is available. Machine-assisted translation, when introduced, must be labelled and checked by a human.
-
-## Geography
-
-- Eastern Sudan: Gedaref, Kassala and Red Sea States.
-- Cross-border context: Ethiopia and Eritrea.
-- Wider Sudan only where directly relevant to Eastern Sudan or cross-border humanitarian impact.
+The source collection is currently weighted toward English and Arabic. Amharic and Tigrinya reporting is added when a reliable publicly accessible feed is available. The source language is displayed beside each article; no translation is claimed unless an actual translation workflow has been added and checked.
