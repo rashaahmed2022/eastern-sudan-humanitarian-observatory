@@ -14,6 +14,8 @@ STATUS = ROOT / "data" / "collection-status.json"
 ARTICLES = ROOT / "data" / "articles.json"
 REPORT = ROOT / "data" / "latest-report.json"
 REPORT_MD = ROOT / "reports" / "latest.md"
+RSS_FEED = ROOT / "feed.xml"
+ARCHIVE_DIR = ROOT / "reports" / "archive"
 SEEN = ROOT / "data" / "seen-hashes.json"
 MAX_BYTES, TIMEOUT = 2_000_000, 20
 MAX_ARTICLES, MAX_PER_FEED = 500, 40
@@ -96,8 +98,12 @@ def parse_items(xml_bytes: bytes):
         items.append({"title": title, "excerpt": excerpt, "link": link, "published_raw": published})
     return items
 
+def in_scope_text(text: str) -> str:
+    # South Sudan is outside ESHO's agreed geographic scope.
+    return re.sub(r"\bsouth\s+sudan(?:ese)?\b", " ", text.casefold())
+
 def classify(text: str, mapping: dict) -> list[str]:
-    normalized = text.casefold()
+    normalized = in_scope_text(text)
     return [label for label, terms in mapping.items() if any(term.casefold() in normalized for term in terms)]
 
 def safe_item(item: dict) -> bool:
@@ -233,7 +239,7 @@ def main() -> int:
                 title = clean_text(item.get("title", ""))[:300]
                 excerpt = clean_text(item.get("excerpt", ""))[:3000]
                 searchable = " ".join((title, excerpt))
-                if not title or not any(term.casefold() in searchable.casefold() for term in CONTEXT):
+                if not title or not any(term.casefold() in in_scope_text(searchable) for term in CONTEXT):
                     continue
                 record["keyword_matches"] += 1
                 item_for_safety = {"title": title, "excerpt": excerpt}
@@ -256,6 +262,7 @@ def main() -> int:
                 article = {
                     "id": digest[:16],
                     "title": title,
+                    "excerpt": excerpt[:420],
                     "published_raw": item.get("published_raw", ""),
                     "published_utc": date_iso,
                     "published_date": published_date,
@@ -267,6 +274,7 @@ def main() -> int:
                     "geography": geography,
                     "topics": topics,
                     "automated_note": article_note(geography, topics),
+                    "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
                     "collected_at_utc": now_iso
                 }
                 article_map[url] = article
