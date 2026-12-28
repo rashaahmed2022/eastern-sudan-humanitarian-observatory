@@ -311,8 +311,9 @@ def main() -> int:
     successful = sum(1 for row in results if row["status"] == "ok")
     report = {
         "title": "Eastern Sudan Humanitarian Monitor",
+        "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
         "generated_at_utc": now_iso,
-        "reporting_window": "Latest available items in current public RSS feed snapshots",
+        "reporting_window": "Items published in the last 90 days, plus entries without a publication date",
         "source_count": len(sources),
         "successful_sources": successful,
         "entries_scanned": total_entries,
@@ -346,6 +347,33 @@ def main() -> int:
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     REPORT_MD.parent.mkdir(parents=True, exist_ok=True)
     REPORT_MD.write_text(build_markdown(report), encoding="utf-8")
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    (ARCHIVE_DIR / f"{now.date().isoformat()}.md").write_text(build_markdown(report), encoding="utf-8")
+
+    # RSS 2.0 syndication feed: one dated ESHO report per day, kept for 30 days.
+    rss_items = []
+    for path in sorted(ARCHIVE_DIR.glob("*.md"), reverse=True)[:30]:
+        day = path.stem
+        pub_date = datetime.fromisoformat(day).replace(tzinfo=timezone.utc).strftime("%a, %d %b %Y 00:00:00 GMT")
+        title = f"ESHO Humanitarian Monitoring Report — {day}"
+        link = "https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/#reports"
+        summary = "Automatically generated public-source report. PRELIMINARY — REQUIRES ANALYST REVIEW."
+        rss_items.append(
+            "<item><title>" + html.escape(title) + "</title>"
+            "<link>" + link + "</link>"
+            "<guid isPermaLink='false'>esho-report-" + day + "</guid>"
+            "<pubDate>" + pub_date + "</pubDate>"
+            "<description>" + html.escape(summary) + "</description></item>"
+        )
+    feed = (
+        '<?xml version="1.0" encoding="UTF-8"?>\\n'
+        '<rss version="2.0"><channel>'
+        '<title>Eastern Sudan Humanitarian Observatory — Reports</title>'
+        '<link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/</link>'
+        '<description>Daily automated humanitarian monitoring reports. Preliminary; requires analyst review.</description>'
+        '<language>en</language>' + "".join(rss_items) + '</channel></rss>'
+    )
+    RSS_FEED.write_text(feed + "\\n", encoding="utf-8")
     SEEN.write_text(json.dumps(sorted(set(prior_hashes) | seen_this_run)[-10000:], indent=2) + "\n", encoding="utf-8")
 
     print(f"ESHO report generated at {now_iso}")
