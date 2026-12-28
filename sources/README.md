@@ -1,13 +1,23 @@
-# Initial public RSS source register
+# ESHO public RSS source register
 
-Feeds were selected because their publishers expose public RSS endpoints. This initial source list is deliberately small and should be expanded after a source-by-source review.
+This register contains public RSS feeds monitored by ESHO.
 
-| Publisher | Feed | Scope / caveat |
+## Publishers and coverage
+
+| Publisher | Coverage | Purpose |
 |---|---|---|
-| WHO Regional Office for Africa | https://www.afro.who.int/rss/emergencies.xml | Regional health emergency updates; not specific to Eastern Sudan. |
-| WHO Regional Office for Africa | https://www.afro.who.int/rss/featured-news.xml | WHO/AFRO headlines and releases; screen for Sudan and cross-border relevance. |
-| UN News | https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml | Africa region feed; screen for Sudan and Eastern Sudan relevance. |
+| WHO Regional Office for Africa | Africa | Public health emergencies and regional health updates |
+| United Nations News | Africa | Humanitarian, displacement, protection and political/context reporting; screen for regional relevance |
+| FEWS NET | Sudan, Ethiopia, Horn of Africa | Food security, markets, livelihoods and climate |
+| Médecins Sans Frontières (MSF) | Sudan, Ethiopia, Eritrea | Medical humanitarian updates |
+| MSF thematic feeds | Global, keyword filtered | Displacement, conflict, cholera and malnutrition |
 
-The collector stores no article text, headline, item URL, or personal details. It stores aggregate feed counts and SHA-256 hashes of matching item links solely to avoid counting the same public item repeatedly across scheduled checks.
+The feed register includes 13 endpoints. Global/thematic feeds are filtered for Sudan and Eastern Africa terms; they are not Sudan-only sources.
 
-Before adding a feed, verify that it is a publisher-provided public feed and observe its terms, rate limits and robots/access rules. Do not use restricted social-media scraping.
+## Evidence and safety
+
+The public collector records aggregate feed status, entry counts, preliminary geography/topic tag counts and irreversible hashes for deduplication. It deliberately does not publish unreviewed article titles, excerpts or item URLs. A successful feed fetch is not a verified humanitarian finding.
+
+Publisher feeds can change or become temporarily unavailable. The hourly workflow records success/error per source. Respect publisher terms, rate limits and access restrictions. Do not bypass logins, paywalls or robots directives.
+
+Official statements, media reporting and public narratives must remain separately attributed. Keyword classification is preliminary and can misclassify results; analysts must check the source context before making findings.
