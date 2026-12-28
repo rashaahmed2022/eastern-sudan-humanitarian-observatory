@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: esho-automated-report-publishing
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   collect-report-and-publish:
@@ -41,11 +41,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git reset --mixed origin/main
           git add data/collection-status.json data/seen-hashes.json data/articles.json data/latest-report.json reports/latest.md reports/archive feed.xml
           if ! git diff --cached --quiet; then
             git commit -m "Publish latest ESHO automated humanitarian monitoring report"
-            git fetch origin main
-            git rebase origin/main
             git push origin HEAD:main
           else
             echo "Generated report and article index have no changes."
