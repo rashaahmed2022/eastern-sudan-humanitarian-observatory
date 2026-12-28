@@ -1,14 +1,15 @@
 [
-  {
-    "name": "WHO/AFRO Emergencies and Outbreaks",
-    "feed_url": "https://www.afro.who.int/rss/emergencies.xml"
-  },
-  {
-    "name": "WHO/AFRO Featured News",
-    "feed_url": "https://www.afro.who.int/rss/featured-news.xml"
-  },
-  {
-    "name": "UN News — Africa",
-    "feed_url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"
-  }
+ {"name":"WHO/AFRO Emergencies and Outbreaks","feed_url":"https://www.afro.who.int/rss/emergencies.xml","publisher":"WHO Regional Office for Africa","language":"English","geo_focus":["Africa","Sudan","Ethiopia","Eritrea"],"topics":["health","epidemics","humanitarian emergencies"]},
+ {"name":"WHO/AFRO Featured News","feed_url":"https://www.afro.who.int/rss/featured-news.xml","publisher":"WHO Regional Office for Africa","language":"English","geo_focus":["Africa","Sudan","Ethiopia","Eritrea"],"topics":["health","humanitarian response"]},
+ {"name":"UN News — Africa","feed_url":"https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml","publisher":"United Nations News","language":"English","geo_focus":["Africa","Sudan","Ethiopia","Eritrea"],"topics":["humanitarian","displacement","protection","health","food security"]},
+ {"name":"FEWS NET — Sudan","feed_url":"https://fews.net/taxonomy/term/538/feed","publisher":"FEWS NET","language":"English","geo_focus":["Sudan","Eastern Sudan"],"topics":["food security","markets","livelihoods","climate"]},
+ {"name":"FEWS NET — Ethiopia","feed_url":"https://fews.net/taxonomy/term/534/feed","publisher":"FEWS NET","language":"English","geo_focus":["Ethiopia","cross-border context"],"topics":["food security","markets","livelihoods","climate"]},
+ {"name":"FEWS NET — Horn of Africa","feed_url":"https://fews.net/taxonomy/term/616/feed","publisher":"FEWS NET","language":"English","geo_focus":["Horn of Africa","Sudan","Ethiopia","Eritrea"],"topics":["food security","markets","livelihoods","climate"]},
+ {"name":"MSF — Sudan","feed_url":"https://www.msf.org/rss/sudan","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Sudan","Eastern Sudan"],"topics":["health","nutrition","displacement","protection"]},
+ {"name":"MSF — Ethiopia","feed_url":"https://www.msf.org/rss/Ethiopia","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Ethiopia","cross-border context"],"topics":["health","nutrition","displacement","protection"]},
+ {"name":"MSF — Eritrea","feed_url":"https://www.msf.org/rss/Eritrea","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Eritrea","cross-border context"],"topics":["health","nutrition","displacement","protection"]},
+ {"name":"MSF — Refugees, IDPs and people on the move","feed_url":"https://www.msf.org/rss/refugees-idps-and-people-move","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["displacement","protection","refugees","IDPs"]},
+ {"name":"MSF — War and conflict","feed_url":"https://www.msf.org/rss/war-and-conflict","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["protection","health","conflict-related humanitarian impact"]},
+ {"name":"MSF — Cholera","feed_url":"https://www.msf.org/rss/cholera","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["health","epidemics","WASH"]},
+ {"name":"MSF — Malnutrition","feed_url":"https://www.msf.org/rss/malnutrition","publisher":"Médecins Sans Frontières","language":"English","geo_focus":["Global — keyword filtered"],"topics":["nutrition","food security","health"]}
 ]
