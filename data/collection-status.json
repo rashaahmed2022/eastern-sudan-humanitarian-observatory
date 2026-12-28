@@ -1,11 +1,37 @@
 {
-  "last_checked_utc": null,
-  "collector": "not_started",
+  "last_checked_utc": "2026-12-28T06:29:18Z",
+  "collector": "public_rss_aggregate_monitor_v1",
   "source_count": 3,
-  "successful_sources": 0,
-  "entries_checked_in_feed_snapshots": 0,
+  "successful_sources": 2,
+  "entries_checked_in_feed_snapshots": 22,
   "keyword_matches_in_feed_snapshots": 0,
   "new_unique_matches_since_previous_runs": 0,
-  "review_status": "The hourly monitor has not run yet.",
-  "sources": []
+  "review_status": "No candidate records are retained; human review of source material is required before adding any item to approved.json.",
+  "sources": [
+    {
+      "name": "WHO/AFRO Emergencies and Outbreaks",
+      "feed_url": "https://www.afro.who.int/rss/emergencies.xml",
+      "status": "ok",
+      "entries_checked": 2,
+      "keyword_matches": 0,
+      "new_unique_matches": 0
+    },
+    {
+      "name": "WHO/AFRO Featured News",
+      "feed_url": "https://www.afro.who.int/rss/featured-news.xml",
+      "status": "ok",
+      "entries_checked": 20,
+      "keyword_matches": 0,
+      "new_unique_matches": 0
+    },
+    {
+      "name": "UN News — Africa",
+      "feed_url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
+      "status": "error",
+      "entries_checked": 0,
+      "keyword_matches": 0,
+      "new_unique_matches": 0,
+      "error_type": "ParseError"
+    }
+  ]
 }
