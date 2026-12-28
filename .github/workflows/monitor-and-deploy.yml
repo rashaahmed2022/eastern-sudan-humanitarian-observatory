@@ -1,0 +1,69 @@
+name: ESHO hourly monitoring and GitHub Pages deployment
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: esho-pages
+  cancel-in-progress: true
+
+jobs:
+  monitor-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check public RSS feeds
+        run: python collector/monitor.py
+
+      - name: Save aggregate monitoring status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/collection-status.json data/seen-hashes.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update ESHO public feed monitoring status"
+            git push
+          else
+            echo "No monitoring status changes to commit."
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare public site files
+        run: |
+          mkdir -p _site/assets _site/data
+          cp index.html _site/index.html
+          cp assets/style.css _site/assets/style.css
+          cp assets/app.js _site/assets/app.js
+          cp data/approved.json _site/data/approved.json
+          cp data/collection-status.json _site/data/collection-status.json
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
