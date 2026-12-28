@@ -1,116 +1,287 @@
 {
-  "last_checked_utc": "2026-12-28T07:09:39Z",
-  "collector": "public_rss_aggregate_monitor_v1",
+  "last_checked_utc": "2026-12-28T07:10:50Z",
+  "collector": "public_rss_aggregate_monitor_v2",
   "source_count": 13,
   "successful_sources": 13,
   "entries_checked_in_feed_snapshots": 152,
   "keyword_matches_in_feed_snapshots": 70,
-  "new_unique_matches_since_previous_runs": 47,
-  "review_status": "No candidate records are retained; human review of source material is required before adding any item to approved.json.",
+  "new_unique_matches_since_previous_runs": 0,
+  "geography_tag_counts": {
+    "Gedaref": 4,
+    "Sudan — other/unspecified": 51,
+    "Ethiopia": 30,
+    "Kassala": 3,
+    "Eritrea": 4
+  },
+  "humanitarian_topic_tag_counts": {
+    "Displacement and mobility": 33,
+    "Food security and nutrition": 32,
+    "Humanitarian access and response": 12,
+    "Health and epidemics": 28,
+    "Shelter and non-food items": 13,
+    "Livelihoods and markets": 17,
+    "WASH": 17,
+    "Protection": 6,
+    "Education": 1
+  },
+  "review_status": "Aggregate screening only. Individual titles, excerpts and URLs are not retained in this public repository. Counts are not verified findings.",
   "sources": [
     {
       "name": "WHO/AFRO Emergencies and Outbreaks",
+      "publisher": "WHO Regional Office for Africa",
       "feed_url": "https://www.afro.who.int/rss/emergencies.xml",
+      "language": "English",
       "status": "ok",
       "entries_checked": 2,
       "keyword_matches": 0,
-      "new_unique_matches": 0
+      "new_unique_matches": 0,
+      "geography_tags": {},
+      "topic_tags": {}
     },
     {
       "name": "WHO/AFRO Featured News",
+      "publisher": "WHO Regional Office for Africa",
       "feed_url": "https://www.afro.who.int/rss/featured-news.xml",
+      "language": "English",
       "status": "ok",
       "entries_checked": 20,
       "keyword_matches": 0,
-      "new_unique_matches": 0
+      "new_unique_matches": 0,
+      "geography_tags": {},
+      "topic_tags": {}
     },
     {
       "name": "UN News — Africa",
+      "publisher": "United Nations News",
       "feed_url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
+      "language": "English",
       "status": "ok",
       "entries_checked": 30,
       "keyword_matches": 11,
-      "new_unique_matches": 0
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Gedaref": 1,
+        "Sudan — other/unspecified": 11,
+        "Ethiopia": 1
+      },
+      "topic_tags": {
+        "Displacement and mobility": 4,
+        "Food security and nutrition": 5,
+        "Humanitarian access and response": 3,
+        "Health and epidemics": 1,
+        "Shelter and non-food items": 1,
+        "Livelihoods and markets": 1
+      }
     },
     {
       "name": "FEWS NET — Sudan",
+      "publisher": "FEWS NET",
       "feed_url": "https://fews.net/taxonomy/term/538/feed",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 10,
-      "new_unique_matches": 10
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Ethiopia": 5,
+        "Sudan — other/unspecified": 10,
+        "Gedaref": 3,
+        "Kassala": 3
+      },
+      "topic_tags": {
+        "Displacement and mobility": 6,
+        "Food security and nutrition": 10,
+        "Health and epidemics": 4,
+        "WASH": 5,
+        "Shelter and non-food items": 5,
+        "Livelihoods and markets": 6,
+        "Humanitarian access and response": 5,
+        "Protection": 3
+      }
     },
     {
       "name": "FEWS NET — Ethiopia",
+      "publisher": "FEWS NET",
       "feed_url": "https://fews.net/taxonomy/term/534/feed",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 10,
-      "new_unique_matches": 8
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Ethiopia": 10,
+        "Eritrea": 2,
+        "Sudan — other/unspecified": 3
+      },
+      "topic_tags": {
+        "Food security and nutrition": 9,
+        "Displacement and mobility": 5,
+        "Health and epidemics": 3,
+        "WASH": 5,
+        "Livelihoods and markets": 5,
+        "Shelter and non-food items": 3,
+        "Humanitarian access and response": 3,
+        "Protection": 2,
+        "Education": 1
+      }
     },
     {
       "name": "FEWS NET — Horn of Africa",
+      "publisher": "FEWS NET",
       "feed_url": "https://fews.net/taxonomy/term/616/feed",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 2,
-      "new_unique_matches": 2
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Ethiopia": 2,
+        "Sudan — other/unspecified": 1
+      },
+      "topic_tags": {
+        "Displacement and mobility": 2,
+        "Food security and nutrition": 2,
+        "WASH": 2,
+        "Livelihoods and markets": 2,
+        "Humanitarian access and response": 1,
+        "Health and epidemics": 1
+      }
     },
     {
       "name": "MSF — Sudan",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/sudan",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 10,
-      "new_unique_matches": 10
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Sudan — other/unspecified": 10
+      },
+      "topic_tags": {
+        "Livelihoods and markets": 1,
+        "Displacement and mobility": 3,
+        "Food security and nutrition": 1,
+        "Health and epidemics": 5,
+        "WASH": 1
+      }
     },
     {
       "name": "MSF — Ethiopia",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/Ethiopia",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 9,
-      "new_unique_matches": 9
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Ethiopia": 9,
+        "Sudan — other/unspecified": 1
+      },
+      "topic_tags": {
+        "Health and epidemics": 5,
+        "Displacement and mobility": 2,
+        "Food security and nutrition": 1,
+        "WASH": 1
+      }
     },
     {
       "name": "MSF — Eritrea",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/Eritrea",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 2,
-      "new_unique_matches": 2
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Ethiopia": 1,
+        "Eritrea": 2
+      },
+      "topic_tags": {
+        "Displacement and mobility": 2,
+        "Health and epidemics": 1,
+        "Shelter and non-food items": 1,
+        "Protection": 1
+      }
     },
     {
       "name": "MSF — Refugees, IDPs and people on the move",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/refugees-idps-and-people-move",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 5,
-      "new_unique_matches": 2
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Sudan — other/unspecified": 5
+      },
+      "topic_tags": {
+        "Livelihoods and markets": 1,
+        "Displacement and mobility": 4,
+        "Health and epidemics": 2,
+        "WASH": 2,
+        "Shelter and non-food items": 2,
+        "Food security and nutrition": 1
+      }
     },
     {
       "name": "MSF — War and conflict",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/war-and-conflict",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 2,
-      "new_unique_matches": 0
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Sudan — other/unspecified": 2
+      },
+      "topic_tags": {
+        "Livelihoods and markets": 1,
+        "Displacement and mobility": 1
+      }
     },
     {
       "name": "MSF — Cholera",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/cholera",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 6,
-      "new_unique_matches": 3
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Sudan — other/unspecified": 6,
+        "Ethiopia": 1
+      },
+      "topic_tags": {
+        "Displacement and mobility": 1,
+        "Health and epidemics": 6,
+        "WASH": 1,
+        "Shelter and non-food items": 1
+      }
     },
     {
       "name": "MSF — Malnutrition",
+      "publisher": "Médecins Sans Frontières",
       "feed_url": "https://www.msf.org/rss/malnutrition",
+      "language": "English",
       "status": "ok",
       "entries_checked": 10,
       "keyword_matches": 3,
-      "new_unique_matches": 1
+      "new_unique_matches": 0,
+      "geography_tags": {
+        "Sudan — other/unspecified": 2,
+        "Ethiopia": 1
+      },
+      "topic_tags": {
+        "Displacement and mobility": 3,
+        "Food security and nutrition": 3
+      }
     }
   ]
 }
