@@ -1,30 +1,29 @@
 {
-  "last_checked_utc": "2026-12-28T07:39:18Z",
+  "last_checked_utc": "2026-12-28T17:38:24Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 25,
-  "successful_sources": 21,
-  "entries_checked_in_feed_snapshots": 262,
-  "keyword_matches_in_feed_snapshots": 136,
-  "unique_relevant_items_in_snapshot": 82,
-  "new_unique_matches_since_previous_runs": 0,
+  "successful_sources": 20,
+  "entries_checked_in_feed_snapshots": 252,
+  "keyword_matches_in_feed_snapshots": 133,
+  "unique_relevant_items_in_snapshot": 78,
+  "new_unique_matches_since_previous_runs": 13,
   "geography_tag_counts": {
-    "Ethiopia": 28,
-    "Sudan — other/unspecified": 59,
-    "Red Sea": 3,
-    "Eritrea": 7,
+    "Eritrea": 6,
+    "Sudan — other/unspecified": 55,
     "Gedaref": 8,
-    "Kassala": 1
+    "Red Sea": 4,
+    "Ethiopia": 32
   },
   "humanitarian_topic_tag_counts": {
-    "WASH": 13,
+    "Health and epidemics": 11,
+    "WASH": 10,
+    "Education": 7,
     "Displacement and mobility": 17,
     "Humanitarian access and response": 2,
-    "Health and epidemics": 13,
-    "Education": 8,
-    "Livelihoods and markets": 11,
+    "Livelihoods and markets": 8,
     "Protection": 2,
-    "Food security and nutrition": 16,
-    "Shelter and non-food items": 7
+    "Food security and nutrition": 12,
+    "Shelter and non-food items": 6
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [
@@ -207,7 +206,7 @@
       "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
       "status": "ok",
       "entries_checked": 12,
-      "keyword_matches": 11,
+      "keyword_matches": 12,
       "unsafe_items_skipped": 0
     },
     {
@@ -221,7 +220,7 @@
       "status": "ok",
       "entries_checked": 40,
       "keyword_matches": 33,
-      "unsafe_items_skipped": 5
+      "unsafe_items_skipped": 6
     },
     {
       "name": "Darfur24 — Arabic",
@@ -231,10 +230,11 @@
       "language": "Arabic",
       "source_type": "Independent Sudanese media",
       "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
-      "status": "ok",
-      "entries_checked": 10,
-      "keyword_matches": 2,
-      "unsafe_items_skipped": 0
+      "status": "error",
+      "entries_checked": 0,
+      "keyword_matches": 0,
+      "unsafe_items_skipped": 0,
+      "error_type": "HTTPError"
     },
     {
       "name": "Alrakoba — Arabic",
@@ -274,7 +274,7 @@
       "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 10,
+      "keyword_matches": 9,
       "unsafe_items_skipped": 0
     },
     {
@@ -341,7 +341,7 @@
       "source_note": "Official government statements and state-published domestic news; not an independent source",
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 5,
+      "keyword_matches": 4,
       "unsafe_items_skipped": 0
     },
     {
