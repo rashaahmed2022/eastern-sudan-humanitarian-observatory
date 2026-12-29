@@ -305,20 +305,8 @@
     "website_url": "https://www.channelnewsasia.com/"
   },
   {
-    "name": "China Daily — World",
-    "feed_url": "http://www.chinadaily.com.cn/rss/cndy_rss.xml",
-    "publisher": "China Daily",
-    "language": "English",
-    "source_type": "International newspaper",
-    "publisher_region": "Asia",
-    "international_monitoring": true,
-    "conflict_monitoring": true,
-    "source_note": "China-based newspaper. World reporting screened for explicit Eastern Sudan and directly related cross-border conflict coverage.",
-    "website_url": "https://www.chinadaily.com.cn/"
-  },
-  {
     "name": "Ahram Online — News",
-    "feed_url": "https://english.ahram.org.eg/rss/news/newsfeed.aspx",
+    "feed_url": "https://english.ahram.org.eg/rss/news/newsfeed.aspx/",
     "publisher": "Ahram Online",
     "language": "English",
     "source_type": "Egyptian news publisher",
@@ -348,5 +336,17 @@
     "conflict_monitoring": true,
     "source_note": "Egypt-based English-language newspaper. Screened for explicit Eastern Sudan and cross-border conflict coverage.",
     "website_url": "https://www.dailynewsegypt.com/"
+  },
+  {
+    "name": "South China Morning Post — World",
+    "feed_url": "https://www.scmp.com/rss/5/feed/",
+    "publisher": "South China Morning Post",
+    "language": "English",
+    "source_type": "Hong Kong-based international newspaper",
+    "publisher_region": "Asia",
+    "international_monitoring": true,
+    "conflict_monitoring": true,
+    "source_note": "Hong Kong-based international newspaper. World reporting screened only for explicit Eastern Sudan or Sudan–Ethiopia/Eritrea border conflict coverage.",
+    "website_url": "https://www.scmp.com/"
   }
 ]
