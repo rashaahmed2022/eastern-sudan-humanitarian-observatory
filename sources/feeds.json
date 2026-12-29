@@ -223,5 +223,71 @@
     "source_type": "Eritrean diaspora media",
     "source_note": "Diaspora reporting, commentary and public debate; verify claims independently",
     "website_url": "https://asmarino.com/eng"
+  },
+  {
+    "name": "BBC News — Africa (Europe-based publisher)",
+    "feed_url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+    "publisher": "BBC News",
+    "language": "English",
+    "source_type": "International broadcaster",
+    "publisher_region": "Europe",
+    "international_monitoring": true,
+    "source_note": "UK-based international broadcaster; screened for explicit Eastern Sudan and directly related Ethiopia/Eritrea cross-border coverage.",
+    "website_url": "https://www.bbc.com/news/world/africa"
+  },
+  {
+    "name": "France 24 — Africa (Europe-based publisher)",
+    "feed_url": "https://www.france24.com/en/africa/rss",
+    "publisher": "France 24",
+    "language": "English",
+    "source_type": "International broadcaster",
+    "publisher_region": "Europe",
+    "international_monitoring": true,
+    "source_note": "France-based international broadcaster; Africa coverage screened for explicit Eastern Sudan and directly related cross-border coverage.",
+    "website_url": "https://www.france24.com/en/africa/"
+  },
+  {
+    "name": "Voice of America — Africa (Americas-based publisher)",
+    "feed_url": "https://www.voaafrica.com/api/zbi_pl-vomx-tpeqjv_",
+    "publisher": "Voice of America",
+    "language": "English",
+    "source_type": "International public broadcaster",
+    "publisher_region": "Americas",
+    "international_monitoring": true,
+    "source_note": "US-based public international broadcaster; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
+    "website_url": "https://www.voaafrica.com/"
+  },
+  {
+    "name": "The New York Times — Africa (Americas-based publisher)",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml",
+    "publisher": "The New York Times",
+    "language": "English",
+    "source_type": "International newspaper",
+    "publisher_region": "Americas",
+    "international_monitoring": true,
+    "source_note": "US-based newspaper; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
+    "website_url": "https://www.nytimes.com/section/world/africa"
+  },
+  {
+    "name": "Xinhua — World (Asia-based publisher)",
+    "feed_url": "https://www.xinhuanet.com/english/rss/worldrss.xml",
+    "publisher": "Xinhua News Agency",
+    "language": "English",
+    "source_type": "International news agency",
+    "publisher_region": "Asia",
+    "international_monitoring": true,
+    "source_note": "China-based news agency; world reporting screened for explicit Eastern Sudan and directly related cross-border coverage. Attribute its reporting to the publisher.",
+    "website_url": "https://english.news.cn/"
+  },
+  {
+    "name": "NHK World Radio Japan — English News (Asia-based publisher)",
+    "feed_url": "https://www3.nhk.or.jp/rj/podcast/rss/english.xml",
+    "publisher": "NHK World-Japan",
+    "language": "English",
+    "source_type": "Public broadcaster",
+    "publisher_region": "Asia",
+    "international_monitoring": true,
+    "source_note": "Japan-based public broadcaster; English news feed screened for explicit Eastern Sudan and directly related cross-border coverage.",
+    "website_url": "https://www3.nhk.or.jp/nhkworld/en/news/"
   }
 ]
