@@ -1,15 +1,43 @@
 {
   "title": "Eastern Sudan Humanitarian Monitor",
   "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-  "generated_at_utc": "2026-12-29T06:02:26Z",
+  "generated_at_utc": "2026-12-29T06:04:13Z",
   "reporting_window": "Items published in the last 90 days, plus entries without a publication date",
   "source_count": 34,
-  "successful_sources": 26,
-  "entries_scanned": 379,
-  "keyword_matches": 105,
-  "unique_article_count": 54,
-  "conflict_update_count": 7,
+  "successful_sources": 27,
+  "entries_scanned": 389,
+  "keyword_matches": 106,
+  "unique_article_count": 55,
+  "conflict_update_count": 13,
   "conflict_updates": [
+    {
+      "id": "8f3a85b39c99e897",
+      "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+      "excerpt": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes. And in Kinshasa, br",
+      "published_raw": "Tue, 29 Dec 2026 00:38:49 GMT",
+      "published_utc": "2026-12-29T00:38:49Z",
+      "published_date": "2026-12-29",
+      "publisher": "France 24",
+      "source_feed": "France 24 — Africa (Europe-based publisher)",
+      "source_type": "International broadcaster",
+      "source_note": "France-based international broadcaster; Africa coverage screened for explicit Eastern Sudan and directly related cross-border coverage.",
+      "source_country": "",
+      "publisher_region": "Europe",
+      "international_monitoring": true,
+      "conflict_monitoring": true,
+      "source_website": "https://www.france24.com/en/africa/",
+      "language": "English",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "international"
+    },
     {
       "id": "259b290d5175be0f",
       "title": "ارتفاع عدد النازحين من باسندة والقلابات إلى 10 آلاف",
@@ -37,7 +65,37 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "de9ca9395b58063c",
+      "title": "Maintaining Focus on the Aggression to Secure Victory",
+      "excerpt": "Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations fighting under their command. We pray for God’s mercy upon the martyrs of our nation and beseech Him to grant the wounded a speedy recovery. We thank God for raising men to defend this beleaguered nation. These men […] Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations f",
+      "published_raw": "Mon, 28 Dec 2026 10:32:48 +0000",
+      "published_utc": "2026-12-28T10:32:48Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/maintaining-focus-on-the-aggression-to-secure-victory/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Shelter and non-food items"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -67,7 +125,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -95,8 +153,122 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
+    },
+    {
+      "id": "278ce01cb7646efc",
+      "title": "Urgent UN Security Council Meeting at Sudan’s Request on Tensions Along Eastern Border",
+      "excerpt": "New York -Sudanhorizon The UN Security Council will hold an urgent meeting this evening (Monday) on the situation along the Sudanese-Ethiopian border, under the agenda item “Peace and Security in Africa.” Sudan requested this urgent meeting in a letter dated December 24. The Security Council website indicated that in its letter of December 24, […] New York -Sudanhorizon The UN Security Council will hold an urgent mee",
+      "published_raw": "Mon, 28 Dec 2026 10:06:51 +0000",
+      "published_utc": "2026-12-28T10:06:51Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/urgent-un-security-council-meeting-at-sudans-request-on-tensions-along-eastern-border/",
+      "geography": [
+        "Gedaref",
+        "Ethiopia"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "4c4d4a8bb77cd342",
+      "title": "The Functional State … From Manufacturing Pretexts to Self-Destruction!",
+      "excerpt": "Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime Minister reportedly said: “Accusing us of supporting the Rapid Support Forces (RSF) is illogical. Had we done so, Burhan’s forces would not have been able to hold out.” What an irony! His government has been accused of supporting the Dagalo […] Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime",
+      "published_raw": "Mon, 28 Dec 2026 10:04:18 +0000",
+      "published_utc": "2026-12-28T10:04:18Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/the-functional-state-from-manufacturing-pretexts-to-self-destruction/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Shelter and non-food items"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "52b4c2668f99ce57",
+      "title": "Egypt Warns of Measures if Regional Aggression is Launched Against Sudanese Territory",
+      "excerpt": "Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for Sudanese Affairs, Hani Salah, held an urgent meeting with the ambassadors of the member states of the UN Security Council, the European Union delegation, and the ambassador of Burundi, whose country holds the presidency of the African Union, to discuss the latest developments in Sudan, […] Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for",
+      "published_raw": "Mon, 28 Dec 2026 10:02:50 +0000",
+      "published_utc": "2026-12-28T10:02:50Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/egypt-warns-of-measures-if-regional-aggression-is-launched-against-sudanese-territory/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "8e700232917a34e4",
+      "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+      "excerpt": "The diplomatic row comes amid escalating fighting along the border between the two countries.",
+      "published_raw": "Mon, 28 Dec 2026 06:34:34 GMT",
+      "published_utc": "2026-12-28T06:34:34Z",
+      "published_date": "2026-12-28",
+      "publisher": "BBC News",
+      "source_feed": "BBC News — Africa (Europe-based publisher)",
+      "source_type": "International broadcaster",
+      "source_note": "UK-based international broadcaster; screened for explicit Eastern Sudan and directly related Ethiopia/Eritrea cross-border coverage.",
+      "source_country": "",
+      "publisher_region": "Europe",
+      "international_monitoring": true,
+      "conflict_monitoring": true,
+      "source_website": "https://www.bbc.com/news/world/africa",
+      "language": "English",
+      "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "international"
     },
     {
       "id": "d93adb25be85db2e",
@@ -125,7 +297,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "international"
     },
     {
@@ -153,8 +325,36 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
+    },
+    {
+      "id": "a9fca5e604be78a5",
+      "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "excerpt": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border. Fighters with the paramilitary Rapid Support Forces in Sudan’s Darfur region in November.",
+      "published_raw": "Sun, 27 Dec 2026 19:34:21 +0000",
+      "published_utc": "2026-12-27T19:34:21Z",
+      "published_date": "2026-12-27",
+      "publisher": "The New York Times",
+      "source_feed": "The New York Times — Africa (Americas-based publisher)",
+      "source_type": "International newspaper",
+      "source_note": "US-based newspaper; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
+      "source_country": "",
+      "publisher_region": "Americas",
+      "international_monitoring": true,
+      "conflict_monitoring": true,
+      "source_website": "https://www.nytimes.com/section/world/africa",
+      "language": "English",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "international"
     },
     {
       "id": "cb4419132b6c6584",
@@ -183,65 +383,32 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
-      "update_stream": "regional"
-    },
-    {
-      "id": "0783be9859f7a902",
-      "title": "Above the Clouds: Asmara, Eritrea’s Sunlit Sky Island",
-      "excerpt": "Eritrea is a nation intimately shaped by the water. Along its sweeping eastern border, more than a thousand kilometers of Red Sea coastline meet warm, crystalline waters, giving rise to the sun-drenched coral islands of the Dahlak Archipelago and historic port cities like Massawa. Yet far above the shoreline, perched over 2,300 meters into the […] Eritrea is a nation intimately shaped by the water. Along its sweeping",
-      "published_raw": "Fri, 25 Dec 2026 08:32:35 +0000",
-      "published_utc": "2026-12-25T08:32:35Z",
-      "published_date": "2026-12-25",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/25/above-the-clouds-asmara-eritreas-sunlit-sky-island/",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [
-        "WASH"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     }
   ],
   "geography": [
     {
       "name": "Sudan — other/unspecified",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Ethiopia",
-      "count": 21
+      "count": 25
+    },
+    {
+      "name": "Gedaref",
+      "count": 6
     },
     {
       "name": "Eritrea",
       "count": 6
-    },
-    {
-      "name": "Gedaref",
-      "count": 5
-    },
-    {
-      "name": "Red Sea",
-      "count": 1
     }
   ],
   "topics": [
     {
       "name": "Displacement and mobility",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Food security and nutrition",
@@ -253,7 +420,7 @@
     },
     {
       "name": "Shelter and non-food items",
-      "count": 7
+      "count": 8
     },
     {
       "name": "WASH",
@@ -261,7 +428,7 @@
     },
     {
       "name": "Livelihoods and markets",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Education",
@@ -589,7 +756,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "matches": 9,
+      "matches": 10,
       "unsafe_items_skipped": 0
     },
     {
@@ -705,7 +872,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 32,
       "matches": 2,
@@ -722,7 +889,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 30,
       "matches": 5,
@@ -739,7 +906,7 @@
       "source_country": "",
       "publisher_region": "Americas",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 20,
       "matches": 2,
@@ -756,7 +923,7 @@
       "source_country": "",
       "publisher_region": "Americas",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 20,
       "matches": 3,
@@ -825,8 +992,8 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "error",
-      "entries_checked": 0,
+      "status": "ok",
+      "entries_checked": 10,
       "matches": 0,
       "unsafe_items_skipped": 0
     },
@@ -848,7 +1015,7 @@
       "unsafe_items_skipped": 0
     }
   ],
-  "overview": "The 26 reachable feeds returned 379 entries in this snapshot. 54 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
+  "overview": "The 27 reachable feeds returned 389 entries in this snapshot. 55 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
   "items": [
     {
       "id": "8f3a85b39c99e897",
@@ -864,7 +1031,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.france24.com/en/africa/",
       "language": "English",
       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
@@ -875,7 +1042,8 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "international"
     },
     {
       "id": "a6dd47a656eae581",
@@ -901,7 +1069,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "259b290d5175be0f",
@@ -930,7 +1098,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -961,7 +1129,95 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
+    },
+    {
+      "id": "de9ca9395b58063c",
+      "title": "Maintaining Focus on the Aggression to Secure Victory",
+      "excerpt": "Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations fighting under their command. We pray for God’s mercy upon the martyrs of our nation and beseech Him to grant the wounded a speedy recovery. We thank God for raising men to defend this beleaguered nation. These men […] Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations f",
+      "published_raw": "Mon, 28 Dec 2026 10:32:48 +0000",
+      "published_utc": "2026-12-28T10:32:48Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/maintaining-focus-on-the-aggression-to-secure-victory/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Shelter and non-food items"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "6ffeeb4da5be7e02",
+      "title": "Customer Data Update Deadline Extended to Jan 2027—But One-Size-Fits-All Approach Risks Unfair Outcomes (2/3)",
+      "excerpt": "Dr Marwa Fouad Qabbani The Central Bank’s responsibility does not end with setting a deadline for updating customer account information and issuing regulatory directives. It also extends to ensuring that the regulatory and technological environment is in place to enable banks to carry out the update process without infringing on customers’ rights or disrupting […] Dr Marwa Fouad Qabbani The Central Bank’s responsibil",
+      "published_raw": "Mon, 28 Dec 2026 10:30:21 +0000",
+      "published_utc": "2026-12-28T10:30:21Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/customer-data-update-deadline-extended-to-jan-2027-but-one-size-fits-all-approach-risks-unfair-outcomes-2-3/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z"
+    },
+    {
+      "id": "74e5c7f312acc720",
+      "title": "Why Doesn’t Our Prime Minister Follow President Mubarak’s Example?",
+      "excerpt": "Muhannad Awad Mahmoud In several of my previous articles, I have called for the Sudanese private sector to be involved in economic policymaking. I went further, advocating that the Ministers of Trade, Industry and Agriculture be drawn from businesspeople with successful track records and practical experience in these sectors. As I have continued to […] Muhannad Awad Mahmoud In several of my previous articles, I have ",
+      "published_raw": "Mon, 28 Dec 2026 10:29:52 +0000",
+      "published_utc": "2026-12-28T10:29:52Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/why-doesnt-our-prime-minister-follow-president-mubaraks-example/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Health and epidemics",
+        "Shelter and non-food items",
+        "Livelihoods and markets"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "4631d6009f5779e3",
@@ -990,7 +1246,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -1018,7 +1274,93 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "278ce01cb7646efc",
+      "title": "Urgent UN Security Council Meeting at Sudan’s Request on Tensions Along Eastern Border",
+      "excerpt": "New York -Sudanhorizon The UN Security Council will hold an urgent meeting this evening (Monday) on the situation along the Sudanese-Ethiopian border, under the agenda item “Peace and Security in Africa.” Sudan requested this urgent meeting in a letter dated December 24. The Security Council website indicated that in its letter of December 24, […] New York -Sudanhorizon The UN Security Council will hold an urgent mee",
+      "published_raw": "Mon, 28 Dec 2026 10:06:51 +0000",
+      "published_utc": "2026-12-28T10:06:51Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/urgent-un-security-council-meeting-at-sudans-request-on-tensions-along-eastern-border/",
+      "geography": [
+        "Gedaref",
+        "Ethiopia"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "4c4d4a8bb77cd342",
+      "title": "The Functional State … From Manufacturing Pretexts to Self-Destruction!",
+      "excerpt": "Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime Minister reportedly said: “Accusing us of supporting the Rapid Support Forces (RSF) is illogical. Had we done so, Burhan’s forces would not have been able to hold out.” What an irony! His government has been accused of supporting the Dagalo […] Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime",
+      "published_raw": "Mon, 28 Dec 2026 10:04:18 +0000",
+      "published_utc": "2026-12-28T10:04:18Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/the-functional-state-from-manufacturing-pretexts-to-self-destruction/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Shelter and non-food items"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "52b4c2668f99ce57",
+      "title": "Egypt Warns of Measures if Regional Aggression is Launched Against Sudanese Territory",
+      "excerpt": "Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for Sudanese Affairs, Hani Salah, held an urgent meeting with the ambassadors of the member states of the UN Security Council, the European Union delegation, and the ambassador of Burundi, whose country holds the presidency of the African Union, to discuss the latest developments in Sudan, […] Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for",
+      "published_raw": "Mon, 28 Dec 2026 10:02:50 +0000",
+      "published_utc": "2026-12-28T10:02:50Z",
+      "published_date": "2026-12-28",
+      "publisher": "Sudan Horizon",
+      "source_feed": "Sudan Horizon — English",
+      "source_type": "Sudanese news publisher",
+      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanhorizon.com/",
+      "language": "English",
+      "url": "https://sudanhorizon.com/egypt-warns-of-measures-if-regional-aggression-is-launched-against-sudanese-territory/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -1035,7 +1377,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.bbc.com/news/world/africa",
       "language": "English",
       "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
@@ -1046,7 +1388,8 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "international"
     },
     {
       "id": "d93adb25be85db2e",
@@ -1075,7 +1418,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "international"
     },
     {
@@ -1103,7 +1446,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -1120,7 +1463,7 @@
       "source_country": "",
       "publisher_region": "Americas",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.nytimes.com/section/world/africa",
       "language": "English",
       "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
@@ -1131,7 +1474,8 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z",
+      "update_stream": "international"
     },
     {
       "id": "cb4419132b6c6584",
@@ -1160,7 +1504,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
+      "collected_at_utc": "2026-12-29T06:04:13Z",
       "update_stream": "regional"
     },
     {
@@ -1190,7 +1534,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "4edc55ff1be3e62a",
@@ -1216,92 +1560,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
-    },
-    {
-      "id": "4d17d036b6659cd3",
-      "title": "Economists: Financing Budget Deficits Through Bonds and Sukuk Would Reduce Borrowing from the Central Bank",
-      "excerpt": "Sudanhorizon – Hala Hamza Economic experts have described the Finance Ministry’s plan to issue financial securities in early January 2027, direct them towards financing the budget and establish a financing fund as a sound measure. However, they told Sudanhorizon that implementation would be difficult amid a lack of confidence, with investors potentially reluctant to purchase […] Sudanhorizon – Hala Hamza Economic exp",
-      "published_raw": "Sun, 27 Dec 2026 17:14:26 +0000",
-      "published_utc": "2026-12-27T17:14:26Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/economists-financing-budget-deficits-through-bonds-and-sukuk-would-reduce-borrowing-from-the-central-bank/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Shelter and non-food items",
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
-    },
-    {
-      "id": "6330f53736128791",
-      "title": "Red Sea Customs Achieves 98% of Revenue Target by Early December",
-      "excerpt": "Port Sudan – Sudanhorizon The General Administration of Red Sea Customs announced that it had achieved approximately 98% of its revenue collection target as of 1 December, affirming that the role of customs extends beyond revenue collection to protecting the economy and society, combating smuggling and strengthening oversight, while accelerating the pace of technological modernisation […] Port Sudan – Sudanhorizon Th",
-      "published_raw": "Sun, 27 Dec 2026 14:34:23 +0000",
-      "published_utc": "2026-12-27T14:34:23Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/red-sea-customs-achieves-98-of-revenue-target-by-early-december/",
-      "geography": [
-        "Red Sea"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
-    },
-    {
-      "id": "65a31f4d3e3b5aa8",
-      "title": "How Do We Move from Financing the Deficit to Financing Production?",
-      "excerpt": "Assoc. Prof. Mohamed Al-Shater Al-Amin The Central Bank of Sudan’s announcement that it will resume issuing government securities in early January 2027 represents an important opportunity to revitalise the domestic financing market, mobilise national savings, and provide instruments to manage liquidity and finance the state’s needs. However, the more important question is not when issuances […] Assoc. Prof. Mohamed A",
-      "published_raw": "Sun, 27 Dec 2026 13:08:26 +0000",
-      "published_utc": "2026-12-27T13:08:26Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/how-do-we-move-from-financing-the-deficit-to-financing-production/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Health and epidemics",
-        "Shelter and non-food items",
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "39f30394846bd6be",
@@ -1329,59 +1588,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
-    },
-    {
-      "id": "e0f3626825090dbb",
-      "title": "Has Manchester City’s dispute with the Premier League cast a shadow over Lana Nusseibeh’s nomination?",
-      "excerpt": "Sudanhorizon– Mohamed Othman Adam The British newspaper The Telegraph, in an article published yesterday (Saturday), stated that Abu Dhabi is displeased after Britain withdrew its support for the Emirati candidate, Lana Nusseibeh, for the position of UN Secretary-General. It added that reports indicate the Emirati government is shocked by the UK’s move to obstruct […] Sudanhorizon– Mohamed Othman Adam The British new",
-      "published_raw": "Sun, 27 Dec 2026 10:18:29 +0000",
-      "published_utc": "2026-12-27T10:18:29Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/has-manchester-citys-dispute-with-the-premier-league-cast-a-shadow-over-lana-nusseibehs-nomination/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
-    },
-    {
-      "id": "3766c4cfa0cc5db3",
-      "title": "Sudan Condemns Missile Attack on Saudi Arabia and Affirms Full Solidarity with the Kingdom",
-      "excerpt": "Khartoum – Sudanhorizon The Sudanese government has condemned the missile attack that targeted the Kingdom of Saudi Arabia, resulting in casualties, injuries, and material damage to civilian infrastructure in Riyadh. In a statement issued on Saturday, the Ministry of Foreign Affairs and International Cooperation expressed Sudan’s sincere condolences and sympathy to the government and […] Khartoum – Sudanhorizon The S",
-      "published_raw": "Sun, 27 Dec 2026 10:15:11 +0000",
-      "published_utc": "2026-12-27T10:15:11Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/sudan-condemns-missile-attack-on-saudi-arabia-and-affirms-full-solidarity-with-the-kingdom/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "801122296dc558ae",
@@ -1407,7 +1614,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "f068a00dec32a819",
@@ -1433,7 +1640,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "0783be9859f7a902",
@@ -1461,8 +1668,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z",
-      "update_stream": "regional"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "67a0507a516490af",
@@ -1491,7 +1697,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "b1166369baa0a219",
@@ -1519,7 +1725,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "73906b938b0db2ef",
@@ -1549,7 +1755,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "cef96800f3263552",
@@ -1577,7 +1783,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "4e316974a71c311f",
@@ -1593,7 +1799,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.france24.com/en/africa/",
       "language": "English",
       "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
@@ -1606,7 +1812,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "f0a7f3be5e0a7669",
@@ -1632,7 +1838,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "2c5d2e0e53fc3907",
@@ -1658,7 +1864,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "6b002da19c38c3b6",
@@ -1674,7 +1880,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.france24.com/en/africa/",
       "language": "English",
       "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
@@ -1687,7 +1893,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "8bd86f2c6588ac7c",
@@ -1718,7 +1924,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "7ea2fa286bcdb585",
@@ -1734,7 +1940,7 @@
       "source_country": "",
       "publisher_region": "Americas",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.nytimes.com/section/world/africa",
       "language": "English",
       "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
@@ -1746,7 +1952,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "2d57c7a5e7b3ce36",
@@ -1774,7 +1980,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "32b726aa66496feb",
@@ -1790,7 +1996,7 @@
       "source_country": "",
       "publisher_region": "Americas",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.nytimes.com/section/world/africa",
       "language": "English",
       "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
@@ -1800,7 +2006,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "d65fbec59379aa04",
@@ -1816,7 +2022,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.france24.com/en/africa/",
       "language": "English",
       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
@@ -1829,7 +2035,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics, WASH. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "08ac51f564894ac0",
@@ -1845,7 +2051,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.france24.com/en/africa/",
       "language": "English",
       "url": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia",
@@ -1855,7 +2061,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "c25f651888b1415e",
@@ -1883,7 +2089,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "5f1207a7b4126b42",
@@ -1911,7 +2117,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "2db2656b9b2c4526",
@@ -1942,7 +2148,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Food security and nutrition, Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "6bee531e23e91ced",
@@ -1971,7 +2177,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "2f6539e997ca758d",
@@ -1997,7 +2203,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "05a90e408a45a84f",
@@ -2026,7 +2232,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "0805cc0f816ae4c1",
@@ -2054,7 +2260,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "01e0d15111ea62cf",
@@ -2070,7 +2276,7 @@
       "source_country": "",
       "publisher_region": "Europe",
       "international_monitoring": true,
-      "conflict_monitoring": false,
+      "conflict_monitoring": true,
       "source_website": "https://www.bbc.com/news/world/africa",
       "language": "English",
       "url": "https://www.bbc.co.uk/news/videos/cm894wg251pzo?at_medium=RSS&at_campaign=rss",
@@ -2080,7 +2286,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "d4a3165a7d34935f",
@@ -2108,7 +2314,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "1e2cbcd4d0a82b2f",
@@ -2134,7 +2340,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "881178be16c3e50c",
@@ -2162,7 +2368,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "3cd4e0e81f8faece",
@@ -2190,7 +2396,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "89be248f69cd1f32",
@@ -2216,7 +2422,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "5a880da032ee0fb4",
@@ -2247,7 +2453,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "0a8247c95568641b",
@@ -2275,7 +2481,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "c6033d22d193c75e",
@@ -2303,7 +2509,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "f65fe17f22a8f70f",
@@ -2332,7 +2538,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     },
     {
       "id": "b350b3285e0985bc",
@@ -2360,7 +2566,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-29T06:02:26Z"
+      "collected_at_utc": "2026-12-29T06:04:13Z"
     }
   ]
 }
