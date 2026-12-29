@@ -1,31 +1,31 @@
 {
-  "last_checked_utc": "2026-12-29T17:50:50Z",
+  "last_checked_utc": "2026-12-29T23:22:07Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 34,
-  "successful_sources": 26,
-  "entries_checked_in_feed_snapshots": 398,
-  "keyword_matches_in_feed_snapshots": 139,
-  "unique_relevant_items_in_snapshot": 87,
-  "eastern_sudan_conflict_updates_in_snapshot": 21,
-  "new_unique_matches_since_previous_runs": 9,
+  "successful_sources": 29,
+  "entries_checked_in_feed_snapshots": 444,
+  "keyword_matches_in_feed_snapshots": 157,
+  "unique_relevant_items_in_snapshot": 101,
+  "eastern_sudan_conflict_updates_in_snapshot": 25,
+  "new_unique_matches_since_previous_runs": 32,
   "geography_tag_counts": {
-    "Gedaref": 11,
-    "Ethiopia": 35,
-    "Sudan — other/unspecified": 57,
-    "Eritrea": 8,
-    "Red Sea": 3,
-    "Kassala": 1
+    "Sudan — other/unspecified": 61,
+    "Gedaref": 14,
+    "Red Sea": 12,
+    "Ethiopia": 39,
+    "Kassala": 4,
+    "Eritrea": 13
   },
   "humanitarian_topic_tag_counts": {
     "Health and epidemics": 13,
     "WASH": 13,
-    "Livelihoods and markets": 14,
-    "Food security and nutrition": 18,
-    "Shelter and non-food items": 9,
-    "Displacement and mobility": 20,
-    "Humanitarian access and response": 3,
-    "Protection": 5,
-    "Education": 7
+    "Protection": 4,
+    "Education": 6,
+    "Livelihoods and markets": 18,
+    "Humanitarian access and response": 4,
+    "Displacement and mobility": 19,
+    "Food security and nutrition": 21,
+    "Shelter and non-food items": 9
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [
@@ -75,11 +75,10 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": false,
-      "status": "error",
-      "entries_checked": 0,
-      "keyword_matches": 0,
-      "unsafe_items_skipped": 0,
-      "error_type": "ParseError"
+      "status": "ok",
+      "entries_checked": 30,
+      "keyword_matches": 7,
+      "unsafe_items_skipped": 0
     },
     {
       "name": "FEWS NET — Sudan",
@@ -265,7 +264,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 12,
-      "keyword_matches": 11,
+      "keyword_matches": 9,
       "unsafe_items_skipped": 0
     },
     {
@@ -282,8 +281,8 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 40,
-      "keyword_matches": 33,
-      "unsafe_items_skipped": 6
+      "keyword_matches": 34,
+      "unsafe_items_skipped": 5
     },
     {
       "name": "Darfur24 — Arabic",
@@ -297,11 +296,10 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "error",
-      "entries_checked": 0,
-      "keyword_matches": 0,
-      "unsafe_items_skipped": 0,
-      "error_type": "TimeoutError"
+      "status": "ok",
+      "entries_checked": 10,
+      "keyword_matches": 6,
+      "unsafe_items_skipped": 0
     },
     {
       "name": "Alrakoba — Arabic",
@@ -455,11 +453,10 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "error",
-      "entries_checked": 0,
-      "keyword_matches": 0,
-      "unsafe_items_skipped": 0,
-      "error_type": "URLError"
+      "status": "ok",
+      "entries_checked": 6,
+      "keyword_matches": 5,
+      "unsafe_items_skipped": 0
     },
     {
       "name": "BBC News — Africa (Europe-based publisher)",
@@ -595,7 +592,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 0,
+      "keyword_matches": 1,
       "unsafe_items_skipped": 0
     },
     {
