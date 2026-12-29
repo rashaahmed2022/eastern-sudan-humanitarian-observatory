@@ -1,31 +1,30 @@
 {
-  "last_checked_utc": "2026-12-29T08:11:55Z",
+  "last_checked_utc": "2026-12-29T09:21:48Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 34,
-  "successful_sources": 28,
-  "entries_checked_in_feed_snapshots": 415,
-  "keyword_matches_in_feed_snapshots": 145,
-  "unique_relevant_items_in_snapshot": 88,
-  "eastern_sudan_conflict_updates_in_snapshot": 32,
-  "new_unique_matches_since_previous_runs": 6,
+  "successful_sources": 25,
+  "entries_checked_in_feed_snapshots": 381,
+  "keyword_matches_in_feed_snapshots": 124,
+  "unique_relevant_items_in_snapshot": 67,
+  "eastern_sudan_conflict_updates_in_snapshot": 16,
+  "new_unique_matches_since_previous_runs": 3,
   "geography_tag_counts": {
-    "Gedaref": 14,
-    "Ethiopia": 42,
-    "Sudan — other/unspecified": 59,
-    "Kassala": 1,
+    "Sudan — other/unspecified": 49,
+    "Gedaref": 6,
+    "Ethiopia": 27,
     "Red Sea": 2,
-    "Eritrea": 6
+    "Eritrea": 2
   },
   "humanitarian_topic_tag_counts": {
-    "Displacement and mobility": 25,
-    "Livelihoods and markets": 8,
-    "Food security and nutrition": 14,
     "Humanitarian access and response": 2,
-    "WASH": 10,
-    "Health and epidemics": 10,
-    "Protection": 4,
-    "Shelter and non-food items": 10,
-    "Education": 6
+    "Displacement and mobility": 15,
+    "WASH": 7,
+    "Protection": 2,
+    "Health and epidemics": 8,
+    "Education": 4,
+    "Livelihoods and markets": 7,
+    "Food security and nutrition": 11,
+    "Shelter and non-food items": 6
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [
@@ -263,10 +262,11 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "ok",
-      "entries_checked": 12,
-      "keyword_matches": 11,
-      "unsafe_items_skipped": 0
+      "status": "error",
+      "entries_checked": 0,
+      "keyword_matches": 0,
+      "unsafe_items_skipped": 0,
+      "error_type": "TimeoutError"
     },
     {
       "name": "Sudanile — Arabic",
@@ -297,10 +297,11 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "ok",
-      "entries_checked": 10,
-      "keyword_matches": 5,
-      "unsafe_items_skipped": 0
+      "status": "error",
+      "entries_checked": 0,
+      "keyword_matches": 0,
+      "unsafe_items_skipped": 0,
+      "error_type": "HTTPError"
     },
     {
       "name": "Alrakoba — Arabic",
@@ -352,7 +353,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 10,
+      "keyword_matches": 9,
       "unsafe_items_skipped": 0
     },
     {
@@ -437,10 +438,11 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "ok",
-      "entries_checked": 10,
-      "keyword_matches": 4,
-      "unsafe_items_skipped": 0
+      "status": "error",
+      "entries_checked": 0,
+      "keyword_matches": 0,
+      "unsafe_items_skipped": 0,
+      "error_type": "ParseError"
     },
     {
       "name": "Asmarino — multilingual",
@@ -472,7 +474,7 @@
       "international_monitoring": true,
       "conflict_monitoring": true,
       "status": "ok",
-      "entries_checked": 33,
+      "entries_checked": 32,
       "keyword_matches": 3,
       "unsafe_items_skipped": 0
     },
@@ -540,7 +542,7 @@
       "international_monitoring": true,
       "conflict_monitoring": true,
       "status": "ok",
-      "entries_checked": 20,
+      "entries_checked": 19,
       "keyword_matches": 0,
       "unsafe_items_skipped": 0
     },
