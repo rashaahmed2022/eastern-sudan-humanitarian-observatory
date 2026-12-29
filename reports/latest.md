@@ -1,6 +1,6 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2026-12-28T17:38:24Z  
+**Generated:** 2026-12-29T01:42:11Z  
 **Sources:** 20 of 25 feeds reachable  
 **Screened items:** 78 distinct feed items
 
@@ -14,25 +14,98 @@ The 20 reachable feeds returned 252 entries in this snapshot. 78 distinct recent
 
 ### Geographic references
 
-- **Sudan — other/unspecified:** 55 item tags
-- **Ethiopia:** 32 item tags
-- **Gedaref:** 8 item tags
+- **Sudan — other/unspecified:** 54 item tags
+- **Ethiopia:** 33 item tags
+- **Gedaref:** 10 item tags
 - **Eritrea:** 6 item tags
 - **Red Sea:** 4 item tags
+- **Kassala:** 1 item tags
 
 ### Humanitarian topics
 
-- **Displacement and mobility:** 17 item tags
-- **Food security and nutrition:** 12 item tags
-- **Health and epidemics:** 11 item tags
-- **WASH:** 10 item tags
-- **Livelihoods and markets:** 8 item tags
-- **Education:** 7 item tags
-- **Shelter and non-food items:** 6 item tags
+- **Displacement and mobility:** 22 item tags
+- **Food security and nutrition:** 14 item tags
+- **Shelter and non-food items:** 10 item tags
+- **Health and epidemics:** 10 item tags
+- **WASH:** 9 item tags
+- **Livelihoods and markets:** 7 item tags
+- **Education:** 6 item tags
+- **Protection:** 4 item tags
 - **Humanitarian access and response:** 2 item tags
-- **Protection:** 2 item tags
 
 ## Recent source items
+
+### (18) عاما من البث : قيادات نسوية وناشطات : (دبنقا) صوت النساء
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Radio Dabanga  
+**Published:** 2026-12-28  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Displacement and mobility  
+**Source:** https://www.dabangasudan.org/ar/all-news/article/18-%d8%b9%d8%a7%d9%85%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%ab-%d9%82%d9%8a%d8%a7%d8%af%d8%a7%d8%aa-%d9%86%d8%b3%d9%88%d9%8a%d8%a9-%d9%88%d9%86%d8%a7%d8%b4%d8%b7%d8%a7%d8%aa-%d8%af%d8%a8
+
+> الخرطوم : أمستردام:28 ديسمبر 2026:راديو دبنقا مثلت المرأة السودانية دورا رئيسا وقياديا بارزا خلال ثورة... The post (18) عاما من البث : قيادات نسوية وناشطات : (دبنقا) صوت النساء appeared first on Dabanga Radio TV Online . الخرطوم : أمستردام:28 ديسمبر 2026:راديو دبنقا مثلت المرأة السودانية دورا رئيسا وقياديا بارزا خلال ثورة سبتمبر التي أطاحت بنظام المخلوع عمر البشير . وتحولت جسدها لساحة معركة في حروب السودان الممتدة ضد
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
+
+### نزوح أكثر من 10 آلاف شخص من القرى الحدودية بالقضارف
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Radio Dabanga  
+**Published:** 2026-12-28  
+**Geographic tags:** Gedaref, Kassala, Red Sea, Ethiopia  
+**Topic tags:** Displacement and mobility  
+**Source:** https://www.dabangasudan.org/ar/all-news/article/%d9%86%d8%b2%d9%88%d8%ad-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-10-%d8%a2%d9%84%d8%a7%d9%81-%d8%b4%d8%ae%d8%b5-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a
+
+> القضارف – 28 ديسمبر 2026 – راديو دبنقاكشفت المنظمة الدولية للهجرة عن نزوح 2,550 شخصاً... The post نزوح أكثر من 10 آلاف شخص من القرى الحدودية بالقضارف appeared first on Dabanga Radio TV Online . القضارف – 28 ديسمبر 2026 – راديو دبنقا كشفت المنظمة الدولية للهجرة عن نزوح 2,550 شخصاً إضافياً من منطقة باسندة والقرى المجاورة لها يوم السبت، بينما نزح ألف شخص من منطقة دوكة وعدد من القرى المجاورة لها في محلية القلابات الشرقية
+Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
+
+### القضارف: نزوح جماعي من القرى الحدودية..والحرب تصل إلى تفاصيل الحياة
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Radio Dabanga  
+**Published:** 2026-12-28  
+**Geographic tags:** Gedaref, Ethiopia  
+**Topic tags:** Displacement and mobility, Food security and nutrition, Shelter and non-food items, Livelihoods and markets  
+**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d9%86%d8%b2%d9%88%d8%ad-%d8%ac%d9%85%d8%a7%d8%b9%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a%d8%a9-%d9%88
+
+> القضارف: 28 ديسمبر 2026 – راديو دبنقا قالت مصادر محلية من مدينة القضارف إن عدداً... The post القضارف: نزوح جماعي من القرى الحدودية..والحرب تصل إلى تفاصيل الحياة appeared first on Dabanga Radio TV Online . القضارف: 28 ديسمبر 2026 – راديو دبنقا قالت مصادر محلية من مدينة القضارف إن عدداً من مواطني الولاية نزحوا إلى ولايات أخرى أكثر أماناً، بعد أن بدأت المعارك في المناطق الحدودية مع إثيوبيا، في وقت تستمر فيه موجات النزوح
+Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.
+
+### تقرير السودان للأمم المتحدة : 385 دعوى ضد نظاميين ضمن 149 ألف دعوى جنائية
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Radio Dabanga  
+**Published:** 2026-12-28  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Displacement and mobility, Protection, Education, Shelter and non-food items  
+**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%84%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-385-%d8%af%d8%b9%d9%88%d9%89-%d8%b6%d8%af-%d9%86
+
+> أمستردام : جنيف : كمبالا | الاثنين 28 ديسمبر 2026 | راديو دبنقاكشف التقرير الوطني... The post تقرير السودان للأمم المتحدة : 385 دعوى ضد نظاميين ضمن 149 ألف دعوى جنائية appeared first on Dabanga Radio TV Online . أمستردام : جنيف : كمبالا | الاثنين 28 ديسمبر 2026 | راديو دبنقا كشف التقرير الوطني الرابع للسودان المقدم إلى مجلس حقوق الإنسان التابع للأمم المتحدة عن تسجيل 149,860 دعوى جنائية حتى نهاية مايو 2026، من بينها 3
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Protection, Education, Shelter and non-food items. This is a discovery label, not independent verification.
+
+### القضاء السوداني يقرّ منح الوثائق الرسمية للأطفال “خارج إطار الزوجية”
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Radio Dabanga  
+**Published:** 2026-12-28  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Health and epidemics, Protection  
+**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%8a%d9%82%d8%b1%d9%91-%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b1%d8%b3
+
+> أمستردام: الإثنين 28 ديسمبر 2026م – راديو دبنقاتقرير: سليمان سريأصدرت السلطة القضائية توجيهاً بتخصيص قاضٍ... The post القضاء السوداني يقرّ منح الوثائق الرسمية للأطفال “خارج إطار الزوجية” appeared first on Dabanga Radio TV Online . أمستردام: الإثنين 28 ديسمبر 2026م – راديو دبنقا تقرير: سليمان سري أصدرت السلطة القضائية توجيهاً بتخصيص قاضٍ بمحكمة الأحوال الشخصية في كل مدينة، لتلقي الإشهاد بإقرارات واقعة ميلاد الأطفال من
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Protection. This is a discovery label, not independent verification.
+
+### جولة السودان اليوم | 28-12-2026
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Radio Dabanga  
+**Published:** 2026-12-28  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Displacement and mobility, Food security and nutrition, Shelter and non-food items  
+**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%8a%d9%88%d9%85-28-12-2026
+
+> جولة السودان اليوم | الاثنين 28 ديسمبر 2026 م محتوى الجولة: 1- التطورات في شرق... The post جولة السودان اليوم | 28-12-2026 appeared first on Dabanga Radio TV Online . جولة السودان اليوم | الاثنين 28 ديسمبر 2026 م محتوى الجولة: 1- التطورات في شرق السودان ونتائجها المحتملة: دكتور حمد بابكر القيادي بحزب البعث العربي الاشتراكي. 2- المواطنون في الخوي يتعرضون لانتهكات واعمال نهب: عزام حامد المتحدث باسم غرفة طوارئ دار حمر. 
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Shelter and non-food items. This is a discovery label, not independent verification.
 
 ### Activity assessment meeting of Gash Barka Region
 
@@ -46,6 +119,42 @@ The 20 reachable feeds returned 252 entries in this snapshot. 78 distinct recent
 > Barentu, 28 December 2026 – The Gash Barka Region administration held its annual activity assessment meeting to review the implementation of programs for 2026 in terms of achievements registered and challenges encountered, as well as to discuss programs for 2027. At the meeting, reports were presented focusing on efforts to establish pre-schools at the administrative […] Barentu, 28 December 2026 – The Gash Barka Reg
 Automated screening identified possible relevance to Eritrea, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.
 
+### Maintaining Focus on the Aggression to Secure Victory
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-28  
+**Geographic tags:** Ethiopia, Sudan — other/unspecified  
+**Topic tags:** Shelter and non-food items  
+**Source:** https://sudanhorizon.com/maintaining-focus-on-the-aggression-to-secure-victory/
+
+> Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations fighting under their command. We pray for God’s mercy upon the martyrs of our nation and beseech Him to grant the wounded a speedy recovery. We thank God for raising men to defend this beleaguered nation. These men […] Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations f
+Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
+
+### Customer Data Update Deadline Extended to Jan 2027—But One-Size-Fits-All Approach Risks Unfair Outcomes (2/3)
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-28  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Displacement and mobility  
+**Source:** https://sudanhorizon.com/customer-data-update-deadline-extended-to-jan-2027-but-one-size-fits-all-approach-risks-unfair-outcomes-2-3/
+
+> Dr Marwa Fouad Qabbani The Central Bank’s responsibility does not end with setting a deadline for updating customer account information and issuing regulatory directives. It also extends to ensuring that the regulatory and technological environment is in place to enable banks to carry out the update process without infringing on customers’ rights or disrupting […] Dr Marwa Fouad Qabbani The Central Bank’s responsibil
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
+
+### Why Doesn’t Our Prime Minister Follow President Mubarak’s Example?
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-28  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Health and epidemics, Shelter and non-food items, Livelihoods and markets  
+**Source:** https://sudanhorizon.com/why-doesnt-our-prime-minister-follow-president-mubaraks-example/
+
+> Muhannad Awad Mahmoud In several of my previous articles, I have called for the Sudanese private sector to be involved in economic policymaking. I went further, advocating that the Ministers of Trade, Industry and Agriculture be drawn from businesspeople with successful track records and practical experience in these sectors. As I have continued to […] Muhannad Awad Mahmoud In several of my previous articles, I have 
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.
+
 ### هل يُعدم الرائد فيصل محمد زانوق… لأنه قال الحقيقة؟
 
 **Editorial status:** Requires analyst review  
@@ -57,6 +166,42 @@ Automated screening identified possible relevance to Eritrea, with topic signals
 
 > ✍️ عادل ود سهل، يكتب…هل يُعدم الرائد فيصل محمد زانوق… لأنه قال الحقيقة؟بعد اغتيال الإدارة الأهلية لقبيلة المجانين، وعلي الكجم؟ قبيلة المجانين… ومشروع نزيف الدم المستمر. من جريمة المزروب إلى محاكمة الشاهد: حين يصبح السؤال عن الدم تهمة! ﴿وَلَا تَكْتُمُوا الشَّهَادَةَ ۚ وَمَن يَكْتُمْهَا فَإِنَّهُ آثِمٌ قَلْبُهُ﴾ (البقرة: ٢٨٣) 🔹 اليوم… في مدينة مرويوأنت تقرأ […] The post هل يُعدم الرائد فيصل محمد زانوق… لأنه قال الحقيقة
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Urgent UN Security Council Meeting at Sudan’s Request on Tensions Along Eastern Border
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-28  
+**Geographic tags:** Gedaref, Ethiopia  
+**Topic tags:** Not classified  
+**Source:** https://sudanhorizon.com/urgent-un-security-council-meeting-at-sudans-request-on-tensions-along-eastern-border/
+
+> New York -Sudanhorizon The UN Security Council will hold an urgent meeting this evening (Monday) on the situation along the Sudanese-Ethiopian border, under the agenda item “Peace and Security in Africa.” Sudan requested this urgent meeting in a letter dated December 24. The Security Council website indicated that in its letter of December 24, […] New York -Sudanhorizon The UN Security Council will hold an urgent mee
+Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### The Functional State … From Manufacturing Pretexts to Self-Destruction!
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-28  
+**Geographic tags:** Ethiopia, Sudan — other/unspecified  
+**Topic tags:** Shelter and non-food items  
+**Source:** https://sudanhorizon.com/the-functional-state-from-manufacturing-pretexts-to-self-destruction/
+
+> Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime Minister reportedly said: “Accusing us of supporting the Rapid Support Forces (RSF) is illogical. Had we done so, Burhan’s forces would not have been able to hold out.” What an irony! His government has been accused of supporting the Dagalo […] Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime
+Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
+
+### Egypt Warns of Measures if Regional Aggression is Launched Against Sudanese Territory
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-28  
+**Geographic tags:** Ethiopia, Sudan — other/unspecified  
+**Topic tags:** Not classified  
+**Source:** https://sudanhorizon.com/egypt-warns-of-measures-if-regional-aggression-is-launched-against-sudanese-territory/
+
+> Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for Sudanese Affairs, Hani Salah, held an urgent meeting with the ambassadors of the member states of the UN Security Council, the European Union delegation, and the ambassador of Burundi, whose country holds the presidency of the African Union, to discuss the latest developments in Sudan, […] Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for
+Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### قوى سياسية ومدنية سودانية تحذر من اتساع رقعة الحرب بشرق السودان
 
@@ -117,90 +262,6 @@ Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea,
 
 > القاهرة – 28 ديسمبر 2026 – راديو دبنقاقال مساعد وزير الخارجية المصري لشؤون السودان إن... The post الخارجية المصرية تعقد اجتماعاً مع سفراء أجانب حول الأوضاع في شرق السودان appeared first on Dabanga Radio TV Online . القاهرة – 28 ديسمبر 2026 – راديو دبنقا قال مساعد وزير الخارجية المصري لشؤون السودان إن أي تهديد خارجي للسودان يمس صميم الأمن القومي المصري، الذي يرتبط مباشرة بالأمن القومي السوداني. وعقد مساعد وزير الخارجي
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Humanitarian access and response. This is a discovery label, not independent verification.
-
-### أطباء بلا حدود تنهي أنشطتها في مستشفى بشاير التعليمي بالخرطوم
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-28  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Health and epidemics, WASH, Education  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%a3%d8%b7%d8%a8%d8%a7%d8%a1-%d8%a8%d9%84%d8%a7-%d8%ad%d8%af%d9%88%d8%af-%d8%aa%d9%86%d9%87%d9%8a-%d8%a3%d9%86%d8%b4%d8%b7%d8%aa%d9%87%d8%a7-%d9%81%d9%8a-%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a8
-
-> الخرطوم-28 ديسمبر 2026-راديو دبنقاأعلنت منظمة أطباء بلا حدود انتهاء دعمها لمستشفى بشائر التعليمي في جنوب... The post أطباء بلا حدود تنهي أنشطتها في مستشفى بشاير التعليمي بالخرطوم appeared first on Dabanga Radio TV Online . الخرطوم-28 ديسمبر 2026-راديو دبنقا أعلنت منظمة أطباء بلا حدود انتهاء دعمها لمستشفى بشائر التعليمي في جنوب الخرطوم مبينة في الوقت نفسه أن المستشفى سيظل مفتوحاً. وسيواصل موظفو وزارة الصحة رعاية المرض
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.
-
-### استدعاء السفير السوداني من إثيوبيا للتشاور وإغلاق معبر القلابات
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-28  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d8%b3%d8%aa%d8%af%d8%b9%d8%a7%d8%a1-%d8%a7%d9%84%d8%b3%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%85%d9%86-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d9%84%d9%84
-
-> الخرطوم 27 ديسمبر2026 (راديو دبنقا)أعلن وزير الخارجية السفير محي الدين سالم استدعاء سفير السودان لدى... The post استدعاء السفير السوداني من إثيوبيا للتشاور وإغلاق معبر القلابات appeared first on Dabanga Radio TV Online . الخرطوم 27 ديسمبر2026 (راديو دبنقا) أعلن وزير الخارجية السفير محي الدين سالم استدعاء سفير السودان لدى إثيوبيا للتشاور، وإغلاق معبر القلابات المتمة، على خلفية ما وصفه بالعدوان الإثيوبي على الحدود الشر
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### مجلس الأمن والدفاع السوداني: إثيوبيا دولة معتدية على البلاد
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d9%88%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%af
-
-> الخرطوم: 27 -12-2026:راديو دبنقا أعلن مجلس الأمن والدفاع السوداني اثيوبيا دولة معتدية على البلاد مؤكداً... The post مجلس الأمن والدفاع السوداني: إثيوبيا دولة معتدية على البلاد appeared first on Dabanga Radio TV Online . الخرطوم: 27 -12-2026:راديو دبنقا أعلن مجلس الأمن والدفاع السوداني اثيوبيا دولة معتدية على البلاد مؤكداً امتلاكه الأدلة الكافية لإثبات ذلك. عقد مجلس الأمن والدفاع يوم الأحد اجتماعه الدوري بالقصر الجمهو
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### الإتحاد الأوروبي يحذر من مخاطر تداعيات الأعمال العدائية بين السودان وإثيوبيا
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%a5%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d9%85%d8%ae%d8%a7%d8%b7%d8%b1-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a%d8%a7
-
-> أمستردام-27 ديسمبر 2026-راديو دبنقاأكد الإتحاد الأوروبي أن تصاعد الأعمال العدائية التي تشمل قوات الدعم السريع... The post الإتحاد الأوروبي يحذر من مخاطر تداعيات الأعمال العدائية بين السودان وإثيوبيا appeared first on Dabanga Radio TV Online . أمستردام-27 ديسمبر 2026-راديو دبنقا أكد الإتحاد الأوروبي أن تصاعد الأعمال العدائية التي تشمل قوات الدعم السريع والقوات المسلحة السودانية على طول الحدود بين السودان وإثيوبيا ينطو
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### الأمم المتحدة: تصعيد النزاع في القضارف يمثل تهديداً مباشراً للمدنيين
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-27  
-**Geographic tags:** Gedaref, Ethiopia  
-**Topic tags:** Displacement and mobility, Health and epidemics, Education, Livelihoods and markets  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81
-
-> القضارف – 27 ديسمبر 2026 – راديو دبنقاقال مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية إن... The post الأمم المتحدة: تصعيد النزاع في القضارف يمثل تهديداً مباشراً للمدنيين appeared first on Dabanga Radio TV Online . القضارف – 27 ديسمبر 2026 – راديو دبنقا قال مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية إن التصعيد الواضح للنزاع في ولاية القضارف يشكّل تهديداً مباشراً لسلامة ورفاهية السكان المدنيين في تلك المناطق. وشنت قوات 
-Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility, Health and epidemics, Education, Livelihoods and markets. This is a discovery label, not independent verification.
-
-### ست دول عربية وإسلامية تعرب عن قلقها إزاء التطورات الأخيرة في شرق السودان
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d8%b3%d8%aa-%d8%af%d9%88%d9%84-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%88%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a%d8%a9-%d8%aa%d8%b9%d8%b1%d8%a8-%d8%b9%d9%86-%d9%82%d9%84%d9%82%d9%87%d8%a7-%d8%a5%d8%b2%d8%a7
-
-> أمستردام- 27 ديسمبر 2026-راديو دبنقاأعربت ست دول عربية وإسلامية وهي المملكة العربية السعودية وقطر و... The post ست دول عربية وإسلامية تعرب عن قلقها إزاء التطورات الأخيرة في شرق السودان appeared first on Dabanga Radio TV Online . أمستردام- 27 ديسمبر 2026-راديو دبنقا أعربت ست دول عربية وإسلامية وهي المملكة العربية السعودية وقطر و الكويت و باكستان وتركيا، عن بالغ قلقها إزاء التطورات الأخيرة على الحدود الشرقية للسودان بش
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### قيادي سياسي يقلل من أهمية جلسة مجلس الأمن بشأن السودان
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Radio Dabanga  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://www.dabangasudan.org/ar/all-news/article/%d9%82%d9%8a%d8%a7%d8%af%d9%8a-%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a-%d9%8a%d9%82%d9%84%d9%84-%d9%85%d9%86-%d8%a3%d9%87%d9%85%d9%8a%d8%a9-%d8%ac%d9%84%d8%b3%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3
-
-> أمستردام: 27 ديسمبر 2026م — راديو دبنقاقلّل القيادي في حزب البعث العربي الاشتراكي، د. أحمد... The post قيادي سياسي يقلل من أهمية جلسة مجلس الأمن بشأن السودان appeared first on Dabanga Radio TV Online . أمستردام: 27 ديسمبر 2026م — راديو دبنقا قلّل القيادي في حزب البعث العربي الاشتراكي، د. أحمد بابكر، من أهمية جلسة مجلس الأمن المقرر انعقادها يوم الاثنين، والتي جاءت استجابةً لطلب السودان لمناقشة التطورات على الحدود مع إ
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### Sudanese Defense Minister: Ethiopian Air Force Supported Attack on Our Border
 
@@ -538,42 +599,6 @@ Automated screening identified possible relevance to Ethiopia, Sudan — other/u
 > Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the draft state budget for the 2027 fiscal year, paving the way for its submission to the Council of Ministers to complete the approval process. Finance Minister Dr Jibril Ibrahim announced the decision while chairing a meeting of the Higher Budget Preparation Committee at the […] Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the 
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
-### Economists: Financing Budget Deficits Through Bonds and Sukuk Would Reduce Borrowing from the Central Bank
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Shelter and non-food items, Livelihoods and markets  
-**Source:** https://sudanhorizon.com/economists-financing-budget-deficits-through-bonds-and-sukuk-would-reduce-borrowing-from-the-central-bank/
-
-> Sudanhorizon – Hala Hamza Economic experts have described the Finance Ministry’s plan to issue financial securities in early January 2027, direct them towards financing the budget and establish a financing fund as a sound measure. However, they told Sudanhorizon that implementation would be difficult amid a lack of confidence, with investors potentially reluctant to purchase […] Sudanhorizon – Hala Hamza Economic exp
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.
-
-### Red Sea Customs Achieves 98% of Revenue Target by Early December
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Red Sea  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/red-sea-customs-achieves-98-of-revenue-target-by-early-december/
-
-> Port Sudan – Sudanhorizon The General Administration of Red Sea Customs announced that it had achieved approximately 98% of its revenue collection target as of 1 December, affirming that the role of customs extends beyond revenue collection to protecting the economy and society, combating smuggling and strengthening oversight, while accelerating the pace of technological modernisation […] Port Sudan – Sudanhorizon Th
-Automated screening identified possible relevance to Red Sea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### How Do We Move from Financing the Deficit to Financing Production?
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Health and epidemics, Shelter and non-food items, Livelihoods and markets  
-**Source:** https://sudanhorizon.com/how-do-we-move-from-financing-the-deficit-to-financing-production/
-
-> Assoc. Prof. Mohamed Al-Shater Al-Amin The Central Bank of Sudan’s announcement that it will resume issuing government securities in early January 2027 represents an important opportunity to revitalise the domestic financing market, mobilise national savings, and provide instruments to manage liquidity and finance the state’s needs. However, the more important question is not when issuances […] Assoc. Prof. Mohamed A
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.
-
 ### Escalating violence forces thousands to flee in Sudan
 
 **Editorial status:** Requires analyst review  
@@ -585,30 +610,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 
 > An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.
 Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
-
-### Has Manchester City’s dispute with the Premier League cast a shadow over Lana Nusseibeh’s nomination?
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/has-manchester-citys-dispute-with-the-premier-league-cast-a-shadow-over-lana-nusseibehs-nomination/
-
-> Sudanhorizon– Mohamed Othman Adam The British newspaper The Telegraph, in an article published yesterday (Saturday), stated that Abu Dhabi is displeased after Britain withdrew its support for the Emirati candidate, Lana Nusseibeh, for the position of UN Secretary-General. It added that reports indicate the Emirati government is shocked by the UK’s move to obstruct […] Sudanhorizon– Mohamed Othman Adam The British new
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### Sudan Condemns Missile Attack on Saudi Arabia and Affirms Full Solidarity with the Kingdom
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/sudan-condemns-missile-attack-on-saudi-arabia-and-affirms-full-solidarity-with-the-kingdom/
-
-> Khartoum – Sudanhorizon The Sudanese government has condemned the missile attack that targeted the Kingdom of Saudi Arabia, resulting in casualties, injuries, and material damage to civilian infrastructure in Riyadh. In a statement issued on Saturday, the Ministry of Foreign Affairs and International Cooperation expressed Sudan’s sincere condolences and sympathy to the government and […] Khartoum – Sudanhorizon The S
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### تَعَهُدَاتُ أَبِيْ أَحْمَدَ وَتَفَاؤُلُ مَسْعَدْ بُولُس: مِنْ إِقْلِيمِيَّةِ الحَرْبِ إِلَى إِقْلِيمِيَّةِ السَّلَامِ؟
 
@@ -783,7 +784,7 @@ Automated screening identified possible relevance to Sudan — other/unspecified
   - Coverage note: Global cholera feed screened for ESHO geography
 - **Médecins Sans Frontières** (English; International humanitarian NGO): reachable; 3 matching feed entries. [Publisher website](https://www.msf.org/) · [RSS feed](https://www.msf.org/rss/malnutrition).
   - Coverage note: Global malnutrition feed screened for ESHO geography
-- **Radio Dabanga** (Arabic; Independent Sudanese media): reachable; 12 matching feed entries. [Publisher website](https://www.dabangasudan.org/ar) · [RSS feed](https://www.dabangasudan.org/ar/feed/).
+- **Radio Dabanga** (Arabic; Independent Sudanese media): reachable; 11 matching feed entries. [Publisher website](https://www.dabangasudan.org/ar) · [RSS feed](https://www.dabangasudan.org/ar/feed/).
   - Coverage note: Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities
 - **Sudanile** (Arabic; Sudanese non-profit online newspaper): reachable; 33 matching feed entries. [Publisher website](https://sudanile.com/) · [RSS feed](https://sudanile.com/feed/).
   - Coverage note: Sudanese national and regional reporting, opinion and social coverage
@@ -793,7 +794,7 @@ Automated screening identified possible relevance to Sudan — other/unspecified
   - Coverage note: Sudanese news and commentary; attribute reports to the publisher
 - **Sudan Tribune** (English; Sudanese digital news outlet): unavailable at this check; 0 matching feed entries. [Publisher website](https://sudantribune.com/) · [RSS feed](https://sudantribune.com/feed).
   - Coverage note: Sudan, South Sudan and neighbouring-country news; South Sudan-only stories excluded from ESHO relevance matching
-- **Sudan Horizon** (English; Sudanese news publisher): reachable; 9 matching feed entries. [Publisher website](https://sudanhorizon.com/) · [RSS feed](https://sudanhorizon.com/feed/).
+- **Sudan Horizon** (English; Sudanese news publisher): reachable; 10 matching feed entries. [Publisher website](https://sudanhorizon.com/) · [RSS feed](https://sudanhorizon.com/feed/).
   - Coverage note: Sudanese public affairs, economy and regional reporting; statements remain attributed
 - **Addis Standard** (English; Ethiopian independent news publication): unavailable at this check; 0 matching feed entries. [Publisher website](https://addisstandard.com/) · [RSS feed](https://addisstandard.com/feed/).
   - Coverage note: Ethiopian public-interest, socio-political and regional reporting

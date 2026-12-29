@@ -1,29 +1,30 @@
 {
-  "last_checked_utc": "2026-12-28T17:38:24Z",
+  "last_checked_utc": "2026-12-29T01:42:11Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 25,
   "successful_sources": 20,
   "entries_checked_in_feed_snapshots": 252,
   "keyword_matches_in_feed_snapshots": 133,
   "unique_relevant_items_in_snapshot": 78,
-  "new_unique_matches_since_previous_runs": 13,
+  "new_unique_matches_since_previous_runs": 12,
   "geography_tag_counts": {
-    "Eritrea": 6,
-    "Sudan — other/unspecified": 55,
-    "Gedaref": 8,
+    "Sudan — other/unspecified": 54,
+    "Gedaref": 10,
+    "Kassala": 1,
     "Red Sea": 4,
-    "Ethiopia": 32
+    "Ethiopia": 33,
+    "Eritrea": 6
   },
   "humanitarian_topic_tag_counts": {
-    "Health and epidemics": 11,
-    "WASH": 10,
-    "Education": 7,
-    "Displacement and mobility": 17,
-    "Humanitarian access and response": 2,
-    "Livelihoods and markets": 8,
-    "Protection": 2,
-    "Food security and nutrition": 12,
-    "Shelter and non-food items": 6
+    "Displacement and mobility": 22,
+    "Food security and nutrition": 14,
+    "Shelter and non-food items": 10,
+    "Livelihoods and markets": 7,
+    "Protection": 4,
+    "Education": 6,
+    "Health and epidemics": 10,
+    "WASH": 9,
+    "Humanitarian access and response": 2
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [
@@ -206,7 +207,7 @@
       "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
       "status": "ok",
       "entries_checked": 12,
-      "keyword_matches": 12,
+      "keyword_matches": 11,
       "unsafe_items_skipped": 0
     },
     {
@@ -274,7 +275,7 @@
       "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 9,
+      "keyword_matches": 10,
       "unsafe_items_skipped": 0
     },
     {
