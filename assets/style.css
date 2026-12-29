@@ -14,3 +14,22 @@
 
 .source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.source-card{background:#fff;border:1px solid var(--line);padding:18px;min-width:0}.source-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.source-card-head h3{font:700 15px/1.4 Manrope;margin:0}.source-state{display:inline-block;white-space:nowrap;padding:5px 8px;border-radius:20px;font-size:9px;font-weight:700}.source-state.online{color:#24634b;background:#eaf5ef}.source-state.offline{color:#8b3d32;background:#faece9}.source-kind{font-size:10px;color:var(--teal);font-weight:700;margin:9px 0}.source-description{font-size:11px;color:var(--muted);line-height:1.6;margin:8px 0}.source-stats{font-size:10px;color:var(--muted);margin:10px 0}.source-links{display:flex;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}.source-links a{font-size:10px;font-weight:700;color:var(--teal)}.source-class{font-size:10px;color:#7a603e;font-weight:700;margin:5px 0}
 @media(max-width:850px){.source-grid{grid-template-columns:1fr}}
+
+
+/* Eastern Sudan current-conflict monitoring section */
+.conflict-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.conflict-panel{background:#fff;border:1px solid var(--line);padding:22px;min-width:0}
+.conflict-panel-head{border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:10px}
+.conflict-panel-head h3{font:700 19px Manrope;margin:0}
+.conflict-panel-head p{font-size:11px;color:var(--muted);margin:5px 0 0}
+.conflict-group{padding:12px 0;border-bottom:1px solid var(--line)}
+.conflict-group:last-child{border-bottom:0}
+.conflict-group-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.conflict-group-heading h4{font:700 15px Manrope;margin:0;color:var(--teal)}
+.conflict-count{font-size:10px;color:var(--muted)}
+.conflict-card{padding:14px 0;border-top:1px solid #edf0ed}
+.conflict-card:first-of-type{border-top:0}
+.conflict-title{font:700 14px/1.4 Manrope;margin:7px 0 9px}
+.conflict-title a:hover{color:var(--teal);text-decoration:underline}
+.conflict-caveat{font-size:11px;line-height:1.7;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+@media(max-width:850px){.conflict-columns{grid-template-columns:1fr}}
