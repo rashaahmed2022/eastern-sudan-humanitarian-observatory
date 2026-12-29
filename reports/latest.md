@@ -1,36 +1,36 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2026-12-29T05:57:52Z  
-**Sources:** 26 of 31 feeds reachable  
+**Generated:** 2026-12-29T06:00:17Z  
+**Sources:** 27 of 34 feeds reachable  
 **Screened items:** 65 distinct feed items
 
 > **PRELIMINARY — REQUIRES ANALYST REVIEW.** This report is automatically generated from public RSS feeds. Headlines, geography and topic labels are discovery aids, not verified findings. Read the original source and check its date and context before relying on a claim.
 
 ## Overview
 
-The 26 reachable feeds returned 345 entries in this snapshot. 65 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
+The 27 reachable feeds returned 360 entries in this snapshot. 65 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
 
 ## What the monitored feeds are covering
 
 ### Geographic references
 
-- **Sudan — other/unspecified:** 40 item tags
-- **Ethiopia:** 30 item tags
-- **Gedaref:** 9 item tags
+- **Sudan — other/unspecified:** 41 item tags
+- **Ethiopia:** 23 item tags
+- **Gedaref:** 8 item tags
 - **Eritrea:** 7 item tags
 - **Red Sea:** 3 item tags
 - **Kassala:** 1 item tags
 
 ### Humanitarian topics
 
-- **Displacement and mobility:** 20 item tags
-- **Food security and nutrition:** 14 item tags
-- **Shelter and non-food items:** 11 item tags
-- **Health and epidemics:** 10 item tags
-- **WASH:** 8 item tags
-- **Livelihoods and markets:** 6 item tags
+- **Displacement and mobility:** 19 item tags
+- **Food security and nutrition:** 17 item tags
+- **Health and epidemics:** 12 item tags
+- **WASH:** 11 item tags
+- **Shelter and non-food items:** 10 item tags
+- **Livelihoods and markets:** 8 item tags
+- **Education:** 3 item tags
 - **Protection:** 2 item tags
-- **Education:** 2 item tags
 
 ## Recent source items
 
@@ -166,42 +166,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 > Barentu, 28 December 2026 – The Gash Barka Region administration held its annual activity assessment meeting to review the implementation of programs for 2026 in terms of achievements registered and challenges encountered, as well as to discuss programs for 2027. At the meeting, reports were presented focusing on efforts to establish pre-schools at the administrative […] Barentu, 28 December 2026 – The Gash Barka Reg
 Automated screening identified possible relevance to Eritrea, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.
 
-### Maintaining Focus on the Aggression to Secure Victory
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-28  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Shelter and non-food items  
-**Source:** https://sudanhorizon.com/maintaining-focus-on-the-aggression-to-secure-victory/
-
-> Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations fighting under their command. We pray for God’s mercy upon the martyrs of our nation and beseech Him to grant the wounded a speedy recovery. We thank God for raising men to defend this beleaguered nation. These men […] Dr Al-Khidr Haroun We begin by saluting the Sudanese Armed Forces and all the supporting formations f
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Customer Data Update Deadline Extended to Jan 2027—But One-Size-Fits-All Approach Risks Unfair Outcomes (2/3)
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-28  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Displacement and mobility  
-**Source:** https://sudanhorizon.com/customer-data-update-deadline-extended-to-jan-2027-but-one-size-fits-all-approach-risks-unfair-outcomes-2-3/
-
-> Dr Marwa Fouad Qabbani The Central Bank’s responsibility does not end with setting a deadline for updating customer account information and issuing regulatory directives. It also extends to ensuring that the regulatory and technological environment is in place to enable banks to carry out the update process without infringing on customers’ rights or disrupting […] Dr Marwa Fouad Qabbani The Central Bank’s responsibil
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
-
-### Why Doesn’t Our Prime Minister Follow President Mubarak’s Example?
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-28  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Health and epidemics, Shelter and non-food items, Livelihoods and markets  
-**Source:** https://sudanhorizon.com/why-doesnt-our-prime-minister-follow-president-mubaraks-example/
-
-> Muhannad Awad Mahmoud In several of my previous articles, I have called for the Sudanese private sector to be involved in economic policymaking. I went further, advocating that the Ministers of Trade, Industry and Agriculture be drawn from businesspeople with successful track records and practical experience in these sectors. As I have continued to […] Muhannad Awad Mahmoud In several of my previous articles, I have 
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.
-
 ### من القلابات إلى القضارف.. رحلة نزوح قاسية
 
 **Editorial status:** Requires analyst review  
@@ -225,42 +189,6 @@ Automated screening identified possible relevance to Gedaref, Ethiopia, with top
 
 > أديس أبابا – دارفور24 دعا رئيس مفوضية الاتحاد الأفريقي، محمود علي يوسف، الاثنين، السودان وإثيوبيا إلى معالجة المخاوف الأمنية عبر الحوار. وتوترت العلاقات بين الخرطوم وأديس أبابا بعد شن قوات الدعم السريع هجمات على النيل الأزرق، فيما تصاعد التوتر عقب حشدها قوات على الحدود الشرقية، أعقبه شنها هجمات على القضارف. The post الاتحاد الأفريقي يطالب الخرطوم وأديس أبابا بالتهدئة appeared first on موقع دارفور٢٤ الاخباري .
 Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### Urgent UN Security Council Meeting at Sudan’s Request on Tensions Along Eastern Border
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-28  
-**Geographic tags:** Gedaref, Ethiopia  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/urgent-un-security-council-meeting-at-sudans-request-on-tensions-along-eastern-border/
-
-> New York -Sudanhorizon The UN Security Council will hold an urgent meeting this evening (Monday) on the situation along the Sudanese-Ethiopian border, under the agenda item “Peace and Security in Africa.” Sudan requested this urgent meeting in a letter dated December 24. The Security Council website indicated that in its letter of December 24, […] New York -Sudanhorizon The UN Security Council will hold an urgent mee
-Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### The Functional State … From Manufacturing Pretexts to Self-Destruction!
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-28  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Shelter and non-food items  
-**Source:** https://sudanhorizon.com/the-functional-state-from-manufacturing-pretexts-to-self-destruction/
-
-> Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime Minister reportedly said: “Accusing us of supporting the Rapid Support Forces (RSF) is illogical. Had we done so, Burhan’s forces would not have been able to hold out.” What an irony! His government has been accused of supporting the Dagalo […] Adel Al-Rifai Abu Al-Hassan A statement attributed to an adviser to the Ethiopian Prime
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Egypt Warns of Measures if Regional Aggression is Launched Against Sudanese Territory
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-28  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/egypt-warns-of-measures-if-regional-aggression-is-launched-against-sudanese-territory/
-
-> Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for Sudanese Affairs, Hani Salah, held an urgent meeting with the ambassadors of the member states of the UN Security Council, the European Union delegation, and the ambassador of Burundi, whose country holds the presidency of the African Union, to discuss the latest developments in Sudan, […] Cairo – Sudanhorizon The Egyptian Assistant Foreign Minister for
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### قوى سياسية ومدنية سودانية تحذر من اتساع رقعة الحرب بشرق السودان
 
@@ -322,18 +250,6 @@ Automated screening identified possible relevance to Ethiopia, Sudan — other/u
 > أديس أبابا –28 ديسمبر2026 راديو دبنقااتهم غيتاتشو رضا، مستشار رئيس الوزراء الإثيوبي لشؤون شرق أفريقيا،... The post مستشار آبي أحمد: سياسة البرهان الخارجية «رهينة» لمصر appeared first on Dabanga Radio TV Online . أديس أبابا –28 ديسمبر2026 راديو دبنقا اتهم غيتاتشو رضا، مستشار رئيس الوزراء الإثيوبي لشؤون شرق أفريقيا، مصر بالتحكم في القرار الخارجي للسودان. وأكد أن وجود قوات مصرية قرب الحدود الإثيوبية «خط أحمر». وقال، في 
 Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.
 
-### Sudanese Defense Minister: Ethiopian Air Force Supported Attack on Our Border
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/sudanese-defense-minister-ethiopian-air-force-supported-attack-on-our-border/
-
-> Khartoum – Sudanhorizon Sudanese Defense Minister Lieutenant General Hassan Kabaroun stated in a press conference held Sunday evening that Ethiopian warplanes “supported the attack on our border.” The Defense Minister added that closing the airspace with Ethiopia is contingent upon a clear aerial threat. He affirmed that the Sudanese army maintains complete control over the […] Khartoum – Sudanhorizon Sudanese Defens
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
 ### Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia
 
 **Editorial status:** Requires analyst review  
@@ -345,42 +261,6 @@ Automated screening identified possible relevance to Ethiopia, Sudan — other/u
 
 > The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border. Fighters with the paramilitary Rapid Support Forces in Sudan’s Darfur region in November.
 Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### Six Arab and Islamic Countries Express Concern over RSF Fighters Crossing from Ethiopia, Call for Border Security Measures
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Shelter and non-food items  
-**Source:** https://sudanhorizon.com/six-arab-and-islamic-countries-express-concern-over-rsf-fighters-crossing-from-ethiopia-call-for-border-security-measures/
-
-> Khartoum – Sudanhorizon Six countries – Egypt, Kuwait, Pakistan, Qatar, Saudi Arabia and Türkiye – have expressed deep concern over recent developments along Sudan’s eastern border, following the crossing of armed elements affiliated with the Rapid Support Forces (RSF) from Ethiopian territory into Sudan. They warned of the potential for military escalation and serious repercussions […] Khartoum – Sudanhorizon Six co
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Under Al-Burhan’s Chairmanship: Sudan Declares Ethiopia an Aggressor State, Citing Evidence of Attacks
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Shelter and non-food items  
-**Source:** https://sudanhorizon.com/under-al-burhans-chairmanship-sudan-declares-ethiopia-an-aggressor-state-citing-evidence-of-attacks/
-
-> Khartoum – Sudanhorizon Sudan’s Security and Defence Council on Sunday declared Ethiopia an “aggressor state” against Sudan, affirming that it possessed sufficient evidence to prove this and stressing that the country would take all necessary measures to protect its interests, safeguard its sovereignty, and defend its territory and people. The announcement followed the council’s regular […] Khartoum – Sudanhorizon Su
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Finance Ministry Approves 2027 State Budget Draft and Refers It to Cabinet
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/finance-ministry-approves-2027-state-budget-draft-and-refers-it-to-cabinet/
-
-> Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the draft state budget for the 2027 fiscal year, paving the way for its submission to the Council of Ministers to complete the approval process. Finance Minister Dr Jibril Ibrahim announced the decision while chairing a meeting of the Higher Budget Preparation Committee at the […] Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the 
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### Escalating violence forces thousands to flee in Sudan
 
@@ -478,6 +358,114 @@ Automated screening identified possible relevance to Ethiopia, Sudan — other/u
 > In Nyala, Sudan, a drone attack hit a market and football field on 19 December, killing at least 43 people and wounding more than 150.
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.
 
+### Sudan’s Banking Sector Reconstruction Fund: An Opportunity to Rebuild or a Gateway to Comprehensive Reform?
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-21  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Shelter and non-food items  
+**Source:** https://sudanhorizon.com/sudans-banking-sector-reconstruction-fund-an-opportunity-to-rebuild-or-a-gateway-to-comprehensive-reform/
+
+> By Dr Marwa Fouad Qabbani In light of the profound economic repercussions of the war in Sudan, and the extensive damage inflicted on the banking sector, affecting branches, headquarters, assets, technological systems and infrastructure, there is an urgent need to adopt innovative financing and institutional mechanisms to help restore the banking system’s capacity to […] By Dr Marwa Fouad Qabbani In light of the profo
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
+
+### People’s Diplomacy… Africa’s Shield
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-21  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Not classified  
+**Source:** https://sudanhorizon.com/peoples-diplomacy-africas-shield/
+
+> By Adel Al-Rifai Abu Al-Hassan The significance of the demonstration organised by the Sudanese community in London, in coordination with East African communities, outside the British Government’s headquarters went beyond expressing opposition to the nomination of Lana Nusseibeh for the post of Secretary-General of the United Nations. It laid the first building block for […] By Adel Al-Rifai Abu Al-Hassan The signific
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### When Will Jibril Leave the Finance Ministry… and When Will Sudan Leave the Transitional Period Behind?
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-21  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Not classified  
+**Source:** https://sudanhorizon.com/when-will-jibril-leave-the-finance-ministry-and-when-will-sudan-leave-the-transitional-period-behind/
+
+> Muhannad Awad Mahmoud If Dr Jibril Ibrahim were to leave the Ministry of Finance tomorrow, in accordance with constitutional procedures, and another nominee from the Justice and Equality Movement were to replace him, which provision of the Juba Peace Agreement for Sudan would we have violated? Conversely, if Jibril were to remain at the […] Muhannad Awad Mahmoud If Dr Jibril Ibrahim were to leave the Ministry of Fina
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### The Missing Rehearsal in Reconstruction
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-21  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Health and epidemics, WASH, Education  
+**Source:** https://sudanhorizon.com/the-missing-rehearsal-in-reconstruction/
+
+> By: Assoc. Prof. Dr. Abd. Rahim Romle When artificial intelligence (AI) begins helping to create other AI systems, could a nation rehearse its reconstruction before laying the first brick? Could tomorrow’s infrastructure be tested digitally before it becomes part of people’s everyday lives? On December 17, 2026, Sudan Horizon reported that the Netherlands and the […] By: Assoc. Prof. Dr. Abd. Rahim Romle When artific
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.
+
+### Al-Mansouri: Livestock Exports to Reach $560 Million in 2026
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-20  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Food security and nutrition, Shelter and non-food items, Livelihoods and markets  
+**Source:** https://sudanhorizon.com/al-mansouri-livestock-exports-to-reach-560-million-in-2026/
+
+> Khartoum –Sudanhorizon The Minister of Livestock and Fisheries, Ahmed Al-Tijani Al-Mansouri, revealed that livestock exports worth approximately $560 million, including live and slaughtered animals, are expected to be exported to each Kuwait, Egypt, Oman, and Qatar this year. He also announced the ministry’s intention to export new shipments to Bahrain, Algeria, and other countries. This […] Khartoum –Sudanhorizon Th
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.
+
+### Khartoum Governor Promises Continued Fuel Price Decreases
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-20  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Food security and nutrition, Health and epidemics, WASH, Livelihoods and markets  
+**Source:** https://sudanhorizon.com/khartoum-governor-promises-continued-fuel-price-decreases/
+
+> Khartoum – Sudanhorizon The Governor of Khartoum State, Ahmed Othman Hamza, announced on Sunday a continued drop in fuel prices until they reach their lowest point, according to a statement by the Undersecretary of the Ministry of Energy and the Secretary-General of the Sudanese Petroleum Corporation. This announcement followed an expanded meeting chaired by Prime […] Khartoum – Sudanhorizon The Governor of Khartoum 
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.
+
+### Finance Ministry Connects Gulf Bank to “E-Sadad” Electronic Payment System
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-20  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Not classified  
+**Source:** https://sudanhorizon.com/finance-ministry-connects-gulf-bank-to-e-sadad-electronic-payment-system/
+
+> Khartoum – Sudanhorizon The Ministry of Finance today signed an agreement to connect Gulf Bank to “E-Sadad”, the state-owned electronic collection and payment system for government transactions, after the bank fulfilled all the technical and regulatory requirements for integration. The agreement was signed on behalf of the Ministry of Finance by Acting Director-General of the […] Khartoum – Sudanhorizon The Ministry 
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Statistics Bureau: Annual Inflation Rises to 49%, While Food Inflation Exceeds 102% in November
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-20  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Health and epidemics, Shelter and non-food items  
+**Source:** https://sudanhorizon.com/statistics-bureau-annual-inflation-rises-to-49-while-food-inflation-exceeds-102-in-november/
+
+> Khartoum – Sudanhorizon The Central Bureau of Statistics announced on Sunday that Sudan’s annual consumer price inflation rate rose to 49 per cent in November, compared with the same month last year. The general price level also recorded a monthly increase of 9.67 per cent compared with October 2026. The bureau’s statement confirmed a sharp […] Khartoum – Sudanhorizon The Central Bureau of Statistics announced on Sun
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.
+
+### Khartoum Water Authority Chief Confirms Readiness to Address Water Network Breakages
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-20  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** WASH, Shelter and non-food items  
+**Source:** https://sudanhorizon.com/khartoum-water-authority-chief-confirms-readiness-to-address-water-network-breakages/
+
+> Khartoum – Sudanhorizon Mohamed Ahmed Awad, Director-General of the Khartoum State Water Authority, has affirmed the authority’s full readiness to deal with water pipe bursts and breakages that may occur as a result of increased pressure on the network during winter. Water consumption rates tend to decline during this period, requiring intensified monitoring and maintenance […] Khartoum – Sudanhorizon Mohamed Ahmed A
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for WASH, Shelter and non-food items. This is a discovery label, not independent verification.
+
 ### Drone strikes kill dozens in Sudan displacement camp, UN says
 
 **Editorial status:** Requires analyst review  
@@ -489,6 +477,18 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 
 > Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under repeated drone attacks blamed on the army.
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Shelter and non-food items. This is a discovery label, not independent verification.
+
+### Directives Issued to Address Poultry Industry Crisis, Allow Imports of Maize and Feed Inputs
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudan Horizon  
+**Published:** 2026-12-20  
+**Geographic tags:** Sudan — other/unspecified  
+**Topic tags:** Food security and nutrition, Livelihoods and markets  
+**Source:** https://sudanhorizon.com/directives-issued-to-address-poultry-industry-crisis-allow-imports-of-maize-and-feed-inputs/
+
+> Khartoum – Sudanhorizon Federal Minister of Animal Resources and Fisheries Ahmed Al-Tijani Al-Mansouri has directed the adoption of urgent executive measures to address the challenges facing Sudan’s poultry industry, reduce production costs and ensure stable supplies of poultry meat and eggs. He warned that more farms could cease production and producers’ capital could be further […] Khartoum – Sudanhorizon Federal M
+Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.
 
 ### Related-party Loans, Bad Debts Weigh on Global Bank’s Accounts
 
@@ -755,6 +755,21 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 
+## Eastern Sudan current-conflict updates
+
+This is a separate, narrow watchlist: an item must mention an Eastern Sudan location or the Sudan–Ethiopia/Eritrea border context and contain a conflict-related signal. Publisher origin is shown for international coverage; country of publication is shown for regional coverage. This filter is automated and may miss relevant reports or include false positives.
+
+- **[نزوح أكثر من 10 آلاف شخص من القرى الحدودية بالقضارف](https://www.dabangasudan.org/ar/all-news/article/%d9%86%d8%b2%d9%88%d8%ad-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-10-%d8%a2%d9%84%d8%a7%d9%81-%d8%b4%d8%ae%d8%b5-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[القضارف: نزوح جماعي من القرى الحدودية..والحرب تصل إلى تفاصيل الحياة](https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d9%86%d8%b2%d9%88%d8%ad-%d8%ac%d9%85%d8%a7%d8%b9%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a%d8%a9-%d9%88)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[ارتفاع عدد النازحين من باسندة والقلابات إلى 10 آلاف](https://darfur24.com/2026/12/28/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d9%85%d9%86-%d8%a8%d8%a7%d8%b3%d9%86%d8%af%d8%a9-%d9%88%d8%a7%d9%84%d9%82%d9%84%d8%a7%d8%a8/)** — Darfur24 (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[جولة السودان اليوم | 28-12-2026](https://www.dabangasudan.org/ar/all-news/article/%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%8a%d9%88%d9%85-28-12-2026)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[من القلابات إلى القضارف.. رحلة نزوح قاسية](https://darfur24.com/2026/12/28/%d9%85%d9%86-%d8%a7%d9%84%d9%82%d9%84%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d8%b1%d8%ad%d9%84%d8%a9-%d9%86%d8%b2%d9%88%d8%ad-%d9%82%d8%a7%d8%b3%d9%8a/)** — Darfur24 (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[الاتحاد الأفريقي يطالب الخرطوم وأديس أبابا بالتهدئة](https://darfur24.com/2026/12/28/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d8%a7%d9%84%d8%ae%d8%b1%d8%b7%d9%88%d9%85-%d9%88%d8%a3%d8%af%d9%8a%d8%b3/)** — Darfur24 (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[قوى سياسية ومدنية سودانية تحذر من اتساع رقعة الحرب بشرق السودان](https://www.dabangasudan.org/ar/all-news/article/%d9%82%d9%88%d9%89-%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9-%d9%88%d9%85%d8%af%d9%86%d9%8a%d8%a9-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%a7%d8%aa%d8%b3%d8%a7)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[توقعات بدعوة الدول الأعضاء في مجلس الأمن لردع أي تصعيد إضافي في شرق السودان](https://www.dabangasudan.org/ar/all-news/article/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a8%d8%af%d8%b9%d9%88%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d9%81%d9%8a-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[الاتحاد الافريقي يدعو السودان واثيوبيا للحوار من أجل معالجة “الشواغل الأمنية”](https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a7%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%8a%d8%af%d8%b9%d9%88-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%88%d8%a7%d8%ab%d9%8a%d9%88%d8%a8)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[مستشار آبي أحمد: سياسة البرهان الخارجية «رهينة» لمصر](https://www.dabangasudan.org/ar/all-news/article/%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1-%d8%a2%d8%a8%d9%8a-%d8%a3%d8%ad%d9%85%d8%af-%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a)** — Radio Dabanga (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.
+
 ## Sources monitored
 
 - **WHO Regional Office for Africa** (English; International intergovernmental source): reachable; 0 matching feed entries. [Publisher website](https://www.afro.who.int/) · [RSS feed](https://www.afro.who.int/rss/emergencies.xml).
@@ -815,10 +830,16 @@ Automated screening identified possible relevance to Sudan — other/unspecified
   - Coverage note: US-based public international broadcaster; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.
 - **The New York Times** (English; International newspaper): reachable; 3 matching feed entries. [Publisher website](https://www.nytimes.com/section/world/africa) · [RSS feed](https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml).
   - Coverage note: US-based newspaper; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.
-- **Xinhua News Agency** (English; International news agency): reachable; 0 matching feed entries. [Publisher website](https://english.news.cn/) · [RSS feed](https://www.xinhuanet.com/english/rss/worldrss.xml).
-  - Coverage note: China-based news agency; world reporting screened for explicit Eastern Sudan and directly related cross-border coverage. Attribute its reporting to the publisher.
-- **NHK World-Japan** (English; Public broadcaster): reachable; 0 matching feed entries. [Publisher website](https://www3.nhk.or.jp/nhkworld/en/news/) · [RSS feed](https://www3.nhk.or.jp/rj/podcast/rss/english.xml).
-  - Coverage note: Japan-based public broadcaster; English news feed screened for explicit Eastern Sudan and directly related cross-border coverage.
+- **Channel NewsAsia (CNA)** (English; Asian international broadcaster): reachable; 0 matching feed entries. [Publisher website](https://www.channelnewsasia.com/) · [RSS feed](https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511).
+  - Coverage note: Singapore-based broadcaster's Asia feed. Included only for explicit Eastern Sudan and directly related cross-border conflict coverage.
+- **China Daily** (English; International newspaper): unavailable at this check; 0 matching feed entries. [Publisher website](https://www.chinadaily.com.cn/) · [RSS feed](http://www.chinadaily.com.cn/rss/cndy_rss.xml).
+  - Coverage note: China-based newspaper. World reporting screened for explicit Eastern Sudan and directly related cross-border conflict coverage.
+- **Ahram Online** (English; Egyptian news publisher): unavailable at this check; 0 matching feed entries. [Publisher website](https://english.ahram.org.eg/) · [RSS feed](https://english.ahram.org.eg/rss/news/newsfeed.aspx).
+  - Coverage note: Egypt-based English-language newspaper. Monitored for Egypt's official and public reporting related to the Eastern Sudan conflict; statements remain attributed.
+- **Egypt Independent** (English; Egyptian independent news publisher): reachable; 0 matching feed entries. [Publisher website](https://www.egyptindependent.com/) · [RSS feed](https://www.egyptindependent.com/feed/).
+  - Coverage note: Egypt-based English-language news outlet. Screened for explicit Eastern Sudan and cross-border conflict coverage.
+- **Daily News Egypt** (English; Egyptian English-language newspaper): reachable; 0 matching feed entries. [Publisher website](https://www.dailynewsegypt.com/) · [RSS feed](https://www.dailynewsegypt.com/feed/).
+  - Coverage note: Egypt-based English-language newspaper. Screened for explicit Eastern Sudan and cross-border conflict coverage.
 ## Interpretation and limitations
 
 This report summarises what selected publishers included in their RSS feeds at the time of collection. It does not measure the full humanitarian situation, population needs, incident prevalence or response coverage. Feed selection is incomplete and English-language feeds are currently over-represented. Multiple tags can apply to one item, and keyword classification can produce false positives or miss relevant reporting.
@@ -827,4 +848,4 @@ ESHO does not automatically verify the claims in source items. The report preser
 
 ## Method
 
-This snapshot screened 345 entries across 31 configured public RSS feeds. 26 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.
+This snapshot screened 360 entries across 34 configured public RSS feeds. 27 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.
