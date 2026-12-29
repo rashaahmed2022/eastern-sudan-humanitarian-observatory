@@ -123,7 +123,9 @@
     "language": "Arabic",
     "source_type": "Independent Sudanese media",
     "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
-    "website_url": "https://www.dabangasudan.org/ar"
+    "website_url": "https://www.dabangasudan.org/ar",
+    "source_country": "Sudan",
+    "conflict_monitoring": true
   },
   {
     "name": "Sudanile — Arabic",
@@ -132,7 +134,9 @@
     "language": "Arabic",
     "source_type": "Sudanese non-profit online newspaper",
     "source_note": "Sudanese national and regional reporting, opinion and social coverage",
-    "website_url": "https://sudanile.com/"
+    "website_url": "https://sudanile.com/",
+    "source_country": "Sudan",
+    "conflict_monitoring": true
   },
   {
     "name": "Darfur24 — Arabic",
@@ -141,7 +145,9 @@
     "language": "Arabic",
     "source_type": "Independent Sudanese media",
     "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
-    "website_url": "https://darfur24.com/"
+    "website_url": "https://darfur24.com/",
+    "source_country": "Sudan",
+    "conflict_monitoring": true
   },
   {
     "name": "Alrakoba — Arabic",
@@ -150,7 +156,9 @@
     "language": "Arabic",
     "source_type": "Sudanese online news publisher",
     "source_note": "Sudanese news and commentary; attribute reports to the publisher",
-    "website_url": "https://www.alrakoba.net/"
+    "website_url": "https://www.alrakoba.net/",
+    "source_country": "Sudan",
+    "conflict_monitoring": true
   },
   {
     "name": "Sudan Tribune — English",
@@ -159,7 +167,9 @@
     "language": "English",
     "source_type": "Sudanese digital news outlet",
     "source_note": "Sudan, South Sudan and neighbouring-country news; South Sudan-only stories excluded from ESHO relevance matching",
-    "website_url": "https://sudantribune.com/"
+    "website_url": "https://sudantribune.com/",
+    "source_country": "Sudan",
+    "conflict_monitoring": true
   },
   {
     "name": "Sudan Horizon — English",
@@ -168,7 +178,9 @@
     "language": "English",
     "source_type": "Sudanese news publisher",
     "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-    "website_url": "https://sudanhorizon.com/"
+    "website_url": "https://sudanhorizon.com/",
+    "source_country": "Sudan",
+    "conflict_monitoring": true
   },
   {
     "name": "Addis Standard — English",
@@ -177,7 +189,9 @@
     "language": "English",
     "source_type": "Ethiopian independent news publication",
     "source_note": "Ethiopian public-interest, socio-political and regional reporting",
-    "website_url": "https://addisstandard.com/"
+    "website_url": "https://addisstandard.com/",
+    "source_country": "Ethiopia",
+    "conflict_monitoring": true
   },
   {
     "name": "Ethiopian Monitor — English",
@@ -186,7 +200,9 @@
     "language": "English",
     "source_type": "Ethiopian news publisher",
     "source_note": "Local and regional news, economy, health and public affairs",
-    "website_url": "https://ethiopianmonitor.com/"
+    "website_url": "https://ethiopianmonitor.com/",
+    "source_country": "Ethiopia",
+    "conflict_monitoring": true
   },
   {
     "name": "Borkena — English",
@@ -195,7 +211,9 @@
     "language": "English",
     "source_type": "Ethiopian news and commentary outlet",
     "source_note": "Ethiopian and Horn of Africa developments; commentary is distinguished from straight news",
-    "website_url": "https://borkena.com/"
+    "website_url": "https://borkena.com/",
+    "source_country": "Ethiopia",
+    "conflict_monitoring": true
   },
   {
     "name": "Addis Fortune — English",
@@ -204,7 +222,9 @@
     "language": "English",
     "source_type": "Ethiopian business newspaper",
     "source_note": "Ethiopia's business, markets and socio-economic reporting",
-    "website_url": "https://addisfortune.news/"
+    "website_url": "https://addisfortune.news/",
+    "source_country": "Ethiopia",
+    "conflict_monitoring": true
   },
   {
     "name": "Shabait — English",
@@ -213,7 +233,9 @@
     "language": "English",
     "source_type": "Official Eritrean state media",
     "source_note": "Official government statements and state-published domestic news; not an independent source",
-    "website_url": "https://shabait.com/"
+    "website_url": "https://shabait.com/",
+    "source_country": "Eritrea",
+    "conflict_monitoring": true
   },
   {
     "name": "Asmarino — multilingual",
@@ -222,7 +244,9 @@
     "language": "English / Tigrinya / multilingual",
     "source_type": "Eritrean diaspora media",
     "source_note": "Diaspora reporting, commentary and public debate; verify claims independently",
-    "website_url": "https://asmarino.com/eng"
+    "website_url": "https://asmarino.com/eng",
+    "source_country": "Eritrea",
+    "conflict_monitoring": true
   },
   {
     "name": "BBC News — Africa (Europe-based publisher)",
@@ -269,25 +293,60 @@
     "website_url": "https://www.nytimes.com/section/world/africa"
   },
   {
-    "name": "Xinhua — World (Asia-based publisher)",
-    "feed_url": "https://www.xinhuanet.com/english/rss/worldrss.xml",
-    "publisher": "Xinhua News Agency",
+    "name": "Channel NewsAsia — Asia",
+    "feed_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+    "publisher": "Channel NewsAsia (CNA)",
     "language": "English",
-    "source_type": "International news agency",
+    "source_type": "Asian international broadcaster",
     "publisher_region": "Asia",
     "international_monitoring": true,
-    "source_note": "China-based news agency; world reporting screened for explicit Eastern Sudan and directly related cross-border coverage. Attribute its reporting to the publisher.",
-    "website_url": "https://english.news.cn/"
+    "conflict_monitoring": true,
+    "source_note": "Singapore-based broadcaster's Asia feed. Included only for explicit Eastern Sudan and directly related cross-border conflict coverage.",
+    "website_url": "https://www.channelnewsasia.com/"
   },
   {
-    "name": "NHK World Radio Japan — English News (Asia-based publisher)",
-    "feed_url": "https://www3.nhk.or.jp/rj/podcast/rss/english.xml",
-    "publisher": "NHK World-Japan",
+    "name": "China Daily — World",
+    "feed_url": "http://www.chinadaily.com.cn/rss/cndy_rss.xml",
+    "publisher": "China Daily",
     "language": "English",
-    "source_type": "Public broadcaster",
+    "source_type": "International newspaper",
     "publisher_region": "Asia",
     "international_monitoring": true,
-    "source_note": "Japan-based public broadcaster; English news feed screened for explicit Eastern Sudan and directly related cross-border coverage.",
-    "website_url": "https://www3.nhk.or.jp/nhkworld/en/news/"
+    "conflict_monitoring": true,
+    "source_note": "China-based newspaper. World reporting screened for explicit Eastern Sudan and directly related cross-border conflict coverage.",
+    "website_url": "https://www.chinadaily.com.cn/"
+  },
+  {
+    "name": "Ahram Online — News",
+    "feed_url": "https://english.ahram.org.eg/rss/news/newsfeed.aspx",
+    "publisher": "Ahram Online",
+    "language": "English",
+    "source_type": "Egyptian news publisher",
+    "source_country": "Egypt",
+    "conflict_monitoring": true,
+    "source_note": "Egypt-based English-language newspaper. Monitored for Egypt's official and public reporting related to the Eastern Sudan conflict; statements remain attributed.",
+    "website_url": "https://english.ahram.org.eg/"
+  },
+  {
+    "name": "Egypt Independent — RSS",
+    "feed_url": "https://www.egyptindependent.com/feed/",
+    "publisher": "Egypt Independent",
+    "language": "English",
+    "source_type": "Egyptian independent news publisher",
+    "source_country": "Egypt",
+    "conflict_monitoring": true,
+    "source_note": "Egypt-based English-language news outlet. Screened for explicit Eastern Sudan and cross-border conflict coverage.",
+    "website_url": "https://www.egyptindependent.com/"
+  },
+  {
+    "name": "Daily News Egypt — News",
+    "feed_url": "https://www.dailynewsegypt.com/feed/",
+    "publisher": "Daily News Egypt",
+    "language": "English",
+    "source_type": "Egyptian English-language newspaper",
+    "source_country": "Egypt",
+    "conflict_monitoring": true,
+    "source_note": "Egypt-based English-language newspaper. Screened for explicit Eastern Sudan and cross-border conflict coverage.",
+    "website_url": "https://www.dailynewsegypt.com/"
   }
 ]
