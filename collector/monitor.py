@@ -63,6 +63,12 @@ CONFLICT_SIGNALS = [
 def is_eastern_conflict_item(title: str, excerpt: str) -> bool:
     text = in_scope_text((title or "") + " " + (excerpt or ""))
     has_eastern_reference = any(term.casefold() in text for term in EASTERN_CONFLICT_LOCATIONS)
+    # International headlines sometimes say "cross-border attack from Ethiopia"
+    # without naming a town. The named neighbour plus an explicit border term
+    # is accepted because this directly refers to Sudan's eastern/north-eastern frontier.
+    names_eastern_neighbour = any(term in text for term in ("ethiopia", "ethiopian", "eritrea", "eritrean", "إثيوبيا", "اثيوبيا", "إريتريا", "اريتريا"))
+    names_border_context = any(term in text for term in ("border", "cross-border", "frontier", "borderlands", "الحدود", "الحدودي"))
+    has_eastern_reference = has_eastern_reference or (names_eastern_neighbour and names_border_context)
     has_conflict_signal = any(term.casefold() in text for term in CONFLICT_SIGNALS)
     return has_eastern_reference and has_conflict_signal
 
