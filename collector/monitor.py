@@ -17,7 +17,7 @@ REPORT_MD = ROOT / "reports" / "latest.md"
 RSS_FEED = ROOT / "feed.xml"
 ARCHIVE_DIR = ROOT / "reports" / "archive"
 SEEN = ROOT / "data" / "seen-hashes.json"
-MAX_BYTES, TIMEOUT = 2_000_000, 20
+MAX_BYTES, TIMEOUT = 2_000_000, 8
 MAX_ARTICLES, MAX_PER_FEED = 500, 40
 USER_AGENT = "ESHO-Public-RSS-Observatory/3.0 (+https://github.com/rashaahmed2022/eastern-sudan-humanitarian-observatory)"
 
