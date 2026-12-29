@@ -257,7 +257,8 @@
     "publisher_region": "Europe",
     "international_monitoring": true,
     "source_note": "UK-based international broadcaster; screened for explicit Eastern Sudan and directly related Ethiopia/Eritrea cross-border coverage.",
-    "website_url": "https://www.bbc.com/news/world/africa"
+    "website_url": "https://www.bbc.com/news/world/africa",
+    "conflict_monitoring": true
   },
   {
     "name": "France 24 — Africa (Europe-based publisher)",
@@ -268,7 +269,8 @@
     "publisher_region": "Europe",
     "international_monitoring": true,
     "source_note": "France-based international broadcaster; Africa coverage screened for explicit Eastern Sudan and directly related cross-border coverage.",
-    "website_url": "https://www.france24.com/en/africa/"
+    "website_url": "https://www.france24.com/en/africa/",
+    "conflict_monitoring": true
   },
   {
     "name": "Voice of America — Africa (Americas-based publisher)",
@@ -279,7 +281,8 @@
     "publisher_region": "Americas",
     "international_monitoring": true,
     "source_note": "US-based public international broadcaster; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
-    "website_url": "https://www.voaafrica.com/"
+    "website_url": "https://www.voaafrica.com/",
+    "conflict_monitoring": true
   },
   {
     "name": "The New York Times — Africa (Americas-based publisher)",
@@ -290,7 +293,8 @@
     "publisher_region": "Americas",
     "international_monitoring": true,
     "source_note": "US-based newspaper; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
-    "website_url": "https://www.nytimes.com/section/world/africa"
+    "website_url": "https://www.nytimes.com/section/world/africa",
+    "conflict_monitoring": true
   },
   {
     "name": "Channel NewsAsia — Asia",
