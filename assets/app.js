@@ -76,7 +76,7 @@
       header.append(node("span", source.status === "ok" ? "source-state online" : "source-state offline",
         source.status === "ok" ? "Feed reached" : "Feed unavailable"));
       card.append(header);
-      card.append(node("p", "source-kind", [source.language, source.source_type].filter(Boolean).join(" · ")));
+      card.append(node("p", "source-kind", [source.language, source.publisher_region || source.source_country, source.source_type].filter(Boolean).join(" · ")));
       if (source.source_note) card.append(node("p", "source-description", source.source_note));
       const stats = node("p", "source-stats",
         Number(source.entries_checked || 0).toLocaleString() + " entries scanned · " +
@@ -89,6 +89,52 @@
       target.append(card);
     });
   }
+  function renderConflictUpdates(target, items, stream) {
+    if (!target) return;
+    clear(target);
+    const selected = (Array.isArray(items) ? items : [])
+      .filter(item => item.update_stream === stream);
+    if (!selected.length) {
+      target.append(node("p", "no-data", stream === "international"
+        ? "No qualifying international reports were found in the latest collection."
+        : "No qualifying reports from Sudan, Ethiopia, Eritrea or Egypt were found in the latest collection."));
+      return;
+    }
+    const order = stream === "international"
+      ? ["Europe", "Americas", "Asia"]
+      : ["Sudan", "Ethiopia", "Eritrea", "Egypt"];
+    const groups = new Map();
+    selected.forEach(item => {
+      const key = stream === "international"
+        ? (item.publisher_region || "Other")
+        : (item.source_country || "Other");
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(item);
+    });
+    const keys = [...order.filter(key => groups.has(key)), ...[...groups.keys()].filter(key => !order.includes(key)).sort()];
+    keys.forEach(key => {
+      const section = node("section", "conflict-group");
+      const heading = node("div", "conflict-group-heading");
+      heading.append(node("h4", "", key));
+      heading.append(node("span", "conflict-count", groups.get(key).length + " item(s)"));
+      section.append(heading);
+      groups.get(key).slice(0, 20).forEach(item => {
+        const card = node("article", "conflict-card");
+        const origin = stream === "international" ? (item.publisher_region || "International") : (item.source_country || "Regional");
+        const meta = [item.published_date || "Date not supplied", item.publisher || "Publisher not supplied", origin].filter(Boolean);
+        card.append(node("p", "article-meta", meta.join(" · ")));
+        const h = node("h5", "conflict-title");
+        h.append(safeLink(item.title || "Untitled source item", item.url));
+        card.append(h);
+        card.append(node("span", "review-label", "PRELIMINARY — REQUIRES ANALYST REVIEW"));
+        if (item.excerpt) card.append(node("p", "article-excerpt", item.excerpt));
+        card.append(safeLink("Read original source ↗", item.url, "source-link"));
+        section.append(card);
+      });
+      target.append(section);
+    });
+  }
+
   async function load() {
     try {
       const [reportResponse, statusResponse] = await Promise.all([
@@ -131,6 +177,9 @@
         else items.forEach(item => renderArticle(item, articles));
       }
       renderSources(byId("sources-list"), report.sources || []);
+      const conflictUpdates = Array.isArray(report.conflict_updates) ? report.conflict_updates : [];
+      renderConflictUpdates(byId("international-conflict-updates"), conflictUpdates, "international");
+      renderConflictUpdates(byId("regional-conflict-updates"), conflictUpdates, "regional");
       if (byId("monitor-message")) byId("monitor-message").textContent =
         (status.successful_sources || report.successful_sources || 0) + " of " +
         (status.source_count || report.source_count || 0) +
@@ -139,6 +188,8 @@
       showError(byId("report-overview"), "The latest report could not be loaded. Please check again after the next scheduled collection.");
       showError(byId("articles-list"), "Source items are temporarily unavailable.");
       showError(byId("sources-list"), "The publisher register is temporarily unavailable.");
+      showError(byId("international-conflict-updates"), "International conflict updates are temporarily unavailable.");
+      showError(byId("regional-conflict-updates"), "Regional conflict updates are temporarily unavailable.");
     }
   }
   load();
