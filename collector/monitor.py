@@ -41,7 +41,30 @@ TOPICS = {
  "Humanitarian access and response": ["humanitarian access", "aid access", "humanitarian response", "aid delivery", "humanitarian assistance", "access constraints", "مساعدات", "وصول إنساني", "استجابة إنسانية"]
 }
 CONTEXT = ["sudan", "gedaref", "qadarif", "kassala", "red sea state", "port sudan", "ethiopia", "ethiopian", "eritrea", "eritrean", "gallabat", "القضارف", "كسلا", "البحر الأحمر", "بورتسودان", "السودان", "إثيوبيا", "إريتريا", "القلابات"]
-SENSITIVE = ["troop movement", "troop deployment", "military convoy route", "weapon position", "military position", "coordinates of forces", "frontline coordinates"]
+SENSITIVE = ["troop movement", "troop deployment", "military convoy route", "weapon position", "military position", "coordinates of forces", "frontline coordinates", "unit positions", "deployment locations", "checkpoint coordinates", "route coordinates", "planned attack", "attack plan"]
+EASTERN_CONFLICT_LOCATIONS = [
+    "eastern sudan", "east sudan", "gedaref", "al gedaref", "al qadarif", "qadarif", "gadarif",
+    "kassala", "port sudan", "portsudan", "red sea state", "gallabat", "al-qallabat", "qallabat", "metema",
+    "sudan-ethiopia border", "ethiopia-sudan border", "sudan ethiopia border", "ethiopia sudan border",
+    "sudan-eritrea border", "eritrea-sudan border", "eastern border of sudan",
+    "شرق السودان", "شرقي السودان", "القضارف", "كسلا", "بورتسودان", "البحر الأحمر", "القلابات",
+    "الحدود السودانية الإثيوبية", "الحدود الإثيوبية السودانية", "الحدود بين السودان وإثيوبيا", "الحدود الشرقية للسودان"
+]
+CONFLICT_SIGNALS = [
+    "war", "conflict", "armed conflict", "attack", "attacks", "clash", "clashes", "fighting", "fighters",
+    "paramilitary", "militia", "rsf", "saf", "sudanese armed forces", "sudanese army", "border incursion",
+    "cross-border attack", "military operation", "military", "shelling", "airstrike", "air strike", "drone strike",
+    "bombardment", "offensive", "security tensions", "escalation",
+    "حرب", "الحرب", "نزاع", "النزاع", "اشتباك", "اشتباكات", "قتال", "هجوم", "هجمات", "قصف", "غارة", "غارات",
+    "قوات الدعم السريع", "الدعم السريع", "القوات المسلحة السودانية", "الجيش السوداني", "ميليشيا", "مليشيا",
+    "توتر أمني", "تصعيد", "تسلل مسلح", "هجوم مسلح", "الحدود"
+]
+
+def is_eastern_conflict_item(title: str, excerpt: str) -> bool:
+    text = in_scope_text((title or "") + " " + (excerpt or ""))
+    has_eastern_reference = any(term.casefold() in text for term in EASTERN_CONFLICT_LOCATIONS)
+    has_conflict_signal = any(term.casefold() in text for term in CONFLICT_SIGNALS)
+    return has_eastern_reference and has_conflict_signal
 
 def local_name(tag: str) -> str:
     return tag.rsplit("}", 1)[-1].lower()
@@ -187,6 +210,15 @@ def build_markdown(report: dict) -> str:
             ]
     else:
         lines += ["No Sudan / Eastern Africa-related items were found in the current feed snapshot.", ""]
+    lines += ["", "## Eastern Sudan current-conflict updates", ""]
+    lines.append("This is a separate, narrow watchlist: an item must mention an Eastern Sudan location or the Sudan–Ethiopia/Eritrea border context and contain a conflict-related signal. Publisher origin is shown for international coverage; country of publication is shown for regional coverage. This filter is automated and may miss relevant reports or include false positives.")
+    lines.append("")
+    if report.get("conflict_updates"):
+        for item in report["conflict_updates"]:
+            origin = item.get("publisher_region") or item.get("source_country") or "Regional / international"
+            lines.append("- **[" + item["title"] + "](" + item["url"] + ")** — " + item.get("publisher", "Publisher not supplied") + " (" + origin + "); " + (item.get("published_date") or "date not supplied") + ". PRELIMINARY — REQUIRES ANALYST REVIEW.")
+    else:
+        lines.append("No items met the strict Eastern Sudan conflict filter in this collection snapshot.")
     lines += ["", "## Sources monitored", ""]
     for source in report["sources"]:
         state = "reachable" if source["status"] == "ok" else "unavailable at this check"
@@ -283,6 +315,7 @@ def main() -> int:
     seen_this_run = set()
     geo_counts, topic_counts = Counter(), Counter()
     current_articles = []
+    conflict_articles = []
     total_entries = total_matches = total_new = 0
 
     for source in sources:
@@ -293,6 +326,10 @@ def main() -> int:
             "language": source.get("language", "unspecified"),
             "source_type": source.get("source_type") or source_type(source.get("publisher", source["name"])),
             "source_note": source.get("source_note", ""),
+            "source_country": source.get("source_country", ""),
+            "publisher_region": source.get("publisher_region", ""),
+            "international_monitoring": bool(source.get("international_monitoring", False)),
+            "conflict_monitoring": bool(source.get("conflict_monitoring", False)),
             "status": "error", "entries_checked": 0, "keyword_matches": 0,
             "unsafe_items_skipped": 0
         }
@@ -342,6 +379,10 @@ def main() -> int:
                     "source_feed": record["name"],
                     "source_type": record["source_type"],
                     "source_note": record["source_note"],
+                    "source_country": record["source_country"],
+                    "publisher_region": record["publisher_region"],
+                    "international_monitoring": record["international_monitoring"],
+                    "conflict_monitoring": record["conflict_monitoring"],
                     "source_website": record["website_url"],
                     "language": record["language"],
                     "url": url,
@@ -353,6 +394,9 @@ def main() -> int:
                 }
                 article_map[url] = article
                 current_articles.append(article)
+                if record["conflict_monitoring"] and is_eastern_conflict_item(title, excerpt):
+                    article["update_stream"] = "international" if record["international_monitoring"] else "regional"
+                    conflict_articles.append(article)
                 geo_counts.update(geography)
                 topic_counts.update(topics)
             record["status"] = "ok"
@@ -381,6 +425,9 @@ def main() -> int:
         geography_counts.update(article["geography"])
         topic_counts_snapshot.update(article["topics"])
     successful = sum(1 for row in results if row["status"] == "ok")
+    conflict_by_url = {a["url"]: a for a in conflict_articles}
+    conflict_updates = list(conflict_by_url.values())
+    conflict_updates.sort(key=sort_key, reverse=True)
     report = {
         "title": "Eastern Sudan Humanitarian Monitor",
         "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
@@ -391,12 +438,16 @@ def main() -> int:
         "entries_scanned": total_entries,
         "keyword_matches": total_matches,
         "unique_article_count": len(report_articles),
+        "conflict_update_count": len(conflict_updates),
+        "conflict_updates": conflict_updates[:60],
         "geography": [{"name": k, "count": v} for k, v in geography_counts.most_common()],
         "topics": [{"name": k, "count": v} for k, v in topic_counts_snapshot.most_common()],
         "sources": [{
             "name": r["name"], "publisher": r["publisher"], "website_url": r["website_url"],
             "feed_url": r["feed_url"], "language": r["language"], "source_type": r["source_type"],
-            "source_note": r["source_note"], "status": r["status"],
+            "source_note": r["source_note"], "source_country": r["source_country"],
+            "publisher_region": r["publisher_region"], "international_monitoring": r["international_monitoring"],
+            "conflict_monitoring": r["conflict_monitoring"], "status": r["status"],
             "entries_checked": r["entries_checked"], "matches": r["keyword_matches"],
             "unsafe_items_skipped": r["unsafe_items_skipped"]
         } for r in results],
@@ -415,6 +466,7 @@ def main() -> int:
         "entries_checked_in_feed_snapshots": total_entries,
         "keyword_matches_in_feed_snapshots": total_matches,
         "unique_relevant_items_in_snapshot": len(report_articles),
+        "eastern_sudan_conflict_updates_in_snapshot": len(conflict_updates),
         "new_unique_matches_since_previous_runs": total_new,
         "geography_tag_counts": dict(geography_counts),
         "humanitarian_topic_tag_counts": dict(topic_counts_snapshot),
