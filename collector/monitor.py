@@ -68,8 +68,15 @@ def is_eastern_conflict_item(title: str, excerpt: str) -> bool:
     # is accepted because this directly refers to Sudan's eastern/north-eastern frontier.
     names_eastern_neighbour = any(term in text for term in ("ethiopia", "ethiopian", "eritrea", "eritrean", "إثيوبيا", "اثيوبيا", "إريتريا", "اريتريا"))
     names_border_context = any(term in text for term in ("border", "cross-border", "frontier", "borderlands", "الحدود", "الحدودي"))
-    has_eastern_reference = has_eastern_reference or (names_eastern_neighbour and names_border_context)
-    has_conflict_signal = any(term.casefold() in text for term in CONFLICT_SIGNALS)
+    names_sudan = any(term in text for term in ("sudan", "sudanese", "السودان"))
+    has_eastern_reference = has_eastern_reference or (names_eastern_neighbour and names_border_context and names_sudan)
+    # Short English tokens such as "war", "RSF" and "SAF" must match whole
+    # words so that unrelated words (e.g. "towards") do not trigger the filter.
+    def signal_present(term: str) -> bool:
+        if term.casefold() in {"war", "rsf", "saf"}:
+            return bool(re.search(r"\\b" + re.escape(term) + r"\\b", text, re.I))
+        return term.casefold() in text
+    has_conflict_signal = any(signal_present(term) for term in CONFLICT_SIGNALS)
     return has_eastern_reference and has_conflict_signal
 
 def local_name(tag: str) -> str:
