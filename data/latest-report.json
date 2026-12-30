@@ -1,15 +1,222 @@
 {
   "title": "Eastern Sudan Humanitarian Monitor",
   "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-  "generated_at_utc": "2026-12-30T13:58:27Z",
+  "generated_at_utc": "2026-12-30T20:40:35Z",
   "reporting_window": "Items published in the last 90 days, plus entries without a publication date",
   "source_count": 34,
   "successful_sources": 28,
-  "entries_scanned": 403,
-  "keyword_matches": 121,
-  "unique_article_count": 71,
-  "conflict_update_count": 14,
+  "entries_scanned": 433,
+  "keyword_matches": 149,
+  "unique_article_count": 94,
+  "conflict_update_count": 31,
   "conflict_updates": [
+    {
+      "id": "00ee449c3d95f946",
+      "title": "السودان.. إجهاض هندسة النفوذ!",
+      "excerpt": "وجه الحقيقةد. إبراهيم شقلاوي ما شهدته حدودنا الشرقية ، في منطقة القلابات وما حولها، تطوراً يحمل دلالات استراتيجية تتصل بسيادة الدولة ومستقبل أمنها القومي، وبطبيعة التوازنات التي تتشكل في منطقة القرن الأفريقي. فالسودان، بحكم موقعه الجغرافي وامتداداته الإقليمية وموارده، ليس فراغاً جيوسياسياً يمكن اختراقه أو إعادة تشكيله وفق مصالح الآخرين، ولا دولة طارئة على معادلات […] The post السودان.. إجهاض هندسة النفوذ! appeared fi",
+      "published_raw": "Wed, 30 Dec 2026 20:35:46 +0000",
+      "published_utc": "2026-12-30T20:35:46Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a5%d8%ac%d9%87%d8%a7%d8%b6-%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d9%86%d9%81%d9%88%d8%b0/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "bb1284e2862661b2",
+      "title": "إثيوبيا تتهم الجيش السوداني بقصف مدينة حدودية",
+      "excerpt": "النيل الأزرق – دارفور24 اتهمت وزارة الخارجية الإثيوبية الجيش السوداني بقصف مدينة المتمة الحدودية، الأحد الماضي، ما أسفر عن مقتل عشرات المدنيين وإصابة آخرين، وسط تصاعد التوتر العسكري والدبلوماسي بين البلدين. وقالت الوزارة في بيان الأربعاء إن القصف ألحق أضراراً بمنشآت وبنى تحتية مدنية، شملت مرافق عامة ومشروعاً لحفر المياه The post إثيوبيا تتهم الجيش السوداني بقصف مدينة حدودية appeared first on موقع دارفور٢٤ الاخباري .",
+      "published_raw": "Wed, 30 Dec 2026 18:54:11 +0000",
+      "published_utc": "2026-12-30T18:54:11Z",
+      "published_date": "2026-12-30",
+      "publisher": "Darfur24",
+      "source_feed": "Darfur24 — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://darfur24.com/",
+      "language": "Arabic",
+      "url": "https://darfur24.com/2026/12/30/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d8%aa%d9%87%d9%85-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d8%a8%d9%82%d8%b5%d9%81-%d8%a7%d9%84%d9%85%d8%aa/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "448e9a8ce2e6f3d5",
+      "title": "إثيوبيا تنتقد بياناً بريطانياً وتتهم القوات المسلحةبقصف المتمة",
+      "excerpt": "أمستردام-30 ديسمبر 2026-راديو دبنقاأعربت إثيوبيا، الأربعاء، عن استيائها الشديد من بيان صادر عن وزير الخارجية... The post إثيوبيا تنتقد بياناً بريطانياً وتتهم القوات المسلحةبقصف المتمة appeared first on Dabanga Radio TV Online . أ مستردام-30 ديسمبر 2026-راديو دبنقا أعربت إثيوبيا، الأربعاء، عن استيائها الشديد من بيان صادر عن وزير الخارجية وشؤون الكومنولث والتنمية في المملكة المتحدة، واصفةً إياه بأنه يفتقر إلى الموضوعية",
+      "published_raw": "Wed, 30 Dec 2026 17:52:49 +0000",
+      "published_utc": "2026-12-30T17:52:49Z",
+      "published_date": "2026-12-30",
+      "publisher": "Radio Dabanga",
+      "source_feed": "Radio Dabanga — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.dabangasudan.org/ar",
+      "language": "Arabic",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d9%86%d8%aa%d9%82%d8%af-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d9%8b-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7%d9%8b-%d9%88%d8%aa%d8%aa%d9%87%d9%85",
+      "geography": [
+        "Ethiopia",
+        "Eritrea",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Displacement and mobility",
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, Sudan — other/unspecified, with topic signals for Displacement and mobility, WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "38b406e950d7cbf9",
+      "title": "أطباء بلا حدود: انخفاض الحالات في مستشفى أم راكوبة بالقضارف بسبب فرار المواطنين",
+      "excerpt": "القضارف – 30 ديسمبر 2026 – راديو دبنقاعلّقت منظمة أطباء بلا حدود الاستشارات الروتينية للمرضى... The post أطباء بلا حدود: انخفاض الحالات في مستشفى أم راكوبة بالقضارف بسبب فرار المواطنين appeared first on Dabanga Radio TV Online . القضارف – 30 ديسمبر 2026 – راديو دبنقا علّقت منظمة أطباء بلا حدود الاستشارات الروتينية للمرضى من خارج معسكر أم راكوبة بولاية القضارف في مستشفى المعسكر، وذلك بسبب الاشتباكات في المناطق الحدودي",
+      "published_raw": "Wed, 30 Dec 2026 17:09:19 +0000",
+      "published_utc": "2026-12-30T17:09:19Z",
+      "published_date": "2026-12-30",
+      "publisher": "Radio Dabanga",
+      "source_feed": "Radio Dabanga — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.dabangasudan.org/ar",
+      "language": "Arabic",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a3%d8%b7%d8%a8%d8%a7%d8%a1-%d8%a8%d9%84%d8%a7-%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%86%d8%ae%d9%81%d8%a7%d8%b6-%d8%a7%d9%84%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b3%d8%aa%d8%b4%d9%81",
+      "geography": [
+        "Gedaref"
+      ],
+      "topics": [
+        "Displacement and mobility",
+        "Health and epidemics"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility, Health and epidemics. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "b8dc1a98c654d17c",
+      "title": "واشنطن تدخل على خط الأزمة السودانية – الإثيوبية",
+      "excerpt": "بولس لـ«الشرق الأوسط»: ندفع نحو حل سلمي ونطالب دول الجوار بوقف أي دعم مادي للصراعدخلت واشنطن على خط الأزمة السودانية – الإثيوبية، لتدفع نحو حل سلمي للأزمة، وفق ما أكده مسعد بولس، كبير مستشاري الرئيس الأميركي دونالد ترمب للشؤون العربية والأفريقية، لـ«الشرق الأوسط»، الأربعاء. ودعا الأطراف السودانية للموافقة على «هدنة إنسانية فورية»، مطالباً دول جوارها […] The post واشنطن تدخل على خط الأزمة السودانية – الإثيوبية appeare",
+      "published_raw": "Wed, 30 Dec 2026 17:05:59 +0000",
+      "published_utc": "2026-12-30T17:05:59Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%af%d8%ae%d9%84-%d8%b9%d9%84%d9%89-%d8%ae%d8%b7-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "1ed2d8d1104958b8",
+      "title": "السعودية تؤكد رفضها أي محاولات لتقسيم السودان",
+      "excerpt": "طالَبت الدول المجاورة بتأمين الحدود ومنع تسلل المسلحين ووقف الدعم العسكريالرياض: «الشرق الأوسط»أكدت السعودية على موقفها الثابت الداعي إلى الحفاظ على مؤسسات الدولة السودانية الشرعية، ورفضها أي محاولات تستهدف تقسيم السودان أو إنشاء كيانات موازية خارج إطار مؤسساته الرسمية. جاء ذلك في كلمة ألقاها المهندس وليد الخريجي نائب وزير الخارجية السعودي خلال اجتماع الدورة غير […] The post السعودية تؤكد رفضها أي محاولات لتقسيم السو",
+      "published_raw": "Wed, 30 Dec 2026 17:04:44 +0000",
+      "published_utc": "2026-12-30T17:04:44Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%a4%d9%83%d8%af-%d8%b1%d9%81%d8%b6%d9%87%d8%a7-%d8%a3%d9%8a-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d9%84%d8%aa%d9%82%d8%b3%d9%8a%d9%85/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "0b0057b842536dcf",
+      "title": "إثيوبيا ترفض اتهامات الجامعة العربية وتدعو السودان إلى الحوار",
+      "excerpt": "الخارجية الإثيوبية نفت صحة ما ورد في قرار للجامعة العربية بشأن شنها هجمات على السودان، واتهمت الجيش السوداني بدعم جماعات مسلحة مناهضة لأديس أبابا..أديس أبابا/ الأناضول رفضت إثيوبيا، الأربعاء، اتهامات وردت في قرار لمجلس جامعة الدول العربية بشأن شنها هجمات على السودان، داعية الخرطوم إلى الحوار بدلا من المواجهة. وقالت وزارة الخارجية الإثيوبية، في بيان، […] The post إثيوبيا ترفض اتهامات الجامعة العربية وتدعو السودان إلى ",
+      "published_raw": "Wed, 30 Dec 2026 17:03:33 +0000",
+      "published_utc": "2026-12-30T17:03:33Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d8%b1%d9%81%d8%b6-%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/",
+      "geography": [
+        "Gedaref",
+        "Ethiopia"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
     {
       "id": "bf920b962e0b048c",
       "title": "قلق بريطاني وألماني إزاء هجوم «الدعم السريع» على القضارف من إثيوبيا",
@@ -35,7 +242,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -67,7 +274,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Ethiopia, with topic signals for Displacement and mobility, Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -98,54 +305,363 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for Displacement and mobility, Health and epidemics, Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
-      "id": "ce4dc23607335ea0",
-      "title": "حديث اليوم | 29-12-2026",
-      "excerpt": "برنامج «حديث اليوم» | الثلاثاء 29 ديسمبر 2026 م نناقش تطورات الأوضاع في شرق السودان،... The post حديث اليوم | 29-12-2026 appeared first on Dabanga Radio TV Online . برنامج «حديث اليوم» | الثلاثاء 29 ديسمبر 2026 م نناقش تطورات الأوضاع في شرق السودان، في ظل انتقال المواجهات العسكرية إلى هذه المنطقة، وما يثيره ذلك من مخاوف بشأن اتساع رقعة الحرب وتداعياتها الأمنية والإنسانية، فضلاً عن انعكاساتها على دول الجوار ومنطقة الق",
-      "published_raw": "Tue, 29 Dec 2026 20:42:50 +0000",
-      "published_utc": "2026-12-29T20:42:50Z",
+      "id": "427f4e87c8da4695",
+      "title": "السودان على أعتاب 2027: حرب استنزاف وإعادة هندسة القرن الإفريقي",
+      "excerpt": "أماني الطويل – عندما نطالع خريطة السودان في أواخر عام 2026، مستشرفين ملامح عام 2027، لا يبدو المشهد مجرد امتداد زمني لحرب أهلية اندلعت في إبريل 2023، بل يتكشف عن تحول أعمق يتمثل في انتقال الصراع من طور المواجهة العسكرية المفتوحة إلى طور الاستنزاف المؤسسي الطابع. إن قراءة موازين القوى، تشير إلى أن السودان يدخل […] The post السودان على أعتاب 2027: حرب استنزاف وإعادة هندسة القرن الإفريقي appeared first on سودانايل . أما",
+      "published_raw": "Tue, 29 Dec 2026 19:26:07 +0000",
+      "published_utc": "2026-12-29T19:26:07Z",
       "published_date": "2026-12-29",
-      "publisher": "Radio Dabanga",
-      "source_feed": "Radio Dabanga — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://www.dabangasudan.org/ar",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%8a%d9%88%d9%85-29-12-2026",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a3%d8%b9%d8%aa%d8%a7%d8%a8-2027-%d8%ad%d8%b1%d8%a8-%d8%a7%d8%b3%d8%aa%d9%86%d8%b2%d8%a7%d9%81-%d9%88%d8%a5%d8%b9%d8%a7%d8%af%d8%a9/",
       "geography": [
-        "Sudan — other/unspecified"
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia"
       ],
       "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
-      "id": "4c97c494a0be9096",
-      "title": "اعتقالات في القضارف بتهمة التخابر مع الدعم السريع",
-      "excerpt": "القضارف – دارفور24 نفذت الخلية الأمنية والاستخبارات العسكرية حملة اعتقالات واسعة طالت مدنيين في أحياء بمدينة القضارف وعدد من القرى والمناطق الحدودية شرقي السودان، بتهمة التعاون والتخابر مع قوات الدعم السريع، وفق مصادر محلية وشهود عيان، وذلك عقب المعارك الأخيرة قرب الحدود مع إثيوبيا. وقال مصدر بمدينة القضارف لـ”دارفور24″ إن The post اعتقالات في القضارف بتهمة التخابر مع الدعم السريع appeared first on موقع دارفور٢٤ الاخ",
-      "published_raw": "Tue, 29 Dec 2026 17:20:28 +0000",
-      "published_utc": "2026-12-29T17:20:28Z",
+      "id": "84607562a40169bf",
+      "title": "إبراهيم دنيا.. من معسكرات اللجوء في شرق السودان إلى قيادة مليشيا «تحرير شرق السودان»",
+      "excerpt": "إبراهيم عبد الله، الشهير بإبراهيم دندن، و«دنيا» بعد التجنيس والسودنة قبل تسع سنوات، والمنحدر من منطقة دندن قرب أسمرا في العمق الإريتري، لم يظهر في شرق السودان من فراغ، ولم يكن صعوده حدثاً عابراً فرضته حرب 15 أبريل، بل هو الحلقة الأخيرة في مشروع قديم لتغيير هوية الشرق وسكانه؛ مشروع بدأ باللجوء، ومرّ بالتجنيس والتوطين، […] The post إبراهيم دنيا.. من معسكرات اللجوء في شرق السودان إلى قيادة مليشيا «تحرير شرق السودان» app",
+      "published_raw": "Tue, 29 Dec 2026 19:21:03 +0000",
+      "published_utc": "2026-12-29T19:21:03Z",
       "published_date": "2026-12-29",
-      "publisher": "Darfur24",
-      "source_feed": "Darfur24 — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://darfur24.com/",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://darfur24.com/2026/12/29/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d8%a8%d8%aa%d9%87%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%ae%d8%a7%d8%a8%d8%b1-%d9%85%d8%b9-%d8%a7/",
+      "url": "https://sudanile.com/%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%af%d9%86%d9%8a%d8%a7-%d9%85%d9%86-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d8%ac%d9%88%d8%a1-%d9%81%d9%8a-%d8%b4%d8%b1%d9%82/",
+      "geography": [
+        "Gedaref",
+        "Kassala",
+        "Red Sea",
+        "Eritrea"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Eritrea, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "2804813881985f99",
+      "title": "بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟",
+      "excerpt": "بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟ نحو إعادة تشكيل المشهد السياسي من البحر الأبيض المتوسط إلى القرن الأفريقي والبحر الأحمر د. أحمد التيجاني سيد أحمد مؤسس وعضو في الهيئة القيادية لتحالف السودان التأسيسي «تأسيس» روما، 28 ديسمبر 2026 أدى الفريق أول ركن صدام خليفة حفتر، اليوم الاثنين 28 ديسمبر 2026، اليمين […] The post بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟ appeared first on سو",
+      "published_raw": "Tue, 29 Dec 2026 19:19:01 +0000",
+      "published_utc": "2026-12-29T19:19:01Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a8%d8%b9%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9-%d9%88%d8%b5%d8%af%d8%a7%d9%85-%d8%ad%d9%81%d8%aa%d8%b1-%d9%87%d9%84-%d9%8a%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%b3/",
+      "geography": [
+        "Red Sea"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "6d58a04de81abcfd",
+      "title": "التطورات على الحدود السودانية الإثيوبية: الأبعاد والدوافع الجيوسياسية",
+      "excerpt": "د. محمد المنير أحمد صفي الدين تثير التطورات العسكرية والأمنية على الحدود السودانية الإثيوبية تساؤلات تتجاوز طبيعة الأحداث الجارية وأطرافها المباشرين، لتشمل أبعادها الجيوسياسية ودوافع القوى الإقليمية المعنية بها. فبينما ينظر بعض المحللين إلى هذه التطورات باعتبارها امتداداً للحرب التي تخوضها قوات الدعم السريع بدعم إماراتي، أرى أن فهمها يتطلب قراءة أدق وأوسع للمصالح الاستراتيجية […] The post التطورات على الحدود السوداني",
+      "published_raw": "Tue, 29 Dec 2026 19:09:55 +0000",
+      "published_utc": "2026-12-29T19:09:55Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d8%ab%d9%8a%d9%88/",
+      "geography": [
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "19a2e8eeaef9d711",
+      "title": "الرئة الأخيرة في مرمى القتال",
+      "excerpt": "نزار عثمان السمندل من عادات الحروب أنها تحتاج إلى أرض تأكلها، وطرق تحمل جيوشها، وموارد تمول استمرارها. ومع استطالة قتال السودان اتسعت الشهية للجغرافيا، حتى وصلت نيران الحرب إلى شرق البلاد، حيث تختلط الحدود بحقول الحبوب، وتتماسّ طرق الإمداد بمواقع النازحين، ويصبح الميناء الذي يربطنا بالعالم جزءاً من حسابات المعركة.فبعد أسابيع من التحشيد والتوتر الأمني […] The post الرئة الأخيرة في مرمى القتال appeared first on سوداناي",
+      "published_raw": "Tue, 29 Dec 2026 18:59:12 +0000",
+      "published_utc": "2026-12-29T18:59:12Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b1%d8%a6%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84/",
+      "geography": [
+        "Gedaref",
+        "Kassala",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [
+        "Displacement and mobility",
+        "Food security and nutrition",
+        "Livelihoods and markets",
+        "Humanitarian access and response"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Livelihoods and markets, Humanitarian access and response. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "6671afacb548f978",
+      "title": "آبي أحمد .. من منقذ إلى مغامر",
+      "excerpt": "بقلم: إستيفن شانج أدخل الرئيس الإثيوبي آبي أحمد نفسه وبلاده في موقف لا يحسد عليه بتدخله السافر في الشأن السوداني بإيوائه لقوات الدعم السريع المتمردة على الجيش والشعب السوداني، فالاعتداء على مدينة القلابات السودانية ليس مجرد فتح جبهة جديدة في الحرب السودانية بقدر ما إنه جريمة دولية وإعتداء سافر على أراضي السودان وتهديد سيادته واستقلاله.الرئيس […] The post آبي أحمد .. من منقذ إلى مغامر appeared first on سودانايل . بقلم",
+      "published_raw": "Tue, 29 Dec 2026 18:53:36 +0000",
+      "published_utc": "2026-12-29T18:53:36Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a2%d8%a8%d9%8a-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d9%86%d9%82%d8%b0-%d8%a5%d9%84%d9%89-%d9%85%d8%ba%d8%a7%d9%85%d8%b1/",
+      "geography": [
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "374be0c57df9e8b4",
+      "title": "مخالب القط الإثيوبي الإماراتي في الحدود الشرقية للسودان",
+      "excerpt": "بقلم: د. يسن جعفر عبدالله عيسىرئيس هيئة حقوق الإنسان ماذا تريد إثيوبيا والإمارات من السودان؟ لم يعد التصعيد العسكري على الحدود الشرقية للسودان مجرد امتداد جغرافي للحرب الدائرة داخل البلاد بل أصبح مؤشراً خطيراً على تشابك المصالح الإقليمية وتداخل الحسابات السياسية والعسكرية في توسيع نطاق الصراع السوداني. فالهجوم الذي شهدته منطقة القلابات بولاية القضارف في […] The post مخالب القط الإثيوبي الإماراتي في الحدود الشرقية للس",
+      "published_raw": "Tue, 29 Dec 2026 18:44:33 +0000",
+      "published_utc": "2026-12-29T18:44:33Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%85%d8%ae%d8%a7%d9%84%d8%a8-%d8%a7%d9%84%d9%82%d8%b7-%d8%a7%d9%84%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%ad%d8%af/",
+      "geography": [
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "7c5468fac5f73082",
+      "title": "العدوان الأجنبي المزعوم",
+      "excerpt": "بعد أن خسرت منظومة الجيش والحركة الإرهابية غالب جيران وأصدقاء وأشقاء السودان، اختلق رموزها حرباً مع الجارة اثيوبية، حرب مصطنعة لها هدف واحد هو تجييش الشعب ضد حربها الداخلية مع جيش حكومة تأسيس الذي تمركز على النقاط الاستراتيجية المحددة لجغرافيا السودان، والذي بتمركزه هذا حدد خارطة السودان الجديد فعلاً وليس قولاً، بتواجده في المثلث على […] The post العدوان الأجنبي المزعوم appeared first on سودانايل . بعد أن خسرت منظومة",
+      "published_raw": "Tue, 29 Dec 2026 18:41:05 +0000",
+      "published_utc": "2026-12-29T18:41:05Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b9%d8%af%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%a3%d8%ac%d9%86%d8%a8%d9%8a-%d8%a7%d9%84%d9%85%d8%b2%d8%b9%d9%88%d9%85/",
+      "geography": [
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "9427eda192095a59",
+      "title": "إنَّه حصادُ فعائلكم!. زرعتم الفتنة فحصد الوطن الخراب!",
+      "excerpt": "🖋 علاء خيراوي■ دعونا نسلِّم جدلاً بصحة كل ما أورده الفريق ياسر العطا من اتهامات للإمارات وإثيوبيا وتشاد وأطراف في ليبيا وجنوب السودان، ثم نعيد قراءة تاريخ العلاقات الخارجية السودانية منذ استيلاء الحركة الإسلامية على السلطة في الثلاثين من يونيو ١٩٨٩؛ فالتاريخ لا يبدأ في الخامس عشر من أبريل ٢٠٢٣، ولا تُقرأ مآلات العلاقات بين […] The post إنَّه حصادُ فعائلكم!. زرعتم الفتنة فحصد الوطن الخراب! appeared first on سودانايل .",
+      "published_raw": "Tue, 29 Dec 2026 18:03:11 +0000",
+      "published_utc": "2026-12-29T18:03:11Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a5%d9%86%d9%8e%d9%91%d9%87-%d8%ad%d8%b5%d8%a7%d8%af%d9%8f-%d9%81%d8%b9%d8%a7%d8%a6%d9%84%d9%83%d9%85-%d8%b2%d8%b1%d8%b9%d8%aa%d9%85-%d8%a7%d9%84%d9%81%d8%aa%d9%86%d8%a9-%d9%81%d8%ad%d8%b5%d8%af/",
+      "geography": [
+        "Kassala",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [
+        "WASH",
+        "Livelihoods and markets"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Kassala, Red Sea, Ethiopia, with topic signals for WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "0e0a0c8d7db97955",
+      "title": "الجيش كابتناً للفريق الأهلي السوداني،‏ حامل السلاح في الميدان",
+      "excerpt": "الجيش كابتناً للفريق الأهلي السوداني،‏ حامل السلاح في الميداننشأة الجيش السوداني ودوره في السياسة السودانية منذ قوة دفاع السودان حتى الانقلابات المتعاقبة‏د.‏ الرشيد خليفة‏لم يولد الجيش السوداني في صورته المعروفة دفعة واحدة،‏ بل تشكّل عبر مراحل تداخلت فيها حاجة الإدارة الاستعمارية بطموح الوطنيين،‏ ثم بحسابات السياسيين الذين رأوا في البندقية وسيلة أسرع من صندوق الاقتراع.‏ […] The post الجيش كابتناً للفريق الأهلي السودا",
+      "published_raw": "Tue, 29 Dec 2026 18:01:21 +0000",
+      "published_utc": "2026-12-29T18:01:21Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d9%83%d8%a7%d8%a8%d8%aa%d9%86%d8%a7%d9%8b-%d9%84%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a/",
+      "geography": [
+        "Kassala",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Kassala, Ethiopia, Eritrea, with topic signals for Education. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "e53d83abb066d435",
+      "title": "الفاعلون الخارجيون والتنافسات الإقليمية ومنظومات إدامة الحرب في السودان",
+      "excerpt": "حسام عثمان محجوب نشر الأصل الإنجليزي مختصراً في مجلة جاكوبين يوم 27 سبتمبر تحت عنوان “الإمارات تدمر السودان من أجل الربح”، وأضيفت إليه فقرة عن الهجمات على القضارف التدخل بين السودان وجيرانه ليس أمراً جديداً. فقد استضافت الحكومات السودانية المتعاقبة، في مراحل مختلفة، متمردين ومعارضين، أو سلحتهم، أو تغاضت عن نشاطهم ضد جميع جيران السودان، […] The post الفاعلون الخارجيون والتنافسات الإقليمية ومنظومات إدامة الحرب في السود",
+      "published_raw": "Tue, 29 Dec 2026 17:59:11 +0000",
+      "published_utc": "2026-12-29T17:59:11Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d9%81%d8%a7%d8%b9%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d9%88%d9%86-%d9%88%d8%a7%d9%84%d8%aa%d9%86%d8%a7%d9%81%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%82%d9%84/",
+      "geography": [
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "7376966b8da9b474",
+      "title": "من القلابات إلى القرن الأفريقي.. من أدخل إثيوبيا في حرب السودان؟",
+      "excerpt": "بقلم: مرتضى القسم عوض الكريم أهو غزو إثيوبي على السودان، أم معركة الإمارات ضد الشعب السوداني، أم حرب الجنجويد القتلة ضد شعب طيب؟ أم معركة بالوكالة لصالح صاحب القلم والألم؟ أسماء تتعدد، والجرح واحد لا يندمل، ووجوه تتبدل، والعدو واحد: جيران سوء، أوغاد أنذال، آواهم السودان واحتضنهم، والآن يدمرونه، ويعملون على تمزيق ممنهج للدولة السودانية، […] The post من القلابات إلى القرن الأفريقي.. من أدخل إثيوبيا في حرب السودان؟ appe",
+      "published_raw": "Tue, 29 Dec 2026 17:36:34 +0000",
+      "published_utc": "2026-12-29T17:36:34Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%85%d9%86-%d8%a7%d9%84%d9%82%d9%84%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%b1%d9%86-%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%85%d9%86-%d8%a3%d8%af%d8%ae%d9%84/",
       "geography": [
         "Gedaref",
         "Ethiopia"
@@ -153,7 +669,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -183,7 +699,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "international"
     },
     {
@@ -211,7 +727,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "international"
     },
     {
@@ -241,7 +757,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -269,7 +785,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -299,7 +815,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -327,7 +843,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -355,7 +871,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -383,7 +899,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "international"
     },
     {
@@ -413,68 +929,68 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     }
   ],
   "geography": [
     {
       "name": "Sudan — other/unspecified",
-      "count": 45
+      "count": 61
     },
     {
       "name": "Ethiopia",
-      "count": 30
+      "count": 42
+    },
+    {
+      "name": "Gedaref",
+      "count": 13
+    },
+    {
+      "name": "Red Sea",
+      "count": 12
     },
     {
       "name": "Eritrea",
       "count": 8
     },
     {
-      "name": "Gedaref",
-      "count": 5
-    },
-    {
       "name": "Kassala",
-      "count": 1
-    },
-    {
-      "name": "Red Sea",
-      "count": 1
+      "count": 5
     }
   ],
   "topics": [
     {
       "name": "Displacement and mobility",
-      "count": 17
+      "count": 24
     },
     {
       "name": "Food security and nutrition",
-      "count": 14
+      "count": 18
     },
     {
       "name": "Health and epidemics",
-      "count": 13
-    },
-    {
-      "name": "Shelter and non-food items",
-      "count": 11
-    },
-    {
-      "name": "Livelihoods and markets",
-      "count": 8
+      "count": 14
     },
     {
       "name": "WASH",
-      "count": 6
+      "count": 12
+    },
+    {
+      "name": "Livelihoods and markets",
+      "count": 11
+    },
+    {
+      "name": "Shelter and non-food items",
+      "count": 9
     },
     {
       "name": "Education",
-      "count": 4
+      "count": 6
     },
     {
       "name": "Humanitarian access and response",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Protection",
@@ -717,7 +1233,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 12,
-      "matches": 10,
+      "matches": 11,
       "unsafe_items_skipped": 0
     },
     {
@@ -732,10 +1248,10 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "error",
-      "entries_checked": 0,
-      "matches": 0,
-      "unsafe_items_skipped": 0
+      "status": "ok",
+      "entries_checked": 40,
+      "matches": 35,
+      "unsafe_items_skipped": 5
     },
     {
       "name": "Darfur24 — Arabic",
@@ -751,7 +1267,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "matches": 5,
+      "matches": 4,
       "unsafe_items_skipped": 0
     },
     {
@@ -885,9 +1401,9 @@
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "status": "ok",
-      "entries_checked": 10,
-      "matches": 6,
+      "status": "error",
+      "entries_checked": 0,
+      "matches": 0,
       "unsafe_items_skipped": 0
     },
     {
@@ -1040,7 +1556,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "matches": 1,
+      "matches": 0,
       "unsafe_items_skipped": 0
     },
     {
@@ -1061,8 +1577,373 @@
       "unsafe_items_skipped": 0
     }
   ],
-  "overview": "The 28 reachable feeds returned 403 entries in this snapshot. 71 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
+  "overview": "The 28 reachable feeds returned 433 entries in this snapshot. 94 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
   "items": [
+    {
+      "id": "00ee449c3d95f946",
+      "title": "السودان.. إجهاض هندسة النفوذ!",
+      "excerpt": "وجه الحقيقةد. إبراهيم شقلاوي ما شهدته حدودنا الشرقية ، في منطقة القلابات وما حولها، تطوراً يحمل دلالات استراتيجية تتصل بسيادة الدولة ومستقبل أمنها القومي، وبطبيعة التوازنات التي تتشكل في منطقة القرن الأفريقي. فالسودان، بحكم موقعه الجغرافي وامتداداته الإقليمية وموارده، ليس فراغاً جيوسياسياً يمكن اختراقه أو إعادة تشكيله وفق مصالح الآخرين، ولا دولة طارئة على معادلات […] The post السودان.. إجهاض هندسة النفوذ! appeared fi",
+      "published_raw": "Wed, 30 Dec 2026 20:35:46 +0000",
+      "published_utc": "2026-12-30T20:35:46Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a5%d8%ac%d9%87%d8%a7%d8%b6-%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d9%86%d9%81%d9%88%d8%b0/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "bb1284e2862661b2",
+      "title": "إثيوبيا تتهم الجيش السوداني بقصف مدينة حدودية",
+      "excerpt": "النيل الأزرق – دارفور24 اتهمت وزارة الخارجية الإثيوبية الجيش السوداني بقصف مدينة المتمة الحدودية، الأحد الماضي، ما أسفر عن مقتل عشرات المدنيين وإصابة آخرين، وسط تصاعد التوتر العسكري والدبلوماسي بين البلدين. وقالت الوزارة في بيان الأربعاء إن القصف ألحق أضراراً بمنشآت وبنى تحتية مدنية، شملت مرافق عامة ومشروعاً لحفر المياه The post إثيوبيا تتهم الجيش السوداني بقصف مدينة حدودية appeared first on موقع دارفور٢٤ الاخباري .",
+      "published_raw": "Wed, 30 Dec 2026 18:54:11 +0000",
+      "published_utc": "2026-12-30T18:54:11Z",
+      "published_date": "2026-12-30",
+      "publisher": "Darfur24",
+      "source_feed": "Darfur24 — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://darfur24.com/",
+      "language": "Arabic",
+      "url": "https://darfur24.com/2026/12/30/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d8%aa%d9%87%d9%85-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d8%a8%d9%82%d8%b5%d9%81-%d8%a7%d9%84%d9%85%d8%aa/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "eee609dcda7aa0d6",
+      "title": "المسيرات تعرقل نقل البضائع إلى دارفور",
+      "excerpt": "أديكونق – دارفور24 قال المدير التنفيذي لوحدة أديكونق الإدارية، بدر الدين داؤود، إن استهداف الطائرات المسيّرة للمركبات التجارية على الطرق المؤدية إلى ولايات دارفور وكردفان أدى إلى تراجع حركة نقل البضائع بأكثر من 60%، وانخفاض القوة الشرائية وتضرر التجار. وأوضح داؤود لـ”دارفور24″ أن المسيرات التابعة للجيش السوداني استهدفت مركبات تجارية The post المسيرات تعرقل نقل البضائع إلى دارفور appeared first on موقع دارفور٢٤ الاخبا",
+      "published_raw": "Wed, 30 Dec 2026 18:35:53 +0000",
+      "published_utc": "2026-12-30T18:35:53Z",
+      "published_date": "2026-12-30",
+      "publisher": "Darfur24",
+      "source_feed": "Darfur24 — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://darfur24.com/",
+      "language": "Arabic",
+      "url": "https://darfur24.com/2026/12/30/%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b9%d8%b1%d9%82%d9%84-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%a8%d8%b6%d8%a7%d8%a6%d8%b9-%d8%a5%d9%84%d9%89-%d8%af%d8%a7%d8%b1%d9%81%d9%88%d8%b1/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "448e9a8ce2e6f3d5",
+      "title": "إثيوبيا تنتقد بياناً بريطانياً وتتهم القوات المسلحةبقصف المتمة",
+      "excerpt": "أمستردام-30 ديسمبر 2026-راديو دبنقاأعربت إثيوبيا، الأربعاء، عن استيائها الشديد من بيان صادر عن وزير الخارجية... The post إثيوبيا تنتقد بياناً بريطانياً وتتهم القوات المسلحةبقصف المتمة appeared first on Dabanga Radio TV Online . أ مستردام-30 ديسمبر 2026-راديو دبنقا أعربت إثيوبيا، الأربعاء، عن استيائها الشديد من بيان صادر عن وزير الخارجية وشؤون الكومنولث والتنمية في المملكة المتحدة، واصفةً إياه بأنه يفتقر إلى الموضوعية",
+      "published_raw": "Wed, 30 Dec 2026 17:52:49 +0000",
+      "published_utc": "2026-12-30T17:52:49Z",
+      "published_date": "2026-12-30",
+      "publisher": "Radio Dabanga",
+      "source_feed": "Radio Dabanga — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.dabangasudan.org/ar",
+      "language": "Arabic",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d9%86%d8%aa%d9%82%d8%af-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d9%8b-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7%d9%8b-%d9%88%d8%aa%d8%aa%d9%87%d9%85",
+      "geography": [
+        "Ethiopia",
+        "Eritrea",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Displacement and mobility",
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, Sudan — other/unspecified, with topic signals for Displacement and mobility, WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "943653f8196352c7",
+      "title": "جولة السودان اليوم | 30-12-2026",
+      "excerpt": "جولة السودان اليوم | الأربعاء 30 ديسمبر 2026 م محتوى الجولة: 1- الجلسة السرية لمجلس... The post جولة السودان اليوم | 30-12-2026 appeared first on Dabanga Radio TV Online . جولة السودان اليوم | الأربعاء 30 ديسمبر 2026 م محتوى الجولة: 1- الجلسة السرية لمجلس الامن حول السودان لماذا هي سرية ولماذا صوتت روسيا والصين على هذا النحو؟: السفير الشفيع احمد محمد – السفير الصادق المقلي. 2- لجنة المعلمين توجه انتقادات حادة لميزاني",
+      "published_raw": "Wed, 30 Dec 2026 17:47:33 +0000",
+      "published_utc": "2026-12-30T17:47:33Z",
+      "published_date": "2026-12-30",
+      "publisher": "Radio Dabanga",
+      "source_feed": "Radio Dabanga — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.dabangasudan.org/ar",
+      "language": "Arabic",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%8a%d9%88%d9%85-30-12-2026",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "26deda3752b8b9ec",
+      "title": "قضايا الشباب | 30-12-2026",
+      "excerpt": "برنامج «قضايا الشباب» | الأربعاء 30 ديسمبر 2026 م نتناول خلالها مفهوم حفظ البيانات والمعلومات،... The post قضايا الشباب | 30-12-2026 appeared first on Dabanga Radio TV Online . برنامج «قضايا الشباب» | الأربعاء 30 ديسمبر 2026 م نتناول خلالها مفهوم حفظ البيانات والمعلومات، وكيف أثرت الحرب في السودان على هذه العملية، سواء على مستوى الأفراد أو المؤسسات الحكومية والخاصة. مع المهندس محمد عبد المنعم، مهندس البيانات ومؤسس شر",
+      "published_raw": "Wed, 30 Dec 2026 17:38:52 +0000",
+      "published_utc": "2026-12-30T17:38:52Z",
+      "published_date": "2026-12-30",
+      "publisher": "Radio Dabanga",
+      "source_feed": "Radio Dabanga — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.dabangasudan.org/ar",
+      "language": "Arabic",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%b6%d8%a7%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-30-12-2026",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "3829fbc1902531f9",
+      "title": "حمدوك يدعو لتحرك عاجل لاحتواء الحرب في السودان",
+      "excerpt": "كمبالا – دارفور24 بعث رئيس التحالف المدني الديمقراطي لقوى الثورة “صمود”، عبد الله حمدوك، بخطابين إلى الاتحاد الأفريقي والهيئة الحكومية للتنمية “إيقاد”، دعا فيهما إلى تحرك إقليمي وقاري عاجل لوقف الحرب في السودان، في ظل تزايد مخاطر امتدادها وتشابكها مع الصراعات الإقليمية. وقال تحالف “صمود”، في بيان صادر عن لجنته The post حمدوك يدعو لتحرك عاجل لاحتواء الحرب في السودان appeared first on موقع دارفور٢٤ الاخباري .",
+      "published_raw": "Wed, 30 Dec 2026 17:09:31 +0000",
+      "published_utc": "2026-12-30T17:09:31Z",
+      "published_date": "2026-12-30",
+      "publisher": "Darfur24",
+      "source_feed": "Darfur24 — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://darfur24.com/",
+      "language": "Arabic",
+      "url": "https://darfur24.com/2026/12/30/%d8%ad%d9%85%d8%af%d9%88%d9%83-%d9%8a%d8%af%d8%b9%d9%88-%d9%84%d8%aa%d8%ad%d8%b1%d9%83-%d8%b9%d8%a7%d8%ac%d9%84-%d9%84%d8%a7%d8%ad%d8%aa%d9%88%d8%a7%d8%a1-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%81%d9%8a/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "38b406e950d7cbf9",
+      "title": "أطباء بلا حدود: انخفاض الحالات في مستشفى أم راكوبة بالقضارف بسبب فرار المواطنين",
+      "excerpt": "القضارف – 30 ديسمبر 2026 – راديو دبنقاعلّقت منظمة أطباء بلا حدود الاستشارات الروتينية للمرضى... The post أطباء بلا حدود: انخفاض الحالات في مستشفى أم راكوبة بالقضارف بسبب فرار المواطنين appeared first on Dabanga Radio TV Online . القضارف – 30 ديسمبر 2026 – راديو دبنقا علّقت منظمة أطباء بلا حدود الاستشارات الروتينية للمرضى من خارج معسكر أم راكوبة بولاية القضارف في مستشفى المعسكر، وذلك بسبب الاشتباكات في المناطق الحدودي",
+      "published_raw": "Wed, 30 Dec 2026 17:09:19 +0000",
+      "published_utc": "2026-12-30T17:09:19Z",
+      "published_date": "2026-12-30",
+      "publisher": "Radio Dabanga",
+      "source_feed": "Radio Dabanga — Arabic",
+      "source_type": "Independent Sudanese media",
+      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.dabangasudan.org/ar",
+      "language": "Arabic",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a3%d8%b7%d8%a8%d8%a7%d8%a1-%d8%a8%d9%84%d8%a7-%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%86%d8%ae%d9%81%d8%a7%d8%b6-%d8%a7%d9%84%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b3%d8%aa%d8%b4%d9%81",
+      "geography": [
+        "Gedaref"
+      ],
+      "topics": [
+        "Displacement and mobility",
+        "Health and epidemics"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility, Health and epidemics. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "9f82c192997318a5",
+      "title": "بهدفي روفا والغربال الهلال ينهي مغامرة أماجاجو في الوقت القاتل",
+      "excerpt": "واصل الهلال انتصاراته في الدوري الرواندي بفوز صعب على أماجاجو بهدفين مقابل هدف، في لقاء مؤجل من الجولة العاشرة، ليصل الهلال إلى 23 نقطة من 10 مباريات. بكّر روفا للهلال، فيما أدرك أماجاجو التعادل قبل نهاية الشوط الأول، وفي الدقيقة 95 ومن ركلة جزاء أمّن الغربال نقاط الهلال.المصدر صحيفة كورة سودانية الإلكترونية: https://koorasudan.net The post بهدفي روفا والغربال الهلال ينهي مغامرة أماجاجو في الوقت القاتل appeared first",
+      "published_raw": "Wed, 30 Dec 2026 17:08:22 +0000",
+      "published_utc": "2026-12-30T17:08:22Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a8%d9%87%d8%af%d9%81%d9%8a-%d8%b1%d9%88%d9%81%d8%a7-%d9%88%d8%a7%d9%84%d8%ba%d8%b1%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%8a%d9%86%d9%87%d9%8a-%d9%85%d8%ba%d8%a7%d9%85%d8%b1/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "71e6e99a84bfdff5",
+      "title": "رديف المريخ يخسر أمام الخيالة بثنائية",
+      "excerpt": "خسر رديف المريخ أمام هلال الفاشر بهدفين دون رد في المباراة التي جمعت الفريقين عصر اليوم على ملعب استاد الخرطوم ضمن مباريات الجولة الثامنة والأخيرة من المرحلة الأولى من بطولة الدوري الممتاز مجموعة الخرطوم، انهي هلال الفاشر الشوط الأول متقدما بهدف سرالختم ومع الشوط الثاني اجري الجهاز الفني عددا من التعديلات من أجل العودة إلى […] The post رديف المريخ يخسر أمام الخيالة بثنائية appeared first on سودانايل . خسر رديف المريخ",
+      "published_raw": "Wed, 30 Dec 2026 17:07:31 +0000",
+      "published_utc": "2026-12-30T17:07:31Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%b1%d8%af%d9%8a%d9%81-%d8%a7%d9%84%d9%85%d8%b1%d9%8a%d8%ae-%d9%8a%d8%ae%d8%b3%d8%b1-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%ae%d9%8a%d8%a7%d9%84%d8%a9-%d8%a8%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "b8dc1a98c654d17c",
+      "title": "واشنطن تدخل على خط الأزمة السودانية – الإثيوبية",
+      "excerpt": "بولس لـ«الشرق الأوسط»: ندفع نحو حل سلمي ونطالب دول الجوار بوقف أي دعم مادي للصراعدخلت واشنطن على خط الأزمة السودانية – الإثيوبية، لتدفع نحو حل سلمي للأزمة، وفق ما أكده مسعد بولس، كبير مستشاري الرئيس الأميركي دونالد ترمب للشؤون العربية والأفريقية، لـ«الشرق الأوسط»، الأربعاء. ودعا الأطراف السودانية للموافقة على «هدنة إنسانية فورية»، مطالباً دول جوارها […] The post واشنطن تدخل على خط الأزمة السودانية – الإثيوبية appeare",
+      "published_raw": "Wed, 30 Dec 2026 17:05:59 +0000",
+      "published_utc": "2026-12-30T17:05:59Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%af%d8%ae%d9%84-%d8%b9%d9%84%d9%89-%d8%ae%d8%b7-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "1ed2d8d1104958b8",
+      "title": "السعودية تؤكد رفضها أي محاولات لتقسيم السودان",
+      "excerpt": "طالَبت الدول المجاورة بتأمين الحدود ومنع تسلل المسلحين ووقف الدعم العسكريالرياض: «الشرق الأوسط»أكدت السعودية على موقفها الثابت الداعي إلى الحفاظ على مؤسسات الدولة السودانية الشرعية، ورفضها أي محاولات تستهدف تقسيم السودان أو إنشاء كيانات موازية خارج إطار مؤسساته الرسمية. جاء ذلك في كلمة ألقاها المهندس وليد الخريجي نائب وزير الخارجية السعودي خلال اجتماع الدورة غير […] The post السعودية تؤكد رفضها أي محاولات لتقسيم السو",
+      "published_raw": "Wed, 30 Dec 2026 17:04:44 +0000",
+      "published_utc": "2026-12-30T17:04:44Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%a4%d9%83%d8%af-%d8%b1%d9%81%d8%b6%d9%87%d8%a7-%d8%a3%d9%8a-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d9%84%d8%aa%d9%82%d8%b3%d9%8a%d9%85/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "0b0057b842536dcf",
+      "title": "إثيوبيا ترفض اتهامات الجامعة العربية وتدعو السودان إلى الحوار",
+      "excerpt": "الخارجية الإثيوبية نفت صحة ما ورد في قرار للجامعة العربية بشأن شنها هجمات على السودان، واتهمت الجيش السوداني بدعم جماعات مسلحة مناهضة لأديس أبابا..أديس أبابا/ الأناضول رفضت إثيوبيا، الأربعاء، اتهامات وردت في قرار لمجلس جامعة الدول العربية بشأن شنها هجمات على السودان، داعية الخرطوم إلى الحوار بدلا من المواجهة. وقالت وزارة الخارجية الإثيوبية، في بيان، […] The post إثيوبيا ترفض اتهامات الجامعة العربية وتدعو السودان إلى ",
+      "published_raw": "Wed, 30 Dec 2026 17:03:33 +0000",
+      "published_utc": "2026-12-30T17:03:33Z",
+      "published_date": "2026-12-30",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d8%b1%d9%81%d8%b6-%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/",
+      "geography": [
+        "Gedaref",
+        "Ethiopia"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
     {
       "id": "70f6512f31b92653",
       "title": "إثيوبيا ترفض قرار الجامعة العربية وتتهم دولاً مجاورة بدفع السودان نحو التصعيد",
@@ -1088,7 +1969,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "2ceae59c0231faa0",
@@ -1119,7 +2000,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Health and epidemics, Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "bf920b962e0b048c",
@@ -1146,7 +2027,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1175,7 +2056,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "7a8a4f9f31f0a409",
@@ -1201,7 +2082,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "b99df016c16ba17f",
@@ -1232,7 +2113,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Ethiopia, with topic signals for Displacement and mobility, Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1263,7 +2144,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for Displacement and mobility, Health and epidemics, Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1292,7 +2173,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "d58c5532ce1b57c3",
@@ -1324,165 +2205,667 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, WASH, Protection, Education, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
-      "id": "5662c4a38d89cc54",
-      "title": "الحكومة السودانية تقرر تمديد فتح معبر أدري لثلاثة أشهر",
-      "excerpt": "امستردام:29 ديسمبر2026م: راديو دبنقاقررت الحكومة السودانية تمديد فتح معبر أدري على الحدود السودانية التشادية أمام... The post الحكومة السودانية تقرر تمديد فتح معبر أدري لثلاثة أشهر appeared first on Dabanga Radio TV Online . امستردام:29 ديسمبر2026م: راديو دبنقا قررت الحكومة السودانية تمديد فتح معبر أدري على الحدود السودانية التشادية أمام دخول المساعدات الإنسانية، التي تُسيرها وكالات الأمم المتحدة والمنظمات الدولية، ا",
-      "published_raw": "Tue, 29 Dec 2026 22:42:06 +0000",
-      "published_utc": "2026-12-29T22:42:06Z",
+      "id": "427f4e87c8da4695",
+      "title": "السودان على أعتاب 2027: حرب استنزاف وإعادة هندسة القرن الإفريقي",
+      "excerpt": "أماني الطويل – عندما نطالع خريطة السودان في أواخر عام 2026، مستشرفين ملامح عام 2027، لا يبدو المشهد مجرد امتداد زمني لحرب أهلية اندلعت في إبريل 2023، بل يتكشف عن تحول أعمق يتمثل في انتقال الصراع من طور المواجهة العسكرية المفتوحة إلى طور الاستنزاف المؤسسي الطابع. إن قراءة موازين القوى، تشير إلى أن السودان يدخل […] The post السودان على أعتاب 2027: حرب استنزاف وإعادة هندسة القرن الإفريقي appeared first on سودانايل . أما",
+      "published_raw": "Tue, 29 Dec 2026 19:26:07 +0000",
+      "published_utc": "2026-12-29T19:26:07Z",
       "published_date": "2026-12-29",
-      "publisher": "Radio Dabanga",
-      "source_feed": "Radio Dabanga — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://www.dabangasudan.org/ar",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d9%82%d8%b1%d8%b1-%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d9%81%d8%aa%d8%ad-%d9%85%d8%b9%d8%a8%d8%b1",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a3%d8%b9%d8%aa%d8%a7%d8%a8-2027-%d8%ad%d8%b1%d8%a8-%d8%a7%d8%b3%d8%aa%d9%86%d8%b2%d8%a7%d9%81-%d9%88%d8%a5%d8%b9%d8%a7%d8%af%d8%a9/",
       "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Humanitarian access and response"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "ce4dc23607335ea0",
-      "title": "حديث اليوم | 29-12-2026",
-      "excerpt": "برنامج «حديث اليوم» | الثلاثاء 29 ديسمبر 2026 م نناقش تطورات الأوضاع في شرق السودان،... The post حديث اليوم | 29-12-2026 appeared first on Dabanga Radio TV Online . برنامج «حديث اليوم» | الثلاثاء 29 ديسمبر 2026 م نناقش تطورات الأوضاع في شرق السودان، في ظل انتقال المواجهات العسكرية إلى هذه المنطقة، وما يثيره ذلك من مخاوف بشأن اتساع رقعة الحرب وتداعياتها الأمنية والإنسانية، فضلاً عن انعكاساتها على دول الجوار ومنطقة الق",
-      "published_raw": "Tue, 29 Dec 2026 20:42:50 +0000",
-      "published_utc": "2026-12-29T20:42:50Z",
-      "published_date": "2026-12-29",
-      "publisher": "Radio Dabanga",
-      "source_feed": "Radio Dabanga — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://www.dabangasudan.org/ar",
-      "language": "Arabic",
-      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%8a%d9%88%d9%85-29-12-2026",
-      "geography": [
-        "Sudan — other/unspecified"
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia"
       ],
       "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
-      "id": "158a3c6b710fa3b9",
-      "title": "قضايا الشباب | 29-12-2026",
-      "excerpt": "برنامج «قضايا الشباب» | الثلاثاء 29 ديسمبر 2026 م نتناول خلالها مفهوم حفظ البيانات والمعلومات،... The post قضايا الشباب | 29-12-2026 appeared first on Dabanga Radio TV Online . برنامج «قضايا الشباب» | الثلاثاء 29 ديسمبر 2026 م نتناول خلالها مفهوم حفظ البيانات والمعلومات، وكيف أثرت الحرب في السودان على هذه العملية، سواء على مستوى الأفراد أو المؤسسات الحكومية والخاصة. مع المهندس محمد عبد المنعم، مهندس البيانات ومؤسس شر",
-      "published_raw": "Tue, 29 Dec 2026 20:32:05 +0000",
-      "published_utc": "2026-12-29T20:32:05Z",
+      "id": "84607562a40169bf",
+      "title": "إبراهيم دنيا.. من معسكرات اللجوء في شرق السودان إلى قيادة مليشيا «تحرير شرق السودان»",
+      "excerpt": "إبراهيم عبد الله، الشهير بإبراهيم دندن، و«دنيا» بعد التجنيس والسودنة قبل تسع سنوات، والمنحدر من منطقة دندن قرب أسمرا في العمق الإريتري، لم يظهر في شرق السودان من فراغ، ولم يكن صعوده حدثاً عابراً فرضته حرب 15 أبريل، بل هو الحلقة الأخيرة في مشروع قديم لتغيير هوية الشرق وسكانه؛ مشروع بدأ باللجوء، ومرّ بالتجنيس والتوطين، […] The post إبراهيم دنيا.. من معسكرات اللجوء في شرق السودان إلى قيادة مليشيا «تحرير شرق السودان» app",
+      "published_raw": "Tue, 29 Dec 2026 19:21:03 +0000",
+      "published_utc": "2026-12-29T19:21:03Z",
       "published_date": "2026-12-29",
-      "publisher": "Radio Dabanga",
-      "source_feed": "Radio Dabanga — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://www.dabangasudan.org/ar",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://www.dabangasudan.org/ar/all-news/article/%d9%82%d8%b6%d8%a7%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-29-12-2026",
+      "url": "https://sudanile.com/%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%af%d9%86%d9%8a%d8%a7-%d9%85%d9%86-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d8%ac%d9%88%d8%a1-%d9%81%d9%8a-%d8%b4%d8%b1%d9%82/",
+      "geography": [
+        "Gedaref",
+        "Kassala",
+        "Red Sea",
+        "Eritrea"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Eritrea, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "2804813881985f99",
+      "title": "بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟",
+      "excerpt": "بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟ نحو إعادة تشكيل المشهد السياسي من البحر الأبيض المتوسط إلى القرن الأفريقي والبحر الأحمر د. أحمد التيجاني سيد أحمد مؤسس وعضو في الهيئة القيادية لتحالف السودان التأسيسي «تأسيس» روما، 28 ديسمبر 2026 أدى الفريق أول ركن صدام خليفة حفتر، اليوم الاثنين 28 ديسمبر 2026، اليمين […] The post بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟ appeared first on سو",
+      "published_raw": "Tue, 29 Dec 2026 19:19:01 +0000",
+      "published_utc": "2026-12-29T19:19:01Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a8%d8%b9%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9-%d9%88%d8%b5%d8%af%d8%a7%d9%85-%d8%ad%d9%81%d8%aa%d8%b1-%d9%87%d9%84-%d9%8a%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%b3/",
+      "geography": [
+        "Red Sea"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "6d58a04de81abcfd",
+      "title": "التطورات على الحدود السودانية الإثيوبية: الأبعاد والدوافع الجيوسياسية",
+      "excerpt": "د. محمد المنير أحمد صفي الدين تثير التطورات العسكرية والأمنية على الحدود السودانية الإثيوبية تساؤلات تتجاوز طبيعة الأحداث الجارية وأطرافها المباشرين، لتشمل أبعادها الجيوسياسية ودوافع القوى الإقليمية المعنية بها. فبينما ينظر بعض المحللين إلى هذه التطورات باعتبارها امتداداً للحرب التي تخوضها قوات الدعم السريع بدعم إماراتي، أرى أن فهمها يتطلب قراءة أدق وأوسع للمصالح الاستراتيجية […] The post التطورات على الحدود السوداني",
+      "published_raw": "Tue, 29 Dec 2026 19:09:55 +0000",
+      "published_utc": "2026-12-29T19:09:55Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d8%ab%d9%8a%d9%88/",
+      "geography": [
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "0f7a7da257a4b05c",
+      "title": "النباهة والاستحمار في سوق الانفصال: نفصل أولاً… ونفكر في الدولة لاحقاً!",
+      "excerpt": "الصادق حمدين يبدو أن بعض الساسة في بلادنا المنكوبة بنخبتها اكتشفوا أخيراً الوصفة السحرية لحل أزمات السودان: لا حاجة إلى اقتصاد أو مؤسسات أو برامج تنمية أو رؤية سياسية، كل ما يلزم هو فرز الناس حسب أصولهم وألوانهم وسحناتهم، ورسم حدود جديدة، ورفع علم، ثم إعلان قيام دولة! أما بقية التفاصيل، فيمكن التفكير فيها بعد […] The post النباهة والاستحمار في سوق الانفصال: نفصل أولاً… ونفكر في الدولة لاحقاً! appeared first on سودانا",
+      "published_raw": "Tue, 29 Dec 2026 19:07:59 +0000",
+      "published_utc": "2026-12-29T19:07:59Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d9%86%d8%a8%d8%a7%d9%87%d8%a9-%d9%88%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ad%d9%85%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b5%d8%a7%d9%84-%d9%86%d9%81/",
+      "geography": [
+        "Red Sea"
+      ],
+      "topics": [
+        "Food security and nutrition",
+        "Livelihoods and markets"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "63406cfacdc45a6d",
+      "title": "الحركة الإسلامية والتصوف (4)",
+      "excerpt": "الاستاذ:عوض الكريم محمد عثمان عكاشة المحامي. المصالحة الوطنية: من الهدنة السياسية إلى استراتيجية الاستيعاب الاجتماعي يوليو 1977 – سبتمبر 1983 (1-2) بعد أن تمايزت الصفوف بين تنظيم الإخوان المسلمين والحركة الإسلامية الحديثة بقياده د حسن الترابي ، بداء التنظيم يتلمس طريقه نحو المجتمع، والانتقال من الوسط الحديث في الجامعات والمعاهد العلياء، الي الانفتاح علي المؤسسات […] The post الحركة الإسلامية والتصوف (4) appeared firs",
+      "published_raw": "Tue, 29 Dec 2026 19:05:11 +0000",
+      "published_utc": "2026-12-29T19:05:11Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%81-4/",
       "geography": [
         "Sudan — other/unspecified"
       ],
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
-      "id": "d5e076d438b3bf46",
-      "title": "Opinion | The Memory Behind Egyptian Diplomacy",
-      "excerpt": "In 1967 the Egyptian historian Younan Labib Rizk published a study of a half-forgotten quarrel, in 1906, between Britain and the Ottoman Empire over a strip of Sinai coast called Taba. Two decades later he was on the Egyptian team arguing with Israel over the same beach before an international tribunal. The evidence included photographs […] The post Opinion | The Memory Behind Egyptian Diplomacy first appeared on Dai",
-      "published_raw": "Tue, 29 Dec 2026 18:59:41 +0000",
-      "published_utc": "2026-12-29T18:59:41Z",
+      "id": "9eda09c1cb8268cb",
+      "title": "شهداء لقمة العيش في منجم الوحش بالبطانة. (او عندما ينهار الوطن فوق رؤوس أبنائه)!",
+      "excerpt": "د. حامد البشيربقلوب يعتصرها الحزن والأسى، ننعي إلى أهلنا في إدارية الحمادي، بمحلية الدبيبات، بولاية جنوب كردفان، وإلى عموم الشعب السوداني، عشرين شاباً من خيرة أبنائنا، قضوا إثر انهيار بئر للتعدين التقليدي بمنجم الوحش بمنطقة البطانة، وهم يكدحون بحثاً عن لقمة عيش كريمة في وطن ضاقت فيه سبل الحياة.هؤلاء الشباب لم يذهبوا إلى باطن الأرض […] The post شهداء لقمة العيش في منجم الوحش بالبطانة. (او عندما ينهار الوطن فوق رؤوس أب",
+      "published_raw": "Tue, 29 Dec 2026 19:02:09 +0000",
+      "published_utc": "2026-12-29T19:02:09Z",
       "published_date": "2026-12-29",
-      "publisher": "Daily News Egypt",
-      "source_feed": "Daily News Egypt — News",
-      "source_type": "Egyptian English-language newspaper",
-      "source_note": "Egypt-based English-language newspaper. Screened for explicit Eastern Sudan and cross-border conflict coverage.",
-      "source_country": "Egypt",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://www.dailynewsegypt.com/",
-      "language": "English",
-      "url": "https://dailynewsegypt.com/2026/12/29/opinion-the-memory-behind-egyptian-diplomacy/",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "594e711f98850dfa",
-      "title": "انفلات أمني في مخيم للاجئين بجنوب دارفور",
-      "excerpt": "بليل – دارفور24 اشتكى لاجئون من دولة جنوب السودان في مخيم بمحلية بليل بولاية جنوب دارفور من تصاعد أعمال النهب والسلب داخل المخيم، وسط اتهامات لمسلحين مجهولين باستهدافهم، ومطالبات للسلطات بالتدخل لتوفير الحماية. وقال اللاجئ وليم دينق لـ”دارفور24″ إن اللاجئين يتعرضون لعمليات نهب وسلب متكررة ينفذها مسلحون مجهولون، خاصة خلال The post انفلات أمني في مخيم للاجئين بجنوب دارفور appeared first on موقع دارفور٢٤ الاخباري .",
-      "published_raw": "Tue, 29 Dec 2026 17:51:13 +0000",
-      "published_utc": "2026-12-29T17:51:13Z",
-      "published_date": "2026-12-29",
-      "publisher": "Darfur24",
-      "source_feed": "Darfur24 — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://darfur24.com/",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://darfur24.com/2026/12/29/%d8%a7%d9%86%d9%81%d9%84%d8%a7%d8%aa-%d8%a3%d9%85%d9%86%d9%8a-%d9%81%d9%8a-%d9%85%d8%ae%d9%8a%d9%85-%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d8%a8%d8%ac%d9%86%d9%88%d8%a8-%d8%af%d8%a7%d8%b1/",
+      "url": "https://sudanile.com/%d8%b4%d9%87%d8%af%d8%a7%d8%a1-%d9%84%d9%82%d9%85%d8%a9-%d8%a7%d9%84%d8%b9%d9%8a%d8%b4-%d9%81%d9%8a-%d9%85%d9%86%d8%ac%d9%85-%d8%a7%d9%84%d9%88%d8%ad%d8%b4-%d8%a8%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d9%86/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Education",
+        "Livelihoods and markets"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education, Livelihoods and markets. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "19a2e8eeaef9d711",
+      "title": "الرئة الأخيرة في مرمى القتال",
+      "excerpt": "نزار عثمان السمندل من عادات الحروب أنها تحتاج إلى أرض تأكلها، وطرق تحمل جيوشها، وموارد تمول استمرارها. ومع استطالة قتال السودان اتسعت الشهية للجغرافيا، حتى وصلت نيران الحرب إلى شرق البلاد، حيث تختلط الحدود بحقول الحبوب، وتتماسّ طرق الإمداد بمواقع النازحين، ويصبح الميناء الذي يربطنا بالعالم جزءاً من حسابات المعركة.فبعد أسابيع من التحشيد والتوتر الأمني […] The post الرئة الأخيرة في مرمى القتال appeared first on سوداناي",
+      "published_raw": "Tue, 29 Dec 2026 18:59:12 +0000",
+      "published_utc": "2026-12-29T18:59:12Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b1%d8%a6%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84/",
+      "geography": [
+        "Gedaref",
+        "Kassala",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [
+        "Displacement and mobility",
+        "Food security and nutrition",
+        "Livelihoods and markets",
+        "Humanitarian access and response"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Livelihoods and markets, Humanitarian access and response. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "6671afacb548f978",
+      "title": "آبي أحمد .. من منقذ إلى مغامر",
+      "excerpt": "بقلم: إستيفن شانج أدخل الرئيس الإثيوبي آبي أحمد نفسه وبلاده في موقف لا يحسد عليه بتدخله السافر في الشأن السوداني بإيوائه لقوات الدعم السريع المتمردة على الجيش والشعب السوداني، فالاعتداء على مدينة القلابات السودانية ليس مجرد فتح جبهة جديدة في الحرب السودانية بقدر ما إنه جريمة دولية وإعتداء سافر على أراضي السودان وتهديد سيادته واستقلاله.الرئيس […] The post آبي أحمد .. من منقذ إلى مغامر appeared first on سودانايل . بقلم",
+      "published_raw": "Tue, 29 Dec 2026 18:53:36 +0000",
+      "published_utc": "2026-12-29T18:53:36Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a2%d8%a8%d9%8a-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d9%86%d9%82%d8%b0-%d8%a5%d9%84%d9%89-%d9%85%d8%ba%d8%a7%d9%85%d8%b1/",
+      "geography": [
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "e5f7b7965c579b7e",
+      "title": "وداعا الكنج محمد منير: أيقونة الابداع في وادي النيل",
+      "excerpt": "د. خالد محمد فرح فُجعت الأوساط الفنية والثقافية والشعبية في مصر والسودان خاصة ، والوطن العربي عامة ، في الايام القليلة الفائتة ، برحيل الفنان الكبير محمد منير ، اثر علة لم تمهله طويلا.لقد كان الفنان محمد منير، مبدعاً شاملاً، ونجماً ساطعاً، نقش اسمه بأحرف من نور في سجل الخلود في مجال الغناء خاصة. وقد […] The post وداعا الكنج محمد منير: أيقونة الابداع في وادي النيل appeared first on سودانايل . د. خالد محمد فرح فُجعت ال",
+      "published_raw": "Tue, 29 Dec 2026 18:50:26 +0000",
+      "published_utc": "2026-12-29T18:50:26Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%88%d8%af%d8%a7%d8%b9%d8%a7-%d8%a7%d9%84%d9%83%d9%86%d8%ac-%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%86%d9%8a%d8%b1-%d8%a3%d9%8a%d9%82%d9%88%d9%86%d8%a9-%d8%a7%d9%84%d8%a7%d8%a8%d8%af%d8%a7%d8%b9-%d9%81/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "374be0c57df9e8b4",
+      "title": "مخالب القط الإثيوبي الإماراتي في الحدود الشرقية للسودان",
+      "excerpt": "بقلم: د. يسن جعفر عبدالله عيسىرئيس هيئة حقوق الإنسان ماذا تريد إثيوبيا والإمارات من السودان؟ لم يعد التصعيد العسكري على الحدود الشرقية للسودان مجرد امتداد جغرافي للحرب الدائرة داخل البلاد بل أصبح مؤشراً خطيراً على تشابك المصالح الإقليمية وتداخل الحسابات السياسية والعسكرية في توسيع نطاق الصراع السوداني. فالهجوم الذي شهدته منطقة القلابات بولاية القضارف في […] The post مخالب القط الإثيوبي الإماراتي في الحدود الشرقية للس",
+      "published_raw": "Tue, 29 Dec 2026 18:44:33 +0000",
+      "published_utc": "2026-12-29T18:44:33Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%85%d8%ae%d8%a7%d9%84%d8%a8-%d8%a7%d9%84%d9%82%d8%b7-%d8%a7%d9%84%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%ad%d8%af/",
+      "geography": [
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "7c5468fac5f73082",
+      "title": "العدوان الأجنبي المزعوم",
+      "excerpt": "بعد أن خسرت منظومة الجيش والحركة الإرهابية غالب جيران وأصدقاء وأشقاء السودان، اختلق رموزها حرباً مع الجارة اثيوبية، حرب مصطنعة لها هدف واحد هو تجييش الشعب ضد حربها الداخلية مع جيش حكومة تأسيس الذي تمركز على النقاط الاستراتيجية المحددة لجغرافيا السودان، والذي بتمركزه هذا حدد خارطة السودان الجديد فعلاً وليس قولاً، بتواجده في المثلث على […] The post العدوان الأجنبي المزعوم appeared first on سودانايل . بعد أن خسرت منظومة",
+      "published_raw": "Tue, 29 Dec 2026 18:41:05 +0000",
+      "published_utc": "2026-12-29T18:41:05Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b9%d8%af%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%a3%d8%ac%d9%86%d8%a8%d9%8a-%d8%a7%d9%84%d9%85%d8%b2%d8%b9%d9%88%d9%85/",
+      "geography": [
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "85e1e2e95a48c917",
+      "title": "الخرطوم ونيالا… حرب العاصمتين",
+      "excerpt": "ناصر السيد النوربعد أن حوّلت الحرب الجارية في السودان منذ الخامس عشر من أبريل 2023 البلاد إلى ميدانٍ مفتوحٍ للحرب، دون سقفٍ زمني أو مجالٍ جغرافي، بل ساحاتٍ مفتوحة للقتال على مدى ما تصله نيران الأسلحة المستخدمة، ومنها ما استُنفدت وظيفته واستُبدل بأخرى أشدّ فتكاً، بما فيها الأسلحة الكيميائية، ومنها ما دخل حديثاً في ترسانة […] The post الخرطوم ونيالا… حرب العاصمتين appeared first on سودانايل . ناصر السيد النور بعد أن حو",
+      "published_raw": "Tue, 29 Dec 2026 18:39:37 +0000",
+      "published_utc": "2026-12-29T18:39:37Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%ae%d8%b1%d8%b7%d9%88%d9%85-%d9%88%d9%86%d9%8a%d8%a7%d9%84%d8%a7-%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d8%b5%d9%85%d8%aa%d9%8a%d9%86/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "bc15014f19fd987c",
+      "title": "باشدار: قصة قصيرة",
+      "excerpt": "يبدو أن سهام أحمد المصطفى، المعروفة بين أصدقائها باسم «سوما»، لم تكن تدري أن اسمها سيظل حاضراً في ذاكرة كثيرين، وأن حكايتها ستصبح واحدة من الحكايات التي تختصر وجهاً من وجوه ثورة ديسمبر السودانية. كانت والدتها حياة تحكي دائماً أن سهام، منذ اللحظة الأولى التي خرجت فيها إلى الدنيا، لم تكن تشبه بقية المواليد. تقول […] The post باشدار: قصة قصيرة appeared first on سودانايل . يبدو أن سهام أحمد المصطفى، المعروفة بين أصدقائها",
+      "published_raw": "Tue, 29 Dec 2026 18:38:13 +0000",
+      "published_utc": "2026-12-29T18:38:13Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a8%d8%a7%d8%b4%d8%af%d8%a7%d8%b1-%d9%82%d8%b5%d8%a9-%d9%82%d8%b5%d9%8a%d8%b1%d8%a9/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "9427eda192095a59",
+      "title": "إنَّه حصادُ فعائلكم!. زرعتم الفتنة فحصد الوطن الخراب!",
+      "excerpt": "🖋 علاء خيراوي■ دعونا نسلِّم جدلاً بصحة كل ما أورده الفريق ياسر العطا من اتهامات للإمارات وإثيوبيا وتشاد وأطراف في ليبيا وجنوب السودان، ثم نعيد قراءة تاريخ العلاقات الخارجية السودانية منذ استيلاء الحركة الإسلامية على السلطة في الثلاثين من يونيو ١٩٨٩؛ فالتاريخ لا يبدأ في الخامس عشر من أبريل ٢٠٢٣، ولا تُقرأ مآلات العلاقات بين […] The post إنَّه حصادُ فعائلكم!. زرعتم الفتنة فحصد الوطن الخراب! appeared first on سودانايل .",
+      "published_raw": "Tue, 29 Dec 2026 18:03:11 +0000",
+      "published_utc": "2026-12-29T18:03:11Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a5%d9%86%d9%8e%d9%91%d9%87-%d8%ad%d8%b5%d8%a7%d8%af%d9%8f-%d9%81%d8%b9%d8%a7%d8%a6%d9%84%d9%83%d9%85-%d8%b2%d8%b1%d8%b9%d8%aa%d9%85-%d8%a7%d9%84%d9%81%d8%aa%d9%86%d8%a9-%d9%81%d8%ad%d8%b5%d8%af/",
+      "geography": [
+        "Kassala",
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [
+        "WASH",
+        "Livelihoods and markets"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Kassala, Red Sea, Ethiopia, with topic signals for WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "0e0a0c8d7db97955",
+      "title": "الجيش كابتناً للفريق الأهلي السوداني،‏ حامل السلاح في الميدان",
+      "excerpt": "الجيش كابتناً للفريق الأهلي السوداني،‏ حامل السلاح في الميداننشأة الجيش السوداني ودوره في السياسة السودانية منذ قوة دفاع السودان حتى الانقلابات المتعاقبة‏د.‏ الرشيد خليفة‏لم يولد الجيش السوداني في صورته المعروفة دفعة واحدة،‏ بل تشكّل عبر مراحل تداخلت فيها حاجة الإدارة الاستعمارية بطموح الوطنيين،‏ ثم بحسابات السياسيين الذين رأوا في البندقية وسيلة أسرع من صندوق الاقتراع.‏ […] The post الجيش كابتناً للفريق الأهلي السودا",
+      "published_raw": "Tue, 29 Dec 2026 18:01:21 +0000",
+      "published_utc": "2026-12-29T18:01:21Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d9%83%d8%a7%d8%a8%d8%aa%d9%86%d8%a7%d9%8b-%d9%84%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a/",
+      "geography": [
+        "Kassala",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Kassala, Ethiopia, Eritrea, with topic signals for Education. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "e53d83abb066d435",
+      "title": "الفاعلون الخارجيون والتنافسات الإقليمية ومنظومات إدامة الحرب في السودان",
+      "excerpt": "حسام عثمان محجوب نشر الأصل الإنجليزي مختصراً في مجلة جاكوبين يوم 27 سبتمبر تحت عنوان “الإمارات تدمر السودان من أجل الربح”، وأضيفت إليه فقرة عن الهجمات على القضارف التدخل بين السودان وجيرانه ليس أمراً جديداً. فقد استضافت الحكومات السودانية المتعاقبة، في مراحل مختلفة، متمردين ومعارضين، أو سلحتهم، أو تغاضت عن نشاطهم ضد جميع جيران السودان، […] The post الفاعلون الخارجيون والتنافسات الإقليمية ومنظومات إدامة الحرب في السود",
+      "published_raw": "Tue, 29 Dec 2026 17:59:11 +0000",
+      "published_utc": "2026-12-29T17:59:11Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d9%81%d8%a7%d8%b9%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d9%88%d9%86-%d9%88%d8%a7%d9%84%d8%aa%d9%86%d8%a7%d9%81%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%82%d9%84/",
+      "geography": [
+        "Gedaref",
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "topics": [
+        "WASH"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "8226ff02bc07d9e3",
+      "title": "السودان في ذكرى الاستقلال: وطنٌ لم تكتمل حريته",
+      "excerpt": "دكتور محمد عبدالله في الأول من يناير من كل عام يستعيد السودانيون ذكرى استقلال بلادهم، اليوم الذي ارتفع فيه العلم في سماء الخرطوم عام 1956، إيذاناً بانتهاء الحكم الثنائي وبداية عهد وطني جديد. كانت اللحظة تتويجاً لنضال طويل، حملت آمال أجيال تطلعت إلى وطن حر تسوده العدالة، وتجمع أبناءه المواطنة المتساوية، وتتيح لهم بناء دولة […] The post السودان في ذكرى الاستقلال: وطنٌ لم تكتمل حريته appeared first on سودانايل . دكتور م",
+      "published_raw": "Tue, 29 Dec 2026 17:56:22 +0000",
+      "published_utc": "2026-12-29T17:56:22Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d9%88%d8%b7%d9%86%d9%8c-%d9%84%d9%85-%d8%aa%d9%83%d8%aa%d9%85/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Food security and nutrition"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "4541d7e72aca7c71",
+      "title": "من غريزة الانتماء إلى استباحة الآخر: كيف تصنع الحركة الإسلامية عدوها؟",
+      "excerpt": "التصريحات التي أدلى بها أمير المجاهدين الشيخ الناجي عبد الله، والتي تحدث فيها عن أن ثورة الجهاد قد اشتعلت ضد الخونة من دول الجوار، وعن إطلاق حملة للاستنفار الإجباري للشباب عبر معسكرات الخدمة العسكرية، لمواجهة من وصفهم بالأحباش والمرتزقة والمتعاونين، ليست مجرد تصريحات تعبئة عسكرية عابرة. إنها تكشف عن جانب مهم من طبيعة الخطاب الذي […] The post من غريزة الانتماء إلى استباحة الآخر: كيف تصنع الحركة الإسلامية عدوها؟ appear",
+      "published_raw": "Tue, 29 Dec 2026 17:52:19 +0000",
+      "published_utc": "2026-12-29T17:52:19Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%85%d9%86-%d8%ba%d8%b1%d9%8a%d8%b2%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%85%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d8%b3%d8%aa%d8%a8%d8%a7%d8%ad%d8%a9-%d8%a7%d9%84%d8%a2%d8%ae%d8%b1-%d9%83%d9%8a/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Protection"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Protection. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "d165ca9e9c3de7e0",
+      "title": "كيف جري المخطط لتصفية ثورة ذيسمبر؟ (٢/٢)",
+      "excerpt": "بقلم : تاج السر عثمان٣استمر التآمر علي الثورة مع استمرار زخم الثورة ومحاصرة الفاسدين من كل الجوانب، وفتح البلاغات ضد الفاسدين والمرتكبين لجرائم انقلاب يونيو 1989 ومحاكمة البشير، تصاعد نشاط القوى المضادة للثورة ، كما في مسيرة ” الزحف الأخضر” التي هدفها إعادة الزحف الصحراوي بعد الآخضرار الذي بدأت تشهده البلاد بعد الثورة ، بما […] The post كيف جري المخطط لتصفية ثورة ذيسمبر؟ (٢/٢) appeared first on سودانايل . بقلم : تاج ",
+      "published_raw": "Tue, 29 Dec 2026 17:50:25 +0000",
+      "published_utc": "2026-12-29T17:50:25Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%83%d9%8a%d9%81-%d8%ac%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%ae%d8%b7%d8%b7-%d9%84%d8%aa%d8%b5%d9%81%d9%8a%d8%a9-%d8%ab%d9%88%d8%b1%d8%a9-%d8%b0%d9%8a%d8%b3%d9%85%d8%a8%d8%b1%d8%9f-%d9%a2-%d9%a2/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "8981f6514faad78e",
+      "title": "التهميش في السودان- حين تصبح الدولة سؤالًا لا إجابة",
+      "excerpt": "زهير عثمان من صراع المركز والهامش إلى تفكيك منظومة الإقصاءلم يعد الجدل في السودان حول وجود التهميش؛ فالتاريخ والواقع حسما ذلك. السؤال الأهم اليوم- كيف تشكلت دولة عاجزة عن إنتاج المواطنة المتساوية، وكيف تحولت اختلالات السلطة والثروة والاعتراف إلى صراعات مسلحة؟اختزال الأزمة في ثنائية المركز والهامش لم يعد كافيًا. فحين تتحول هذه الثنائية إلى تصنيف […] The post التهميش في السودان- حين تصبح الدولة سؤالًا لا إجابة appeared",
+      "published_raw": "Tue, 29 Dec 2026 17:45:54 +0000",
+      "published_utc": "2026-12-29T17:45:54Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%aa%d9%87%d9%85%d9%8a%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%ad%d9%8a%d9%86-%d8%aa%d8%b5%d8%a8%d8%ad-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a9-%d8%b3%d8%a4%d8%a7/",
+      "geography": [
+        "Sudan — other/unspecified"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2026-12-30T20:40:35Z"
+    },
+    {
+      "id": "17d58e13de7e5127",
+      "title": "المنصة واستعادة الدور المفقود",
+      "excerpt": "محمد الأمين عبد النبي لم يكن المجتمع المدني يوماً في هامش الحياة العامة. فمنذ عقود ظل حاضراً في تفاصيل حياة السودانيين، فقد حمل قضايا الناس ودافع عن الحقوق والحريات وأسهم في نشر الوعي ومقاومة الاستبداد وفتح مساحات للحوار. وفي ثورة ديسمبر كان له إسهامه في تحريك الشارع وتنظيم المطالب وصناعة التغيير. ومع اندلاع الحرب ظهرت […] The post المنصة واستعادة الدور المفقود appeared first on سودانايل . محمد الأمين عبد النبي لم يك",
+      "published_raw": "Tue, 29 Dec 2026 17:44:20 +0000",
+      "published_utc": "2026-12-29T17:44:20Z",
+      "published_date": "2026-12-29",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d9%88%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d9%85%d9%81%d9%82%d9%88%d8%af/",
       "geography": [
         "Sudan — other/unspecified"
       ],
       "topics": [
         "Displacement and mobility",
-        "Protection",
-        "Shelter and non-food items"
+        "Food security and nutrition",
+        "Humanitarian access and response"
       ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Protection, Shelter and non-food items. This is a discovery label, not independent verification.",
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
-      "id": "4c97c494a0be9096",
-      "title": "اعتقالات في القضارف بتهمة التخابر مع الدعم السريع",
-      "excerpt": "القضارف – دارفور24 نفذت الخلية الأمنية والاستخبارات العسكرية حملة اعتقالات واسعة طالت مدنيين في أحياء بمدينة القضارف وعدد من القرى والمناطق الحدودية شرقي السودان، بتهمة التعاون والتخابر مع قوات الدعم السريع، وفق مصادر محلية وشهود عيان، وذلك عقب المعارك الأخيرة قرب الحدود مع إثيوبيا. وقال مصدر بمدينة القضارف لـ”دارفور24″ إن The post اعتقالات في القضارف بتهمة التخابر مع الدعم السريع appeared first on موقع دارفور٢٤ الاخ",
-      "published_raw": "Tue, 29 Dec 2026 17:20:28 +0000",
-      "published_utc": "2026-12-29T17:20:28Z",
+      "id": "7376966b8da9b474",
+      "title": "من القلابات إلى القرن الأفريقي.. من أدخل إثيوبيا في حرب السودان؟",
+      "excerpt": "بقلم: مرتضى القسم عوض الكريم أهو غزو إثيوبي على السودان، أم معركة الإمارات ضد الشعب السوداني، أم حرب الجنجويد القتلة ضد شعب طيب؟ أم معركة بالوكالة لصالح صاحب القلم والألم؟ أسماء تتعدد، والجرح واحد لا يندمل، ووجوه تتبدل، والعدو واحد: جيران سوء، أوغاد أنذال، آواهم السودان واحتضنهم، والآن يدمرونه، ويعملون على تمزيق ممنهج للدولة السودانية، […] The post من القلابات إلى القرن الأفريقي.. من أدخل إثيوبيا في حرب السودان؟ appe",
+      "published_raw": "Tue, 29 Dec 2026 17:36:34 +0000",
+      "published_utc": "2026-12-29T17:36:34Z",
       "published_date": "2026-12-29",
-      "publisher": "Darfur24",
-      "source_feed": "Darfur24 — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://darfur24.com/",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://darfur24.com/2026/12/29/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d8%a8%d8%aa%d9%87%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%ae%d8%a7%d8%a8%d8%b1-%d9%85%d8%b9-%d8%a7/",
+      "url": "https://sudanile.com/%d9%85%d9%86-%d8%a7%d9%84%d9%82%d9%84%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%b1%d9%86-%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%85%d9%86-%d8%a3%d8%af%d8%ae%d9%84/",
       "geography": [
         "Gedaref",
         "Ethiopia"
@@ -1490,117 +2873,38 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
-      "id": "3b306236d40e5478",
-      "title": "Eritrea Alhaditha 29 December 2026",
-      "excerpt": "Eritrea Alhaditha 29 December 2026 Eritrea Alhaditha 29 December 2026",
-      "published_raw": "Tue, 29 Dec 2026 15:58:38 +0000",
-      "published_utc": "2026-12-29T15:58:38Z",
+      "id": "592ca678feb2dccb",
+      "title": "السودان.. السيادة والأمن المائي!",
+      "excerpt": "وجه الحقيقةد. إبراهيم شقلاوي في ورقة علمية مهمة وصلت إلى بريد “وجه الحقيقة” ، يطرح البروفيسور سيف الدين حمد عبد الله، وزير الموارد المائية الأسبق والخبير الذي أمضى أكثر من أربعين عاماً في مؤسسات الري والموارد المائية، قضية تستحق أن تحظى بنقاش وطني جاد، عنوانها، “ضرورة وجود وزارة مختصة بالموارد المائية والري”. الورقة تضع أمام […] The post السودان.. السيادة والأمن المائي! appeared first on سودانايل . وجه الحقيقة د. إبر",
+      "published_raw": "Tue, 29 Dec 2026 17:34:20 +0000",
+      "published_utc": "2026-12-29T17:34:20Z",
       "published_date": "2026-12-29",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/29/eritrea-alhaditha-29-december-2026/",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "94929838e270bb89",
-      "title": "Commemoration of atrocities committed by Ethiopian colonizers",
-      "excerpt": "Massawa, 29 December 2026 – The 50th anniversary of the barbaric atrocities committed by successive Ethiopian colonizers against the residents of Hirgigo and Emberemi, near the port city of Massawa, in which over 700 citizens were ruthlessly murdered, was commemorated on 26 and 27 December. At the commemorative event, attended by Maj. Gen. Teklay Habteselasie, […] Massawa, 29 December 2026 – The 50th anniversary of t",
-      "published_raw": "Tue, 29 Dec 2026 15:35:09 +0000",
-      "published_utc": "2026-12-29T15:35:09Z",
-      "published_date": "2026-12-29",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/29/commemoration-of-atrocities-committed-by-ethiopian-colonizers/",
-      "geography": [
-        "Ethiopia",
-        "Eritrea"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "ff069423fda67e71",
-      "title": "PM Abiy Ahmed and the Orwellian Reconstruction of Prosperity Pary Memory",
-      "excerpt": "Red Sea Beacon (Abridged) December 29, 2026 On December 10, 2019, Ethiopia’s Prime Minister Abiy Ahmed stood on a stage in Oslo to accept the Nobel Peace Prize. He spoke of forgiveness, of the “exhausting” spiral of conflict, and of a new era in which Ethiopia and Eritrea would be “bonded in peace.” He quoted […] Red Sea Beacon (Abridged) December 29, 2026 On December 10, 2019, Ethiopia’s Prime Minister Abiy Ahmed st",
-      "published_raw": "Tue, 29 Dec 2026 13:56:50 +0000",
-      "published_utc": "2026-12-29T13:56:50Z",
-      "published_date": "2026-12-29",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/29/pm-abiy-ahmed-and-the-orwellian-reconstruction-of-prosperity-pary-memory/",
-      "geography": [
-        "Ethiopia",
-        "Eritrea"
-      ],
-      "topics": [
-        "Shelter and non-food items",
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "2e6d95543f025ae2",
-      "title": "حشود عسكرية للدعم السريع بغرب كردفان",
-      "excerpt": "النهود – دارفور24 كشفت مصادر ميدانية لـ”دارفور24″ عن حشود عسكرية جديدة لقوات الدعم السريع في عدة مناطق بولاية غرب كردفان، وسط توقعات بتجدد المواجهات مع الجيش السوداني الذي استعاد مؤخرا السيطرة على محلية الخوي. وقالت المصادر إن قوات الدعم السريع دفعت بتعزيزات كبيرة باتجاه منطقة جبر الدار، جنوب قرية الرويانة، The post حشود عسكرية للدعم السريع بغرب كردفان appeared first on موقع دارفور٢٤ الاخباري .",
-      "published_raw": "Tue, 29 Dec 2026 12:32:41 +0000",
-      "published_utc": "2026-12-29T12:32:41Z",
-      "published_date": "2026-12-29",
-      "publisher": "Darfur24",
-      "source_feed": "Darfur24 — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
       "source_country": "Sudan",
       "publisher_region": "",
       "international_monitoring": false,
       "conflict_monitoring": true,
-      "source_website": "https://darfur24.com/",
+      "source_website": "https://sudanile.com/",
       "language": "Arabic",
-      "url": "https://darfur24.com/2026/12/29/%d8%ad%d8%b4%d9%88%d8%af-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d9%84%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%ba%d8%b1%d8%a8-%d9%83%d8%b1%d8%af%d9%81%d8%a7%d9%86/",
+      "url": "https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%af%d8%a9-%d9%88%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d9%8a/",
       "geography": [
         "Sudan — other/unspecified"
       ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "topics": [
+        "Health and epidemics",
+        "WASH",
+        "Livelihoods and markets"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "784fb157d7e93626",
@@ -1628,7 +2932,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "dc51141fde8b7046",
@@ -1657,34 +2961,8 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "international"
-    },
-    {
-      "id": "5b4b32cf95555e84",
-      "title": "معارك بين الدعم السريع والمشتركة بشمال دارفور",
-      "excerpt": "الطينة – دارفور24 اندلعت معارك بين الجيش السوداني والقوة المشتركة المساندة له من جهة، وقوات الدعم السريع من جهة أخرى، في بلدة عد الخير التابعة لمحلية الطينة بولاية شمال دارفور، على بُعد نحو 30 كيلومتراً جنوب شرقي مدينة الطينة الحدودية مع تشاد، وفق ثلاثة مصادر متطابقة من الولاية. وقال مصدر The post معارك بين الدعم السريع والمشتركة بشمال دارفور appeared first on موقع دارفور٢٤ الاخباري .",
-      "published_raw": "Tue, 29 Dec 2026 11:03:22 +0000",
-      "published_utc": "2026-12-29T11:03:22Z",
-      "published_date": "2026-12-29",
-      "publisher": "Darfur24",
-      "source_feed": "Darfur24 — Arabic",
-      "source_type": "Independent Sudanese media",
-      "source_note": "Arabic reporting across Sudan with a special focus on Darfur and affected communities",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://darfur24.com/",
-      "language": "Arabic",
-      "url": "https://darfur24.com/2026/12/29/%d9%85%d8%b9%d8%a7%d8%b1%d9%83-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9-%d9%88%d8%a7%d9%84%d9%85%d8%b4%d8%aa%d8%b1%d9%83%d8%a9-%d8%a8%d8%b4%d9%85%d8%a7/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
     },
     {
       "id": "8f3a85b39c99e897",
@@ -1711,38 +2989,8 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "international"
-    },
-    {
-      "id": "1619e5de99f06423",
-      "title": "Activity assessment meeting of Gash Barka Region",
-      "excerpt": "Barentu, 28 December 2026 – The Gash Barka Region administration held its annual activity assessment meeting to review the implementation of programs for 2026 in terms of achievements registered and challenges encountered, as well as to discuss programs for 2027. At the meeting, reports were presented focusing on efforts to establish pre-schools at the administrative […] Barentu, 28 December 2026 – The Gash Barka Reg",
-      "published_raw": "Mon, 28 Dec 2026 15:46:32 +0000",
-      "published_utc": "2026-12-28T15:46:32Z",
-      "published_date": "2026-12-28",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/28/activity-assessment-meeting-of-gash-barka-region/",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [
-        "Health and epidemics",
-        "WASH",
-        "Education"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
     },
     {
       "id": "de9ca9395b58063c",
@@ -1771,7 +3019,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1800,7 +3048,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "74e5c7f312acc720",
@@ -1830,7 +3078,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "278ce01cb7646efc",
@@ -1857,7 +3105,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1887,7 +3135,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1915,7 +3163,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1943,7 +3191,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -1971,7 +3219,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "international"
     },
     {
@@ -2001,7 +3249,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z",
+      "collected_at_utc": "2026-12-30T20:40:35Z",
       "update_stream": "regional"
     },
     {
@@ -2031,7 +3279,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     },
     {
       "id": "4edc55ff1be3e62a",
@@ -2057,707 +3305,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "39f30394846bd6be",
-      "title": "Escalating violence forces thousands to flee in Sudan",
-      "excerpt": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
-      "published_raw": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-27T12:00:00Z",
-      "published_date": "2026-12-27",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
-      "geography": [
-        "Gedaref"
-      ],
-      "topics": [
-        "Displacement and mobility"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "c08487bda9d2fd92",
-      "title": "Public Housing Gets Lower CBE Loans While Businesses Pay More",
-      "excerpt": "The state-owned Commercial Bank of Ethiopia (CBE) is about to charge governments less than it charges its business borrowers. Beginning January 2027, housing projects financed...",
-      "published_raw": "Sun, 27 Dec 2026 02:56:50 +0000",
-      "published_utc": "2026-12-27T02:56:50Z",
-      "published_date": "2026-12-27",
-      "publisher": "Addis Fortune",
-      "source_feed": "Addis Fortune — English",
-      "source_type": "Ethiopian business newspaper",
-      "source_note": "Ethiopia's business, markets and socio-economic reporting",
-      "source_country": "Ethiopia",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://addisfortune.news/",
-      "language": "English",
-      "url": "https://addisfortune.news/public-housing-gets-lower-cbe-loans-while-businesses-pay-more",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Shelter and non-food items"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "27de1f3ef4ca55b8",
-      "title": "Informal Workers May Save for Pension by Phone, Once Rules Exist",
-      "excerpt": "Ethiopians with seasonal work or informal occupations will be able to save for old age through their phones in their pockets. Their retirement accounts will...",
-      "published_raw": "Sun, 27 Dec 2026 02:55:13 +0000",
-      "published_utc": "2026-12-27T02:55:13Z",
-      "published_date": "2026-12-27",
-      "publisher": "Addis Fortune",
-      "source_feed": "Addis Fortune — English",
-      "source_type": "Ethiopian business newspaper",
-      "source_note": "Ethiopia's business, markets and socio-economic reporting",
-      "source_country": "Ethiopia",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://addisfortune.news/",
-      "language": "English",
-      "url": "https://addisfortune.news/informal-workers-may-save-for-pension-by-phone-once-rules-exist",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "801122296dc558ae",
-      "title": "Eritrea Profile 19 December 2026",
-      "excerpt": "Eritrea Profile 19 December 2026 Eritrea Profile 19 December 2026",
-      "published_raw": "Sat, 26 Dec 2026 08:34:27 +0000",
-      "published_utc": "2026-12-26T08:34:27Z",
-      "published_date": "2026-12-26",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/26/eritrea-profile-19-december-2026/",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "f068a00dec32a819",
-      "title": "Eritrea Alhaditha 26 December 2026",
-      "excerpt": "Eritrea Alhaditha 26 December 2026 Eritrea Alhaditha 26 December 2026",
-      "published_raw": "Sat, 26 Dec 2026 08:26:12 +0000",
-      "published_utc": "2026-12-26T08:26:12Z",
-      "published_date": "2026-12-26",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/26/eritrea-alhaditha-26-december-2026/",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "67a0507a516490af",
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "excerpt": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-      "published_raw": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-24T12:00:00Z",
-      "published_date": "2026-12-24",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Health and epidemics",
-        "Shelter and non-food items"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "b1166369baa0a219",
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "excerpt": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-      "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-23T12:00:00Z",
-      "published_date": "2026-12-23",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "73906b938b0db2ef",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "excerpt": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-      "published_raw": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-21T12:00:00Z",
-      "published_date": "2026-12-21",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "geography": [
-        "Ethiopia",
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "cef96800f3263552",
-      "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
-      "excerpt": "In Nyala, Sudan, a drone attack hit a market and football field on 19 December, killing at least 43 people and wounding more than 150.",
-      "published_raw": "Mon, 21 Dec 2026 10:26:43 +0000",
-      "published_utc": "2026-12-21T10:26:43Z",
-      "published_date": "2026-12-21",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — War and conflict",
-      "source_type": "International humanitarian NGO",
-      "source_note": "Global health and conflict feed screened for ESHO geography",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://www.msf.org/",
-      "language": "English",
-      "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "4e316974a71c311f",
-      "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-      "excerpt": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under repeated drone attacks blamed on the army.",
-      "published_raw": "Sun, 20 Dec 2026 17:53:47 GMT",
-      "published_utc": "2026-12-20T17:53:47Z",
-      "published_date": "2026-12-20",
-      "publisher": "France 24",
-      "source_feed": "France 24 — Africa (Europe-based publisher)",
-      "source_type": "International broadcaster",
-      "source_note": "France-based international broadcaster; Africa coverage screened for explicit Eastern Sudan and directly related cross-border coverage.",
-      "source_country": "",
-      "publisher_region": "Europe",
-      "international_monitoring": true,
-      "conflict_monitoring": true,
-      "source_website": "https://www.france24.com/en/africa/",
-      "language": "English",
-      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Shelter and non-food items"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Shelter and non-food items. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "f0a7f3be5e0a7669",
-      "title": "Related-party Loans, Bad Debts Weigh on Global Bank’s Accounts",
-      "excerpt": "An advance interest payment amounting to nearly a billion Birr to fixed-term depositors has drawn a qualified audit opinion at Global Bank Ethiopia, formerly Debub...",
-      "published_raw": "Sun, 20 Dec 2026 02:55:08 +0000",
-      "published_utc": "2026-12-20T02:55:08Z",
-      "published_date": "2026-12-20",
-      "publisher": "Addis Fortune",
-      "source_feed": "Addis Fortune — English",
-      "source_type": "Ethiopian business newspaper",
-      "source_note": "Ethiopia's business, markets and socio-economic reporting",
-      "source_country": "Ethiopia",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://addisfortune.news/",
-      "language": "English",
-      "url": "https://addisfortune.news/related-party-loans-bad-debts-weigh-on-global-banks-accounts",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "2c5d2e0e53fc3907",
-      "title": "Corporate Miner to Ship Gold to South Africa as Ore Grade Falls",
-      "excerpt": "Akobo Minerals, one of Ethiopia’s few corporate miners, is preparing to export gold directly from its Segele underground mine in the Gambella Regional State. The...",
-      "published_raw": "Sun, 20 Dec 2026 02:54:22 +0000",
-      "published_utc": "2026-12-20T02:54:22Z",
-      "published_date": "2026-12-20",
-      "publisher": "Addis Fortune",
-      "source_feed": "Addis Fortune — English",
-      "source_type": "Ethiopian business newspaper",
-      "source_note": "Ethiopia's business, markets and socio-economic reporting",
-      "source_country": "Ethiopia",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://addisfortune.news/",
-      "language": "English",
-      "url": "https://addisfortune.news/corporate-miner-to-ship-gold-to-south-africa-as-ore-grade-falls",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "6b002da19c38c3b6",
-      "title": "Nigeria faces widespread electricity outage",
-      "excerpt": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
-      "published_raw": "Sat, 19 Dec 2026 21:17:44 GMT",
-      "published_utc": "2026-12-19T21:17:44Z",
-      "published_date": "2026-12-19",
-      "publisher": "France 24",
-      "source_feed": "France 24 — Africa (Europe-based publisher)",
-      "source_type": "International broadcaster",
-      "source_note": "France-based international broadcaster; Africa coverage screened for explicit Eastern Sudan and directly related cross-border coverage.",
-      "source_country": "",
-      "publisher_region": "Europe",
-      "international_monitoring": true,
-      "conflict_monitoring": true,
-      "source_website": "https://www.france24.com/en/africa/",
-      "language": "English",
-      "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "8bd86f2c6588ac7c",
-      "title": "The relocation of refugees puts pressure on essential services in Metche camp",
-      "excerpt": "As thousands of Sudanese refugees continue to be transferred from Adré to Metché camp in eastern Chad, access to water, healthcare, and dignified living conditions remain a major challenge.",
-      "published_raw": "Fri, 18 Dec 2026 14:33:58 +0000",
-      "published_utc": "2026-12-18T14:33:58Z",
-      "published_date": "2026-12-18",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Refugees, IDPs and people on the move",
-      "source_type": "International humanitarian NGO",
-      "source_note": "Global displacement feed screened for ESHO geography",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://www.msf.org/",
-      "language": "English",
-      "url": "https://www.msf.org/relocation-refugees-puts-pressure-essential-services-metche-camp",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Health and epidemics",
-        "WASH",
-        "Shelter and non-food items"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "7ea2fa286bcdb585",
-      "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
-      "excerpt": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders. At a religious celebration in Asmara, Eritrea, last year. Unsanctioned Christian groups are persecuted in the country, according to U.S. officials.",
-      "published_raw": "Tue, 15 Dec 2026 18:26:50 +0000",
-      "published_utc": "2026-12-15T18:26:50Z",
-      "published_date": "2026-12-15",
-      "publisher": "The New York Times",
-      "source_feed": "The New York Times — Africa (Americas-based publisher)",
-      "source_type": "International newspaper",
-      "source_note": "US-based newspaper; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
-      "source_country": "",
-      "publisher_region": "Americas",
-      "international_monitoring": true,
-      "conflict_monitoring": true,
-      "source_website": "https://www.nytimes.com/section/world/africa",
-      "language": "English",
-      "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [
-        "Displacement and mobility"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "2d57c7a5e7b3ce36",
-      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-      "excerpt": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
-      "published_raw": "Mon, 14 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-14T12:00:00Z",
-      "published_date": "2026-12-14",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "32b726aa66496feb",
-      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
-      "excerpt": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa. A photograph released by a Polish archaeological mission showing the original floor of a monumental medieval cathedral in northern Sudan’s ancient city of Old Dongola.",
-      "published_raw": "Fri, 11 Dec 2026 22:04:54 +0000",
-      "published_utc": "2026-12-11T22:04:54Z",
-      "published_date": "2026-12-11",
-      "publisher": "The New York Times",
-      "source_feed": "The New York Times — Africa (Americas-based publisher)",
-      "source_type": "International newspaper",
-      "source_note": "US-based newspaper; Africa reporting screened for explicit Eastern Sudan and directly related cross-border coverage.",
-      "source_country": "",
-      "publisher_region": "Americas",
-      "international_monitoring": true,
-      "conflict_monitoring": true,
-      "source_website": "https://www.nytimes.com/section/world/africa",
-      "language": "English",
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "d65fbec59379aa04",
-      "title": "HRW urges probe into alleged war crimes in Ethiopia's Tigray",
-      "excerpt": "First, Human Rights Watch is calling for an investigation into possible war crimes in Ethiopia's Tigray region. Next, Nairobi residents are urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. Plus Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. It's a major concern in a country that imports more than 80 percent of its medical and surgica",
-      "published_raw": "Fri, 11 Dec 2026 21:21:54 GMT",
-      "published_utc": "2026-12-11T21:21:54Z",
-      "published_date": "2026-12-11",
-      "publisher": "France 24",
-      "source_feed": "France 24 — Africa (Europe-based publisher)",
-      "source_type": "International broadcaster",
-      "source_note": "France-based international broadcaster; Africa coverage screened for explicit Eastern Sudan and directly related cross-border coverage.",
-      "source_country": "",
-      "publisher_region": "Europe",
-      "international_monitoring": true,
-      "conflict_monitoring": true,
-      "source_website": "https://www.france24.com/en/africa/",
-      "language": "English",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Health and epidemics",
-        "WASH"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics, WASH. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "c25f651888b1415e",
-      "title": "Humanitarian needs soar as fighting escalates in Blue Nile state",
-      "excerpt": "MSF is calling for an urgent scale-up of humanitarian support for people who have been recently displaced by intensifying fighting in Blue Nile state, Sudan.",
-      "published_raw": "Thu, 10 Dec 2026 14:31:51 +0000",
-      "published_utc": "2026-12-10T14:31:51Z",
-      "published_date": "2026-12-10",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — War and conflict",
-      "source_type": "International humanitarian NGO",
-      "source_note": "Global health and conflict feed screened for ESHO geography",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://www.msf.org/",
-      "language": "English",
-      "url": "https://www.msf.org/humanitarian-needs-soar-fighting-escalates-blue-nile-state",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "5f1207a7b4126b42",
-      "title": "Ethiopia Acute Food Insecurity Classification",
-      "excerpt": "Ethiopia Acute Food Insecurity Classification Ethiopia Acute Food Insecurity Classification Shapefile November 2026 (.zip) Download File Ethiopia Acute Food Insecurity Classification November 2026 (.geojson) Download File Near Term Projection: November 2026 - January 2027 (.png) Download File Medium Term Projection: February 2027 - May 2027 (.png) Download File Near Term Projection: November 2026 - January 2027 (.kml",
-      "published_raw": "Wed, 09 Dec 2026 23:30:04 +0000",
-      "published_utc": "2026-12-09T23:30:04Z",
-      "published_date": "2026-12-09",
-      "publisher": "FEWS NET",
-      "source_feed": "FEWS NET — Ethiopia",
-      "source_type": "Food-security early-warning source",
-      "source_note": "Ethiopia food security and cross-border context",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://fews.net/",
-      "language": "English",
-      "url": "https://fews.net/ethiopia-acute-food-insecurity-classification-november-2026-may-2027",
-      "geography": [
-        "Ethiopia"
-      ],
-      "topics": [
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "2db2656b9b2c4526",
-      "title": "Meher harvest temporarily improves household food access, but needs remain high",
-      "excerpt": "Meher harvest temporarily improves household food access, but needs remain high Key Messages Emergency (IPC Phase 4) outcomes are expected to emerge in some areas of Tigray, Amhara, and Afar in early 2027, driven by the compounding impacts of severe drought and conflict on food availability and access. Near-total crop failure occurred in areas along the Tekeze River catchment in Northwest and Central Tigray and in Wa",
-      "published_raw": "Tue, 08 Dec 2026 17:04:51 +0000",
-      "published_utc": "2026-12-08T17:04:51Z",
-      "published_date": "2026-12-08",
-      "publisher": "FEWS NET",
-      "source_feed": "FEWS NET — Ethiopia",
-      "source_type": "Food-security early-warning source",
-      "source_note": "Ethiopia food security and cross-border context",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://fews.net/",
-      "language": "English",
-      "url": "https://fews.net/east-africa/ethiopia/key-message-update/november-2026",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [
-        "Food security and nutrition",
-        "Health and epidemics",
-        "WASH",
-        "Livelihoods and markets"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Food security and nutrition, Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "6bee531e23e91ced",
-      "title": "Sudan: Drought and aid cuts worsen malnutrition in Darfur",
-      "excerpt": "Families are seeking refuge and food assistance within Darfur, Sudan, and into eastern Chad, as hunger and violence are driving displacement in the region.",
-      "published_raw": "Tue, 08 Dec 2026 10:40:02 +0000",
-      "published_utc": "2026-12-08T10:40:02Z",
-      "published_date": "2026-12-08",
-      "publisher": "Médecins Sans Frontières",
-      "source_feed": "MSF — Malnutrition",
-      "source_type": "International humanitarian NGO",
-      "source_note": "Global malnutrition feed screened for ESHO geography",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://www.msf.org/",
-      "language": "English",
-      "url": "https://www.msf.org/sudan-drought-and-aid-cuts-worsen-malnutrition-darfur",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "2f6539e997ca758d",
-      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-      "excerpt": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
-      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-03T12:00:00Z",
-      "published_date": "2026-12-03",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "05a90e408a45a84f",
-      "title": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
-      "excerpt": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity FEWS NET Special Reports provide in-depth analysis of food security issues of particular concern. In 2026, FEWS NET published two El Niño Special Reports, focusing on countries where FEWS NET has a presence and where El Niño impacts are of concern. The first report, in October 2026, provided an overview of the event, distinguished the timing",
-      "published_raw": "Wed, 02 Dec 2026 21:49:04 +0000",
-      "published_utc": "2026-12-02T21:49:04Z",
-      "published_date": "2026-12-02",
-      "publisher": "FEWS NET",
-      "source_feed": "FEWS NET — Ethiopia",
-      "source_type": "Food-security early-warning source",
-      "source_note": "Ethiopia food security and cross-border context",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://fews.net/",
-      "language": "English",
-      "url": "https://fews.net/global/special-report/december-2026",
-      "geography": [
-        "Ethiopia",
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
-    },
-    {
-      "id": "0805cc0f816ae4c1",
-      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-      "excerpt": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
-      "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-02T12:00:00Z",
-      "published_date": "2026-12-02",
-      "publisher": "United Nations News",
-      "source_feed": "UN News — Africa",
-      "source_type": "International intergovernmental source",
-      "source_note": "Africa reporting screened for Sudan and neighbouring-country relevance",
-      "source_country": "",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": false,
-      "source_website": "https://news.un.org/",
-      "language": "English",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Food security and nutrition"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2026-12-30T13:58:27Z"
+      "collected_at_utc": "2026-12-30T20:40:35Z"
     }
   ]
 }
