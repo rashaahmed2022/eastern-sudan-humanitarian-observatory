@@ -1,5 +1,33 @@
 [
   {
+    "id": "4fd176a4c78be9ab",
+    "title": "الجامعة العربية تدين “الاعتداءات الإثيوبية على “السودان",
+    "excerpt": "القاهرة — الثلاثاء 29 ديسمبر 2026 راديو دبنقاأدان مجلس جامعة الدول العربية على المستوى الوزاري،... The post الجامعة العربية تدين “الاعتداءات الإثيوبية على “السودان appeared first on Dabanga Radio TV Online . القاهرة — الثلاثاء 29 ديسمبر 2026 راديو دبنقا أدان مجلس جامعة الدول العربية على المستوى الوزاري، يوم الثلاثاء، الاعتداءات الإثيوبية الأخيرة على جمهورية السودان، مؤكداً أحقية السودان في الدفاع عن سيادته وسلامة أرا",
+    "published_raw": "Wed, 30 Dec 2026 05:06:17 +0000",
+    "published_utc": "2026-12-30T05:06:17Z",
+    "published_date": "2026-12-30",
+    "publisher": "Radio Dabanga",
+    "source_feed": "Radio Dabanga — Arabic",
+    "source_type": "Independent Sudanese media",
+    "source_note": "Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities",
+    "source_country": "Sudan",
+    "publisher_region": "",
+    "international_monitoring": false,
+    "conflict_monitoring": true,
+    "source_website": "https://www.dabangasudan.org/ar",
+    "language": "Arabic",
+    "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%ab",
+    "geography": [
+      "Sudan — other/unspecified"
+    ],
+    "topics": [
+      "Humanitarian access and response"
+    ],
+    "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.",
+    "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+    "collected_at_utc": "2026-12-30T05:52:30Z"
+  },
+  {
     "id": "d58c5532ce1b57c3",
     "title": "البدوي: الموازنة المعلنة «موازنة حرب» تفتقر للواقعية",
     "excerpt": "أمستردام 29 ديسمبر 2026 راديو دبنقا​قال الدكتور إبراهيم البدوي، وزير المالية الأسبق، إن الملامح المعلنة... The post البدوي: الموازنة المعلنة «موازنة حرب» تفتقر للواقعية appeared first on Dabanga Radio TV Online . أمستردام 29 ديسمبر 2026 راديو دبنقا ​قال الدكتور إبراهيم البدوي، وزير المالية الأسبق، إن الملامح المعلنة للموازنة لا تزال في إطار «مبادئ عامة» لم تُترجم بعد إلى مؤشرات وافتراضات رئيسية، معتبراً أنها تواجه تح",
@@ -29,7 +57,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, WASH, Protection, Education, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "5662c4a38d89cc54",
@@ -57,7 +85,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "ce4dc23607335ea0",
@@ -83,7 +111,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -110,7 +138,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "427f4e87c8da4695",
@@ -138,7 +166,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -170,7 +198,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Eritrea, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -197,7 +225,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -228,7 +256,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -258,7 +286,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "63406cfacdc45a6d",
@@ -284,7 +312,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "9eda09c1cb8268cb",
@@ -313,7 +341,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "d5e076d438b3bf46",
@@ -341,7 +369,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "19a2e8eeaef9d711",
@@ -375,7 +403,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Livelihoods and markets, Humanitarian access and response. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -404,7 +432,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -431,7 +459,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "e5f7b7965c579b7e",
@@ -457,7 +485,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "374be0c57df9e8b4",
@@ -485,7 +513,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -514,7 +542,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -544,7 +572,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "bc15014f19fd987c",
@@ -570,7 +598,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "9427eda192095a59",
@@ -601,7 +629,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Kassala, Red Sea, Ethiopia, with topic signals for WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -632,7 +660,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Kassala, Ethiopia, Eritrea, with topic signals for Education. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -664,7 +692,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, Eritrea, with topic signals for WASH. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -693,7 +721,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "4541d7e72aca7c71",
@@ -721,7 +749,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Protection. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "594e711f98850dfa",
@@ -751,7 +779,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Protection, Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "d165ca9e9c3de7e0",
@@ -777,7 +805,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "8981f6514faad78e",
@@ -805,7 +833,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "17d58e13de7e5127",
@@ -835,7 +863,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Humanitarian access and response. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "7376966b8da9b474",
@@ -862,7 +890,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -893,7 +921,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "79cad45144c35db3",
@@ -922,7 +950,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "4c97c494a0be9096",
@@ -949,7 +977,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -976,7 +1004,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "94929838e270bb89",
@@ -1003,7 +1031,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "ff069423fda67e71",
@@ -1033,7 +1061,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "d416d7e1cab05fa7",
@@ -1061,7 +1089,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -1088,7 +1116,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "dc51141fde8b7046",
@@ -1117,7 +1145,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "international"
   },
   {
@@ -1144,7 +1172,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "785b217518d18e01",
@@ -1170,7 +1198,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "03aa53bbfea80387",
@@ -1197,7 +1225,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -1226,7 +1254,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b69532b2aadc0dc3",
@@ -1253,7 +1281,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -1284,7 +1312,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -1312,7 +1340,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -1428,7 +1456,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "international"
   },
   {
@@ -1608,7 +1636,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "259b290d5175be0f",
@@ -1699,7 +1727,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Health and epidemics, WASH, Education. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "de9ca9395b58063c",
@@ -1813,7 +1841,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "4631d6009f5779e3",
@@ -2071,7 +2099,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "international"
   },
   {
@@ -2353,7 +2381,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -2555,7 +2583,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "international"
   },
   {
@@ -3086,7 +3114,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z",
+    "collected_at_utc": "2026-12-30T05:52:30Z",
     "update_stream": "regional"
   },
   {
@@ -3116,7 +3144,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "4edc55ff1be3e62a",
@@ -3142,7 +3170,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "4d17d036b6659cd3",
@@ -3171,7 +3199,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "6330f53736128791",
@@ -3197,7 +3225,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "65a31f4d3e3b5aa8",
@@ -3227,7 +3255,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "39f30394846bd6be",
@@ -3255,7 +3283,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "c4454eaa5fbcad90",
@@ -3302,7 +3330,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b2a5e2459c39a5da",
@@ -3352,7 +3380,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T09:21:48Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "f9112836bc21ebf9",
@@ -3435,7 +3463,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "27de1f3ef4ca55b8",
@@ -3461,7 +3489,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "50b15627680d40d7",
@@ -3587,7 +3615,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "f068a00dec32a819",
@@ -3613,7 +3641,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "0783be9859f7a902",
@@ -3714,7 +3742,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b1166369baa0a219",
@@ -3742,7 +3770,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "1bcbfb9876590979",
@@ -3793,7 +3821,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "cef96800f3263552",
@@ -3821,7 +3849,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "60d69a7d5267dedb",
@@ -4105,7 +4133,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "f1e3a82737444cd2",
@@ -4212,7 +4240,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "2c5d2e0e53fc3907",
@@ -4238,7 +4266,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "6b002da19c38c3b6",
@@ -4267,7 +4295,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "8bd86f2c6588ac7c",
@@ -4298,7 +4326,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH, Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "305b014a51f165e5",
@@ -4346,7 +4374,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "2d57c7a5e7b3ce36",
@@ -4374,7 +4402,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "32b726aa66496feb",
@@ -4400,7 +4428,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "d65fbec59379aa04",
@@ -4429,7 +4457,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics, WASH. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "08ac51f564894ac0",
@@ -4483,7 +4511,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b50ff7230f2ad1f7",
@@ -4532,7 +4560,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "2db2656b9b2c4526",
@@ -4563,7 +4591,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Food security and nutrition, Health and epidemics, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "6bee531e23e91ced",
@@ -4592,7 +4620,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "2f6539e997ca758d",
@@ -4618,7 +4646,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "05a90e408a45a84f",
@@ -4647,7 +4675,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -4675,7 +4703,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "01e0d15111ea62cf",
@@ -4701,7 +4729,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "d4a3165a7d34935f",
@@ -4729,7 +4757,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "1e2cbcd4d0a82b2f",
@@ -4755,7 +4783,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "881178be16c3e50c",
@@ -4783,7 +4811,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "3cd4e0e81f8faece",
@@ -4811,7 +4839,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "274a5a749456947b",
@@ -4860,7 +4888,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "5a880da032ee0fb4",
@@ -4891,7 +4919,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "0a8247c95568641b",
@@ -4919,7 +4947,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "c6033d22d193c75e",
@@ -4947,7 +4975,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "f65fe17f22a8f70f",
@@ -4976,7 +5004,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b350b3285e0985bc",
@@ -5004,7 +5032,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "76f21b67a0ed3871",
@@ -5030,7 +5058,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "63a09ab412869483",
@@ -5059,7 +5087,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "7f6c177080bdeb11",
@@ -5087,7 +5115,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "cbc3708dba963b0a",
@@ -5116,7 +5144,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Protection, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "2b50df2a012737d3",
@@ -5147,7 +5175,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition, WASH, Education, Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "8151894d26b8ba77",
@@ -5176,7 +5204,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "245cf363ac3eb754",
@@ -5204,7 +5232,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "62ac122ca54ca07b",
@@ -5232,7 +5260,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "cbac892af395c8c5",
@@ -5260,7 +5288,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "59f41c9c6fcd2eb9",
@@ -5291,7 +5319,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "580dc2bc66be0572",
@@ -5319,7 +5347,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "96989e0541caad61",
@@ -5347,7 +5375,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "3158b39b569ecf31",
@@ -5373,7 +5401,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "2962c45a5a670c75",
@@ -5403,7 +5431,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics, WASH. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "63ee416376524857",
@@ -5432,7 +5460,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "72b1e392a7e7ccf3",
@@ -5460,7 +5488,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "51bfd8978b4b2252",
@@ -5488,7 +5516,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "13990f1df992e9f7",
@@ -5514,7 +5542,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "ab17efa9b896b832",
@@ -5545,7 +5573,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition, Livelihoods and markets, Humanitarian access and response. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b52a2e67b10845a8",
@@ -5573,7 +5601,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "526e429b83e5cc44",
@@ -5599,7 +5627,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "84e23e9b38f1d2b8",
@@ -5628,7 +5656,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "3dfd1a2b94484b0d",
@@ -5659,7 +5687,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "6df26e480a6d7035",
@@ -5687,7 +5715,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "7f896a46e68d923c",
@@ -5716,7 +5744,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "5494d766f27cd7ac",
@@ -5764,7 +5792,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "6c36daf938f79a2a",
@@ -5792,7 +5820,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "76023ba9f2c20df1",
@@ -5822,7 +5850,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Displacement and mobility, Health and epidemics, WASH. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "909554aa819ce002",
@@ -5848,7 +5876,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "9f0f1adfbd1df23e",
@@ -5896,7 +5924,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "92393de6db15394d",
@@ -5924,7 +5952,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "b794f34852a9391f",
@@ -5950,7 +5978,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "a798098af2e7c60f",
@@ -5976,7 +6004,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "a5c72b5de5dd4cf6",
@@ -6003,7 +6031,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "fe7147027f519140",
@@ -6030,7 +6058,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "c3f2450afc5a6499",
@@ -6057,7 +6085,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "e31c053457c141b1",
@@ -6083,7 +6111,7 @@
     "topics": [],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "a7f068fc3b8c0754",
@@ -6114,7 +6142,7 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for Displacement and mobility, Health and epidemics, Shelter and non-food items. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   },
   {
     "id": "10c6ca604c9e677c",
@@ -6143,6 +6171,6 @@
     ],
     "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Displacement and mobility, Protection. This is a discovery label, not independent verification.",
     "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-    "collected_at_utc": "2026-12-29T23:22:07Z"
+    "collected_at_utc": "2026-12-30T05:52:30Z"
   }
 ]

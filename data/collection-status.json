@@ -1,31 +1,31 @@
 {
-  "last_checked_utc": "2026-12-29T23:22:07Z",
+  "last_checked_utc": "2026-12-30T05:52:30Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 34,
   "successful_sources": 29,
   "entries_checked_in_feed_snapshots": 444,
-  "keyword_matches_in_feed_snapshots": 157,
-  "unique_relevant_items_in_snapshot": 101,
+  "keyword_matches_in_feed_snapshots": 154,
+  "unique_relevant_items_in_snapshot": 98,
   "eastern_sudan_conflict_updates_in_snapshot": 25,
-  "new_unique_matches_since_previous_runs": 32,
+  "new_unique_matches_since_previous_runs": 1,
   "geography_tag_counts": {
-    "Sudan — other/unspecified": 61,
-    "Gedaref": 14,
-    "Red Sea": 12,
-    "Ethiopia": 39,
+    "Sudan — other/unspecified": 58,
+    "Gedaref": 13,
+    "Red Sea": 13,
+    "Ethiopia": 40,
     "Kassala": 4,
     "Eritrea": 13
   },
   "humanitarian_topic_tag_counts": {
-    "Health and epidemics": 13,
-    "WASH": 13,
-    "Protection": 4,
-    "Education": 6,
-    "Livelihoods and markets": 18,
-    "Humanitarian access and response": 4,
-    "Displacement and mobility": 19,
-    "Food security and nutrition": 21,
-    "Shelter and non-food items": 9
+    "Humanitarian access and response": 5,
+    "Health and epidemics": 11,
+    "WASH": 10,
+    "Protection": 3,
+    "Education": 5,
+    "Livelihoods and markets": 16,
+    "Displacement and mobility": 18,
+    "Food security and nutrition": 17,
+    "Shelter and non-food items": 10
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [
@@ -351,7 +351,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 10,
+      "keyword_matches": 9,
       "unsafe_items_skipped": 0
     },
     {
@@ -489,7 +489,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 30,
-      "keyword_matches": 5,
+      "keyword_matches": 4,
       "unsafe_items_skipped": 0
     },
     {
@@ -609,7 +609,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 40,
-      "keyword_matches": 1,
+      "keyword_matches": 0,
       "unsafe_items_skipped": 0
     }
   ]
