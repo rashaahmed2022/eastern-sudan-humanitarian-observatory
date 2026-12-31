@@ -1,34 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Eastern Sudan Humanitarian Observatory — Reports</title><link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/</link><description>Daily full-content humanitarian monitoring reports. Preliminary; requires analyst review.</description><language>en</language><item><title>ESHO Humanitarian Monitoring Report — 2026-12-31</title><link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/reports/archive/2026-12-31.html</link><guid isPermaLink='false'>esho-report-2026-12-31</guid><pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate><description>Automatically generated public-source report. PRELIMINARY — REQUIRES ANALYST REVIEW.</description><content:encoded><![CDATA[<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ESHO Humanitarian Monitoring Report — 2026-12-31</title><style>body{font:16px/1.75 system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#20343a}h1,h2,h3{line-height:1.25}a{color:#176b67}blockquote{border-left:3px solid #d4a85d;padding-left:16px;color:#596b70}li{margin:5px 0}.status{background:#fff3dc;padding:12px 16px;font-weight:700;color:#795323}</style></head><body><p class='status'>PRELIMINARY — REQUIRES ANALYST REVIEW</p><h1>Eastern Sudan Humanitarian Monitor</h1>
-<p><strong>Generated:</strong> 2026-12-31T01:35:12Z</p>
-<p><strong>Sources:</strong> 29 of 34 feeds reachable</p>
-<p><strong>Screened items:</strong> 98 distinct feed items</p>
+<p><strong>Generated:</strong> 2026-12-31T09:10:54Z</p>
+<p><strong>Sources:</strong> 28 of 34 feeds reachable</p>
+<p><strong>Screened items:</strong> 97 distinct feed items</p>
 <blockquote><p><strong>PRELIMINARY — REQUIRES ANALYST REVIEW.</strong> This report is automatically generated from public RSS feeds. Headlines, geography and topic labels are discovery aids, not verified findings. Read the original source and check its date and context before relying on a claim.</p></blockquote>
 <h2>Overview</h2>
-<p>The 29 reachable feeds returned 443 entries in this snapshot. 98 distinct recent items matched ESHO&#x27;s Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.</p>
+<p>The 28 reachable feeds returned 433 entries in this snapshot. 97 distinct recent items matched ESHO&#x27;s Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.</p>
 <h2>What the monitored feeds are covering</h2>
 <h3>Geographic references</h3>
 <ul>
-<li><strong>Sudan — other/unspecified:</strong> 61 item tags</li>
-<li><strong>Ethiopia:</strong> 40 item tags</li>
-<li><strong>Eritrea:</strong> 14 item tags</li>
+<li><strong>Sudan — other/unspecified:</strong> 58 item tags</li>
+<li><strong>Ethiopia:</strong> 38 item tags</li>
+<li><strong>Gedaref:</strong> 14 item tags</li>
+<li><strong>Eritrea:</strong> 13 item tags</li>
 <li><strong>Red Sea:</strong> 10 item tags</li>
-<li><strong>Gedaref:</strong> 10 item tags</li>
-<li><strong>Kassala:</strong> 3 item tags</li>
+<li><strong>Kassala:</strong> 4 item tags</li>
 </ul>
 <h3>Humanitarian topics</h3>
 <ul>
-<li><strong>Displacement and mobility:</strong> 24 item tags</li>
+<li><strong>Displacement and mobility:</strong> 23 item tags</li>
 <li><strong>Food security and nutrition:</strong> 16 item tags</li>
 <li><strong>Health and epidemics:</strong> 14 item tags</li>
 <li><strong>Livelihoods and markets:</strong> 12 item tags</li>
-<li><strong>Shelter and non-food items:</strong> 11 item tags</li>
+<li><strong>Shelter and non-food items:</strong> 10 item tags</li>
 <li><strong>WASH:</strong> 9 item tags</li>
 <li><strong>Education:</strong> 6 item tags</li>
-<li><strong>Humanitarian access and response:</strong> 3 item tags</li>
+<li><strong>Humanitarian access and response:</strong> 2 item tags</li>
 <li><strong>Protection:</strong> 1 item tags</li>
 </ul>
 <h2>Recent source items</h2>
+<h3>Eritrea Alhaditha 31 December 2026</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> Shabait — Eritrea Ministry of Information</p>
+<p><strong>Published:</strong> 2026-12-31</p>
+<p><strong>Geographic tags:</strong> Eritrea</p>
+<p><strong>Topic tags:</strong> Not classified</p>
+<p><strong>Source:</strong> https://shabait.com/2026/12/31/eritrea-alhaditha-31-december-2026/</p>
+<blockquote><p>Eritrea Alhaditha 31 December 2026 Eritrea Alhaditha 31 December 2026</p></blockquote>
+<p>Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.</p>
+<h3>الهجرة الدولية: استمرار حركة النزوح من القضارف إلى مدني والخرطوم والبحر الأحمر</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> Radio Dabanga</p>
+<p><strong>Published:</strong> 2026-12-31</p>
+<p><strong>Geographic tags:</strong> Gedaref, Kassala, Red Sea, Ethiopia</p>
+<p><strong>Topic tags:</strong> Displacement and mobility, Food security and nutrition, Education, Livelihoods and markets</p>
+<p><strong>Source:</strong> https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d9%85%d8%b1%d8%a7%d8%b1-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%86%d8%b2%d9%88%d8%ad-%d9%85%d9%86</p>
+<blockquote><p>القضارف -31 ديسمبر 2026-راديو دبنقاكشفت منظمة الهجرة الدولية عن استمرار حركة النزوح من محليات وسط... The post الهجرة الدولية: استمرار حركة النزوح من القضارف إلى مدني والخرطوم والبحر الأحمر appeared first on Dabanga Radio TV Online . القضارف -31 ديسمبر 2026-راديو دبنقا كشفت منظمة الهجرة الدولية عن استمرار حركة النزوح من محليات وسط القضارف والقريشة وباسندة والقلابات الشرقية إلى مدينة القضارف وولايتي الجزيرة والبحر الأح</p></blockquote>
+<p>Automated screening identified possible relevance to Gedaref, Kassala, Red Sea, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Education, Livelihoods and markets. This is a discovery label, not independent verification.</p>
+<h3>الجزيرة تعلن مقتل مصورها في السودان إثر هجوم بمسيرتين على القضارف وتوجه بإخلاء طواقمها من الولايات</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> Radio Dabanga</p>
+<p><strong>Published:</strong> 2026-12-31</p>
+<p><strong>Geographic tags:</strong> Gedaref</p>
+<p><strong>Topic tags:</strong> Health and epidemics</p>
+<p><strong>Source:</strong> https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d9%85%d9%82%d8%aa%d9%84-%d9%85%d8%b5%d9%88%d8%b1%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a5%d8%ab</p>
+<blockquote><p>أمستردام: 31 ديسمبر 2026 : راديو دبنقاأعلنت قناة الجزيرة القطرية مقتل مصورها في السودان، الطيب... The post الجزيرة تعلن مقتل مصورها في السودان إثر هجوم بمسيرتين على القضارف وتوجه بإخلاء طواقمها من الولايات appeared first on Dabanga Radio TV Online . أمستردام: 31 ديسمبر 2026 : راديو دبنقا أعلنت قناة الجزيرة القطرية مقتل مصورها في السودان، الطيب حسن، إثر استهداف بطائرة مسيرة انتحارية طال فندق الربوة بمدينة القضارف شرقي</p></blockquote>
+<p>Automated screening identified possible relevance to Gedaref, with topic signals for Health and epidemics. This is a discovery label, not independent verification.</p>
+<h3>مقتل مصور صحفي بمسيّرات في القضارف</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> Darfur24</p>
+<p><strong>Published:</strong> 2026-12-31</p>
+<p><strong>Geographic tags:</strong> Gedaref</p>
+<p><strong>Topic tags:</strong> Not classified</p>
+<p><strong>Source:</strong> https://darfur24.com/2026/12/31/%d9%85%d9%82%d8%aa%d9%84-%d9%85%d8%b5%d9%88%d8%b1-%d8%b5%d8%ad%d9%81%d9%8a-%d8%a8%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81/</p>
+<blockquote><p>القضارف – دارفور24 قُتل المصور الصحفي الطيب حسن الطيب، العامل ضمن طاقم مكتب قناة “الجزيرة” بالسودان، وشخصان آخران، وأُصيب 18 شخصاً، الأربعاء، إثر استهداف طائرة مسيّرة فندق الربوة وسط مدينة القضارف، وفق مصادر محلية. وقال أحد الصحفيين بولاية القضارف لـ”دارفور24″ إن سرباً من الطائرات المسيّرة استهدف، الأربعاء، مواقع عدة بالمدينة، The post مقتل مصور صحفي بمسيّرات في القضارف appeared first on موقع دارفور٢٤ الاخباري .</p></blockquote>
+<p>Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.</p>
+<h3>Al Jazeera cameraman killed in drone strike on hotel in Sudan</h3>
+<p><strong>Editorial status:</strong> Requires analyst review</p>
+<p><strong>Publisher:</strong> BBC News</p>
+<p><strong>Published:</strong> 2026-12-31</p>
+<p><strong>Geographic tags:</strong> Gedaref</p>
+<p><strong>Topic tags:</strong> Not classified</p>
+<p><strong>Source:</strong> https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss</p>
+<blockquote><p>Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.</p></blockquote>
+<p>Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.</p>
 <h3>سياسيون ونشطاء وخبراء وقادة مجتمع مدني :(دبنقا) طوق نجاةٍ وصوت لكل السودانيين</h3>
 <p><strong>Editorial status:</strong> Requires analyst review</p>
 <p><strong>Publisher:</strong> Radio Dabanga</p>
@@ -344,24 +389,6 @@
 <p><strong>Source:</strong> https://www.dabangasudan.org/ar/all-news/article/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a8%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d9%88</p>
 <blockquote><p>القضارف – كسلا: 30 ديسمبر 2026 – راديو دبنقا شنت قوات الدعم السريع، فجر الأربعاء،... The post هجمات بطائرات مسيّرة تستهدف القضارف والشواك وخشم القربة، وقصف مواقع في إثيوبيا appeared first on Dabanga Radio TV Online . القضارف – كسلا: 30 ديسمبر 2026 – راديو دبنقا شنت قوات الدعم السريع، فجر الأربعاء، هجمات بطائرات مسيّرة على مدينة القضارف، ومطار ود زايد في الشواك بولاية القضارف، وخشم القربة في كسلا. وقال شهود عيان لرادي</p></blockquote>
 <p>Automated screening identified possible relevance to Gedaref, Kassala, Ethiopia, with topic signals for Displacement and mobility, Education. This is a discovery label, not independent verification.</p>
-<h3>من كردفان إلى حلفا وبورتسودان .. شهادات توثق أثر تغطيات(دبنقا) على الأرض</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> Radio Dabanga</p>
-<p><strong>Published:</strong> 2026-12-30</p>
-<p><strong>Geographic tags:</strong> Red Sea</p>
-<p><strong>Topic tags:</strong> Displacement and mobility, Health and epidemics, Education</p>
-<p><strong>Source:</strong> https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%86-%d9%83%d8%b1%d8%af%d9%81%d8%a7%d9%86-%d8%a5%d9%84%d9%89-%d8%ad%d9%84%d9%81%d8%a7-%d9%88%d8%a8%d9%88%d8%b1%d8%aa%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%b4%d9%87%d8%a7%d8%af%d8%a7%d8%aa</p>
-<blockquote><p>أمستردام:30 ديسمبر 2026 : راديو دبنقا من الكشف عن معاناة أسر اضطرت إلى تناول الأمباز... The post من كردفان إلى حلفا وبورتسودان .. شهادات توثق أثر تغطيات(دبنقا) على الأرض appeared first on Dabanga Radio TV Online . أمستردام:30 ديسمبر 2026 : راديو دبنقا من الكشف عن معاناة أسر اضطرت إلى تناول الأمباز في غرب كردفان، إلى المساهمة في تحريك التدخلات الصحية لمواجهة الأوبئة، وصولاً إلى قضايا التعديات على أراضي المدارس في حلفا</p></blockquote>
-<p>Automated screening identified possible relevance to Red Sea, with topic signals for Displacement and mobility, Health and epidemics, Education. This is a discovery label, not independent verification.</p>
-<h3>الجامعة العربية تدين “الاعتداءات الإثيوبية على “السودان</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> Radio Dabanga</p>
-<p><strong>Published:</strong> 2026-12-30</p>
-<p><strong>Geographic tags:</strong> Sudan — other/unspecified</p>
-<p><strong>Topic tags:</strong> Humanitarian access and response</p>
-<p><strong>Source:</strong> https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%ab</p>
-<blockquote><p>القاهرة — الثلاثاء 29 ديسمبر 2026 راديو دبنقاأدان مجلس جامعة الدول العربية على المستوى الوزاري،... The post الجامعة العربية تدين “الاعتداءات الإثيوبية على “السودان appeared first on Dabanga Radio TV Online . القاهرة — الثلاثاء 29 ديسمبر 2026 راديو دبنقا أدان مجلس جامعة الدول العربية على المستوى الوزاري، يوم الثلاثاء، الاعتداءات الإثيوبية الأخيرة على جمهورية السودان، مؤكداً أحقية السودان في الدفاع عن سيادته وسلامة أرا</p></blockquote>
-<p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Humanitarian access and response. This is a discovery label, not independent verification.</p>
 <h3>السودان على أعتاب 2027: حرب استنزاف وإعادة هندسة القرن الإفريقي</h3>
 <p><strong>Editorial status:</strong> Requires analyst review</p>
 <p><strong>Publisher:</strong> Sudanile</p>
@@ -461,24 +488,6 @@
 <p><strong>Source:</strong> https://shabait.com/2026/12/29/eritrea-alhaditha-29-december-2026/</p>
 <blockquote><p>Eritrea Alhaditha 29 December 2026 Eritrea Alhaditha 29 December 2026</p></blockquote>
 <p>Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.</p>
-<h3>Commemoration of atrocities committed by Ethiopian colonizers</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> Shabait — Eritrea Ministry of Information</p>
-<p><strong>Published:</strong> 2026-12-29</p>
-<p><strong>Geographic tags:</strong> Ethiopia, Eritrea</p>
-<p><strong>Topic tags:</strong> Not classified</p>
-<p><strong>Source:</strong> https://shabait.com/2026/12/29/commemoration-of-atrocities-committed-by-ethiopian-colonizers/</p>
-<blockquote><p>Massawa, 29 December 2026 – The 50th anniversary of the barbaric atrocities committed by successive Ethiopian colonizers against the residents of Hirgigo and Emberemi, near the port city of Massawa, in which over 700 citizens were ruthlessly murdered, was commemorated on 26 and 27 December. At the commemorative event, attended by Maj. Gen. Teklay Habteselasie, […] Massawa, 29 December 2026 – The 50th anniversary of t</p></blockquote>
-<p>Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.</p>
-<h3>PM Abiy Ahmed and the Orwellian Reconstruction of Prosperity Pary Memory</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> Shabait — Eritrea Ministry of Information</p>
-<p><strong>Published:</strong> 2026-12-29</p>
-<p><strong>Geographic tags:</strong> Ethiopia, Eritrea</p>
-<p><strong>Topic tags:</strong> Shelter and non-food items, Livelihoods and markets</p>
-<p><strong>Source:</strong> https://shabait.com/2026/12/29/pm-abiy-ahmed-and-the-orwellian-reconstruction-of-prosperity-pary-memory/</p>
-<blockquote><p>Red Sea Beacon (Abridged) December 29, 2026 On December 10, 2019, Ethiopia’s Prime Minister Abiy Ahmed stood on a stage in Oslo to accept the Nobel Peace Prize. He spoke of forgiveness, of the “exhausting” spiral of conflict, and of a new era in which Ethiopia and Eritrea would be “bonded in peace.” He quoted […] Red Sea Beacon (Abridged) December 29, 2026 On December 10, 2019, Ethiopia’s Prime Minister Abiy Ahmed st</p></blockquote>
-<p>Automated screening identified possible relevance to Ethiopia, Eritrea, with topic signals for Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.</p>
 <h3>Sudan: WFP reaches fewer people as funding falls short</h3>
 <p><strong>Editorial status:</strong> Requires analyst review</p>
 <p><strong>Publisher:</strong> United Nations News</p>
@@ -488,15 +497,6 @@
 <p><strong>Source:</strong> https://news.un.org/feed/view/en/story/2026/12/1169086</p>
 <blockquote><p>Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.</p></blockquote>
 <p>Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.</p>
-<h3>UN warns of &#x27;alarming&#x27; reports from Sudan as fears rise over cross-border conflict</h3>
-<p><strong>Editorial status:</strong> Requires analyst review</p>
-<p><strong>Publisher:</strong> BBC News</p>
-<p><strong>Published:</strong> 2026-12-29</p>
-<p><strong>Geographic tags:</strong> Ethiopia, Sudan — other/unspecified</p>
-<p><strong>Topic tags:</strong> Displacement and mobility</p>
-<p><strong>Source:</strong> https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss</p>
-<blockquote><p>UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.</p></blockquote>
-<p>Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.</p>
 <h3>Sudan hits out at Ethiopia over RSF cross-border attacks</h3>
 <p><strong>Editorial status:</strong> Requires analyst review</p>
 <p><strong>Publisher:</strong> France 24</p>
@@ -572,6 +572,9 @@
 <h2>Eastern Sudan current-conflict updates</h2>
 <p>This is a separate, narrow watchlist: an item must mention an Eastern Sudan location or the Sudan–Ethiopia/Eritrea border context and contain a conflict-related signal. Publisher origin is shown for international coverage; country of publication is shown for regional coverage. This filter is automated and may miss relevant reports or include false positives.</p>
 <ul>
+<li><strong><a href="https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d9%85%d8%b1%d8%a7%d8%b1-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%86%d8%b2%d9%88%d8%ad-%d9%85%d9%86" target="_blank" rel="noopener noreferrer">الهجرة الدولية: استمرار حركة النزوح من القضارف إلى مدني والخرطوم والبحر الأحمر</a></strong> — Radio Dabanga (Sudan); 2026-12-31. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
+<li><strong><a href="https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d9%85%d9%82%d8%aa%d9%84-%d9%85%d8%b5%d9%88%d8%b1%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a5%d8%ab" target="_blank" rel="noopener noreferrer">الجزيرة تعلن مقتل مصورها في السودان إثر هجوم بمسيرتين على القضارف وتوجه بإخلاء طواقمها من الولايات</a></strong> — Radio Dabanga (Sudan); 2026-12-31. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
+<li><strong><a href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Al Jazeera cameraman killed in drone strike on hotel in Sudan</a></strong> — BBC News (Europe); 2026-12-31. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d9%87%d9%84-%d8%a3%d8%b5%d8%a8%d8%ad%d8%aa-%d9%83%d8%b1%d8%af%d9%81%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d9%85%d9%81%d8%aa%d8%a7%d8%ad%d8%a7%d9%8b-%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8/" target="_blank" rel="noopener noreferrer">هل أصبحت كردفان الكبرى مفتاحاً لمستقبل الحرب في السودان؟</a></strong> — Sudanile (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d9%87%d9%84-%d8%b4%d8%b7%d8%ad-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%88%d9%87%d9%88-%d9%8a%d8%b7%d9%84%d8%a8-%d9%85%d9%86-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a5%d8%af/" target="_blank" rel="noopener noreferrer">هل شطح السودان وهو يطلب من مجلس الأمن إدانة إثيوبيا؟</a></strong> — Sudanile (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%b1%d9%81%d8%b6%d8%aa-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d9%88%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a5%d8%af%d8%a7%d9%86%d8%a9-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7/" target="_blank" rel="noopener noreferrer">لماذا رفضت روسيا والصين إدانة إثيوبيا في مجلس الأمن؟ وكيف وقعت حكومة بورتسودان في فخ دبلوماسي كبير؟</a></strong> — Sudanile (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
@@ -585,14 +588,12 @@
 <li><strong><a href="https://sudanile.com/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d8%b1%d9%81%d8%b6-%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/" target="_blank" rel="noopener noreferrer">إثيوبيا ترفض اتهامات الجامعة العربية وتدعو السودان إلى الحوار</a></strong> — Sudanile (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://www.dabangasudan.org/ar/all-news/article/%d9%82%d9%84%d9%82-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d9%88%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a-%d8%a5%d8%b2%d8%a7%d8%a1-%d9%87%d8%ac%d9%88%d9%85-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7" target="_blank" rel="noopener noreferrer">قلق بريطاني وألماني إزاء هجوم «الدعم السريع» على القضارف من إثيوبيا</a></strong> — Radio Dabanga (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://www.dabangasudan.org/ar/all-news/article/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a8%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%d9%8a%d9%91%d8%b1%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d9%88" target="_blank" rel="noopener noreferrer">هجمات بطائرات مسيّرة تستهدف القضارف والشواك وخشم القربة، وقصف مواقع في إثيوبيا</a></strong> — Radio Dabanga (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
-<li><strong><a href="https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%86-%d9%83%d8%b1%d8%af%d9%81%d8%a7%d9%86-%d8%a5%d9%84%d9%89-%d8%ad%d9%84%d9%81%d8%a7-%d9%88%d8%a8%d9%88%d8%b1%d8%aa%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%b4%d9%87%d8%a7%d8%af%d8%a7%d8%aa" target="_blank" rel="noopener noreferrer">من كردفان إلى حلفا وبورتسودان .. شهادات توثق أثر تغطيات(دبنقا) على الأرض</a></strong> — Radio Dabanga (Sudan); 2026-12-30. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a3%d8%b9%d8%aa%d8%a7%d8%a8-2027-%d8%ad%d8%b1%d8%a8-%d8%a7%d8%b3%d8%aa%d9%86%d8%b2%d8%a7%d9%81-%d9%88%d8%a5%d8%b9%d8%a7%d8%af%d8%a9/" target="_blank" rel="noopener noreferrer">السودان على أعتاب 2027: حرب استنزاف وإعادة هندسة القرن الإفريقي</a></strong> — Sudanile (Sudan); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%af%d9%86%d9%8a%d8%a7-%d9%85%d9%86-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d8%ac%d9%88%d8%a1-%d9%81%d9%8a-%d8%b4%d8%b1%d9%82/" target="_blank" rel="noopener noreferrer">إبراهيم دنيا.. من معسكرات اللجوء في شرق السودان إلى قيادة مليشيا «تحرير شرق السودان»</a></strong> — Sudanile (Sudan); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d8%a8%d8%b9%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9-%d9%88%d8%b5%d8%af%d8%a7%d9%85-%d8%ad%d9%81%d8%aa%d8%b1-%d9%87%d9%84-%d9%8a%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%b3/" target="_blank" rel="noopener noreferrer">بعد أحمد الشرع وصدام حفتر… هل يكون السودان المحطة التالية؟</a></strong> — Sudanile (Sudan); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d8%ab%d9%8a%d9%88/" target="_blank" rel="noopener noreferrer">التطورات على الحدود السودانية الإثيوبية: الأبعاد والدوافع الجيوسياسية</a></strong> — Sudanile (Sudan); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d8%a7%d9%84%d8%b1%d8%a6%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84/" target="_blank" rel="noopener noreferrer">الرئة الأخيرة في مرمى القتال</a></strong> — Sudanile (Sudan); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanile.com/%d8%a2%d8%a8%d9%8a-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d9%86%d9%82%d8%b0-%d8%a5%d9%84%d9%89-%d9%85%d8%ba%d8%a7%d9%85%d8%b1/" target="_blank" rel="noopener noreferrer">آبي أحمد .. من منقذ إلى مغامر</a></strong> — Sudanile (Sudan); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
-<li><strong><a href="https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">UN warns of &#x27;alarming&#x27; reports from Sudan as fears rise over cross-border conflict</a></strong> — BBC News (Europe); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks" target="_blank" rel="noopener noreferrer">Sudan hits out at Ethiopia over RSF cross-border attacks</a></strong> — France 24 (Europe); 2026-12-29. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanhorizon.com/maintaining-focus-on-the-aggression-to-secure-victory/" target="_blank" rel="noopener noreferrer">Maintaining Focus on the Aggression to Secure Victory</a></strong> — Sudan Horizon (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
 <li><strong><a href="https://sudanhorizon.com/urgent-un-security-council-meeting-at-sudans-request-on-tensions-along-eastern-border/" target="_blank" rel="noopener noreferrer">Urgent UN Security Council Meeting at Sudan’s Request on Tensions Along Eastern Border</a></strong> — Sudan Horizon (Sudan); 2026-12-28. PRELIMINARY — REQUIRES ANALYST REVIEW.</li>
@@ -608,7 +609,7 @@
 <li>Coverage note: Africa-wide health emergency reporting</li>
 <li><strong>WHO Regional Office for Africa</strong> (English; International intergovernmental source): reachable; 0 matching feed entries. <a href="https://www.afro.who.int/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.afro.who.int/rss/featured-news.xml" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Africa-wide health and humanitarian updates</li>
-<li><strong>United Nations News</strong> (English; International intergovernmental source): reachable; 8 matching feed entries. <a href="https://news.un.org/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
+<li><strong>United Nations News</strong> (English; International intergovernmental source): reachable; 7 matching feed entries. <a href="https://news.un.org/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Africa reporting screened for Sudan and neighbouring-country relevance</li>
 <li><strong>FEWS NET</strong> (English; Food-security early-warning source): reachable; 8 matching feed entries. <a href="https://fews.net/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://fews.net/taxonomy/term/538/feed" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Sudan food security, markets, livelihoods and climate</li>
@@ -634,7 +635,7 @@
 <li>Coverage note: Arabic reporting from across Sudan, with particular strength in Darfur and underserved communities</li>
 <li><strong>Sudanile</strong> (Arabic; Sudanese non-profit online newspaper): reachable; 32 matching feed entries. <a href="https://sudanile.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://sudanile.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Sudanese national and regional reporting, opinion and social coverage</li>
-<li><strong>Darfur24</strong> (Arabic; Independent Sudanese media): reachable; 4 matching feed entries. <a href="https://darfur24.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://darfur24.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
+<li><strong>Darfur24</strong> (Arabic; Independent Sudanese media): reachable; 5 matching feed entries. <a href="https://darfur24.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://darfur24.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Arabic reporting across Sudan with a special focus on Darfur and affected communities</li>
 <li><strong>Alrakoba</strong> (Arabic; Sudanese online news publisher): unavailable at this check; 0 matching feed entries. <a href="https://www.alrakoba.net/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.alrakoba.net/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Sudanese news and commentary; attribute reports to the publisher</li>
@@ -650,7 +651,7 @@
 <li>Coverage note: Ethiopian and Horn of Africa developments; commentary is distinguished from straight news</li>
 <li><strong>Addis Fortune</strong> (English; Ethiopian business newspaper): reachable; 4 matching feed entries. <a href="https://addisfortune.news/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://addisfortune.news/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Ethiopia&#x27;s business, markets and socio-economic reporting</li>
-<li><strong>Shabait — Eritrea Ministry of Information</strong> (English; Official Eritrean state media): reachable; 8 matching feed entries. <a href="https://shabait.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://shabait.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
+<li><strong>Shabait — Eritrea Ministry of Information</strong> (English; Official Eritrean state media): reachable; 7 matching feed entries. <a href="https://shabait.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://shabait.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Official government statements and state-published domestic news; not an independent source</li>
 <li><strong>Asmarino Independent Media</strong> (English / Tigrinya / multilingual; Eritrean diaspora media): reachable; 5 matching feed entries. <a href="https://asmarino.com/eng" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://asmarino.com/?format=feed&amp;type=rss" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Diaspora reporting, commentary and public debate; verify claims independently</li>
@@ -668,7 +669,7 @@
 <li>Coverage note: Egypt-based English-language newspaper. Monitored for Egypt&#x27;s official and public reporting related to the Eastern Sudan conflict; statements remain attributed.</li>
 <li><strong>Egypt Independent</strong> (English; Egyptian independent news publisher): reachable; 0 matching feed entries. <a href="https://www.egyptindependent.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.egyptindependent.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Egypt-based English-language news outlet. Screened for explicit Eastern Sudan and cross-border conflict coverage.</li>
-<li><strong>Daily News Egypt</strong> (English; Egyptian English-language newspaper): reachable; 0 matching feed entries. <a href="https://www.dailynewsegypt.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.dailynewsegypt.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
+<li><strong>Daily News Egypt</strong> (English; Egyptian English-language newspaper): unavailable at this check; 0 matching feed entries. <a href="https://www.dailynewsegypt.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.dailynewsegypt.com/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Egypt-based English-language newspaper. Screened for explicit Eastern Sudan and cross-border conflict coverage.</li>
 <li><strong>South China Morning Post</strong> (English; Hong Kong-based international newspaper): reachable; 0 matching feed entries. <a href="https://www.scmp.com/" target="_blank" rel="noopener noreferrer">Publisher website</a> · <a href="https://www.scmp.com/rss/5/feed/" target="_blank" rel="noopener noreferrer">RSS feed</a>.</li>
 <li>Coverage note: Hong Kong-based international newspaper. World reporting screened only for explicit Eastern Sudan or Sudan–Ethiopia/Eritrea border conflict coverage.</li>
@@ -677,7 +678,7 @@
 <p>This report summarises what selected publishers included in their RSS feeds at the time of collection. It does not measure the full humanitarian situation, population needs, incident prevalence or response coverage. Feed selection is incomplete and English-language feeds are currently over-represented. Multiple tags can apply to one item, and keyword classification can produce false positives or miss relevant reporting.</p>
 <p>ESHO does not automatically verify the claims in source items. The report preserves publisher attribution and links to the original material. It excludes items whose feed text matched a small set of sensitive operational-information patterns, but automated screening cannot guarantee that every item is safe or accurate.</p>
 <h2>Method</h2>
-<p>This snapshot screened 443 entries across 34 configured public RSS feeds. 29 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.</p><hr><p>Eastern Sudan Humanitarian Observatory · <a href='https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/'>ESHO homepage</a></p></body></html>]]></content:encoded></item><item><title>ESHO Humanitarian Monitoring Report — 2026-12-30</title><link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/reports/archive/2026-12-30.html</link><guid isPermaLink='false'>esho-report-2026-12-30</guid><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><description>Automatically generated public-source report. PRELIMINARY — REQUIRES ANALYST REVIEW.</description><content:encoded><![CDATA[<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ESHO Humanitarian Monitoring Report — 2026-12-30</title><style>body{font:16px/1.75 system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#20343a}h1,h2,h3{line-height:1.25}a{color:#176b67}blockquote{border-left:3px solid #d4a85d;padding-left:16px;color:#596b70}li{margin:5px 0}.status{background:#fff3dc;padding:12px 16px;font-weight:700;color:#795323}</style></head><body><p class='status'>PRELIMINARY — REQUIRES ANALYST REVIEW</p><h1>Eastern Sudan Humanitarian Monitor</h1>
+<p>This snapshot screened 433 entries across 34 configured public RSS feeds. 28 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.</p><hr><p>Eastern Sudan Humanitarian Observatory · <a href='https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/'>ESHO homepage</a></p></body></html>]]></content:encoded></item><item><title>ESHO Humanitarian Monitoring Report — 2026-12-30</title><link>https://rashaahmed2022.github.io/eastern-sudan-humanitarian-observatory/reports/archive/2026-12-30.html</link><guid isPermaLink='false'>esho-report-2026-12-30</guid><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><description>Automatically generated public-source report. PRELIMINARY — REQUIRES ANALYST REVIEW.</description><content:encoded><![CDATA[<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ESHO Humanitarian Monitoring Report — 2026-12-30</title><style>body{font:16px/1.75 system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#20343a}h1,h2,h3{line-height:1.25}a{color:#176b67}blockquote{border-left:3px solid #d4a85d;padding-left:16px;color:#596b70}li{margin:5px 0}.status{background:#fff3dc;padding:12px 16px;font-weight:700;color:#795323}</style></head><body><p class='status'>PRELIMINARY — REQUIRES ANALYST REVIEW</p><h1>Eastern Sudan Humanitarian Monitor</h1>
 <p><strong>Generated:</strong> 2026-12-30T20:40:35Z</p>
 <p><strong>Sources:</strong> 28 of 34 feeds reachable</p>
 <p><strong>Screened items:</strong> 94 distinct feed items</p>
