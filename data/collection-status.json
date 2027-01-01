@@ -1,31 +1,30 @@
 {
-  "last_checked_utc": "2027-01-01T06:20:24Z",
+  "last_checked_utc": "2027-01-01T15:42:25Z",
   "collector": "public_rss_article_monitor_v3",
   "source_count": 34,
   "successful_sources": 29,
-  "entries_checked_in_feed_snapshots": 443,
-  "keyword_matches_in_feed_snapshots": 149,
-  "unique_relevant_items_in_snapshot": 93,
-  "eastern_sudan_conflict_updates_in_snapshot": 31,
-  "new_unique_matches_since_previous_runs": 1,
+  "entries_checked_in_feed_snapshots": 440,
+  "keyword_matches_in_feed_snapshots": 154,
+  "unique_relevant_items_in_snapshot": 96,
+  "eastern_sudan_conflict_updates_in_snapshot": 23,
+  "new_unique_matches_since_previous_runs": 35,
   "geography_tag_counts": {
-    "Sudan — other/unspecified": 54,
-    "Gedaref": 15,
-    "Ethiopia": 38,
-    "Eritrea": 12,
-    "Kassala": 3,
-    "Red Sea": 10
+    "Eritrea": 9,
+    "Sudan — other/unspecified": 63,
+    "Gedaref": 13,
+    "Ethiopia": 34,
+    "Red Sea": 3
   },
   "humanitarian_topic_tag_counts": {
-    "Displacement and mobility": 19,
-    "Food security and nutrition": 17,
-    "Health and epidemics": 14,
-    "WASH": 9,
-    "Protection": 4,
-    "Education": 7,
-    "Livelihoods and markets": 15,
+    "Displacement and mobility": 23,
+    "Health and epidemics": 15,
+    "Food security and nutrition": 19,
+    "Livelihoods and markets": 12,
+    "Education": 9,
+    "WASH": 10,
+    "Protection": 5,
     "Humanitarian access and response": 2,
-    "Shelter and non-food items": 10
+    "Shelter and non-food items": 9
   },
   "review_status": "Automatically generated public-source monitoring report. Article links and headlines are published with preliminary keyword tags; no claims are independently verified.",
   "sources": [
@@ -281,8 +280,8 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 40,
-      "keyword_matches": 32,
-      "unsafe_items_skipped": 6
+      "keyword_matches": 38,
+      "unsafe_items_skipped": 8
     },
     {
       "name": "Darfur24 — Arabic",
@@ -438,7 +437,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "keyword_matches": 8,
+      "keyword_matches": 7,
       "unsafe_items_skipped": 0
     },
     {
@@ -539,7 +538,7 @@
       "international_monitoring": true,
       "conflict_monitoring": true,
       "status": "ok",
-      "entries_checked": 20,
+      "entries_checked": 17,
       "keyword_matches": 0,
       "unsafe_items_skipped": 0
     },
