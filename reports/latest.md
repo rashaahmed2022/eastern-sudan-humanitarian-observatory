@@ -1,24 +1,24 @@
 # Eastern Sudan Humanitarian Monitor
 
-**Generated:** 2027-01-02T03:15:33Z  
+**Generated:** 2027-01-02T11:15:09Z  
 **Sources:** 27 of 34 feeds reachable  
-**Screened items:** 90 distinct feed items
+**Screened items:** 92 distinct feed items
 
 > **PRELIMINARY — REQUIRES ANALYST REVIEW.** This report is automatically generated from public RSS feeds. Headlines, geography and topic labels are discovery aids, not verified findings. Read the original source and check its date and context before relying on a claim.
 
 ## Overview
 
-The 27 reachable feeds returned 418 entries in this snapshot. 90 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
+The 27 reachable feeds returned 410 entries in this snapshot. 92 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.
 
 ## What the monitored feeds are covering
 
 ### Geographic references
 
 - **Sudan — other/unspecified:** 59 item tags
-- **Ethiopia:** 34 item tags
-- **Gedaref:** 13 item tags
+- **Ethiopia:** 36 item tags
+- **Gedaref:** 14 item tags
 - **Eritrea:** 7 item tags
-- **Red Sea:** 4 item tags
+- **Red Sea:** 5 item tags
 
 ### Humanitarian topics
 
@@ -27,12 +27,60 @@ The 27 reachable feeds returned 418 entries in this snapshot. 90 distinct recent
 - **Health and epidemics:** 11 item tags
 - **Livelihoods and markets:** 9 item tags
 - **Shelter and non-food items:** 9 item tags
-- **Education:** 7 item tags
 - **WASH:** 7 item tags
+- **Education:** 6 item tags
 - **Protection:** 3 item tags
 - **Humanitarian access and response:** 2 item tags
 
 ## Recent source items
+
+### حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسودان ترفض كل مبادرات السلام
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudanile  
+**Published:** 2027-01-02  
+**Geographic tags:** Red Sea, Ethiopia  
+**Topic tags:** Displacement and mobility  
+**Source:** https://sudanile.com/%d8%ad%d9%85%d9%8a%d8%af%d8%aa%d9%8a-%d9%84%d9%8a%d8%b3-%d9%84%d8%af%d9%8a%d9%86%d8%a7-%d8%a3%d9%8a-%d9%82%d9%88%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%a7%d9%84/
+
+> حميدتي: الادعاءات الزائفة بشأن التدخل الاثيوبي في الصراع السوداني مجرد محاولات كاذبة لتوظيفها في توسيع دائرة الصراع رصد : حسن اسحق خطاب رئيس المجلس الرئاسي محمد حمدان دقلو بمناسبة في الذكرى الحادي والسبعين لاستقلال السودان، بأعياد الميلاد ، يوم الجمعة 1 يناير 2027، وتوجه بالتحية الى الشعوب السودانية العظيمة التي لم تنكسر ارادتها رغم تعاقب […] The post حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسو
+Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.
+
+### وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Sudanile  
+**Published:** 2027-01-02  
+**Geographic tags:** Gedaref  
+**Topic tags:** Not classified  
+**Source:** https://sudanile.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d8%b9%d9%8a-%d9%85%d8%b5%d9%88%d8%b1-%d9%82%d9%86/
+
+> مجموعة محامو الطوارئ : طائرة مسيرة تنفذ هجوم علي فندق الربوة بمدينة القضارف يسفر عن مقتل اربع اشخاص من ضمنهم مصور قناة الجزيرة الصحفي الطيب حسن الطيب متابعات : حسن اسحق أثار مقتل اربع اشخاص في فندق الربوة بولاية القضارف، من بينهم مصور قناة الجزيرة الطيب حسن الطيب، ردود أفعال متباينة، حيث أدانت مجموعة حقوقية […] The post وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين appeared first 
+Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Eritrea Alhaditha 02 January 2027
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Shabait — Eritrea Ministry of Information  
+**Published:** 2027-01-02  
+**Geographic tags:** Eritrea  
+**Topic tags:** Not classified  
+**Source:** https://shabait.com/2027/01/02/eritrea-alhaditha-02-january-2027/
+
+> Eritrea Alhaditha 02 January 2027 Eritrea Alhaditha 02 January 2027
+Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
+
+### Egypt refuses Ethiopian bid to drag it into Sudan rift
+
+**Editorial status:** Requires analyst review  
+**Publisher:** Egypt Independent  
+**Published:** 2027-01-02  
+**Geographic tags:** Ethiopia, Sudan — other/unspecified  
+**Topic tags:** Not classified  
+**Source:** https://www.egyptindependent.com/egypt-refuses-ethiopian-bid-to-drag-it-into-sudan-rift/
+
+> Egypt’s Foreign Ministry rejected Ethiopia’s attempts to implicate Cairo in its dispute with Sudan. Foreign Ministry spokesman Ambassador Nader Zaki told Asharq Al-Awsat that Addis Ababa is seeking to “distract” its citizens and divert attention from domestic issues and crises. Addis Ababa’s accusations and Cairo’s rebuttal The rebuke followed remarks by the director-general of Ethiopia’s National Intelligence … The 
+Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### البرهان : نملك ادلة تثبت انطلاق الهجمات على القضارف والنيل الأزرق من اثيوبيا
 
@@ -490,18 +538,6 @@ Automated screening identified possible relevance to Sudan — other/unspecified
 > مصر ترفض زج إثيوبيا بها في النزاع مع السودانمتحدث الخارجية لـ«الشرق الأوسط»: تصريحات أديس أبابا لا تتسق مع الحقائق رفضت مصر زجَّ إثيوبيا باسمها في النزاع مع السودان. وقال المتحدث الرسمي باسم وزارة الخارجية، السفير نادر زكي، في تصريحات لـ«الشرق الأوسط»، إن أديس أبابا تسعى إلى «إلهاء» مواطنيها وشغلهم عن القضايا والأزمات الداخلية. وكان المدير […] The post مصر ترفض زج إثيوبيا بها في النزاع مع السودان appeared first on سو
 Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
-### بيان صحفي: مؤسسة السودان العالمية تدشّن الموسوعة الرقمية للسودان (سودان لايف بيديا)
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudanile  
-**Published:** 2027-01-01  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Displacement and mobility, Education  
-**Source:** https://sudanile.com/%d8%a8%d9%8a%d8%a7%d9%86-%d8%b5%d8%ad%d9%81%d9%8a-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%aa%d8%af%d8%b4%d9%91/
-
-> بيان صحفي: مؤسسة السودان العالمية تدشّن الموسوعة الرقمية للسودان (سودان لايف بيديا) مبادرة معرفية لحفظ ذاكرة السودان وصون تراثه وتعزيز البحث العلمي والتعليم واستشراف المستقبل 31 ديسمبر 2026 تعلن مؤسسة السودان العالمية عن التدشين الرسمي لمشروع «سودان لايف بيديا»، الموسوعة الرقمية للسودان، يوم الجمعة الموافق الأول من يناير 2027، الساعة التاسعة مساءً بتوقيت السودان عبر […] The post بيان صحفي: مؤسسة السودان العالمية تدشّ
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Education. This is a discovery label, not independent verification.
-
 ### (شرق جبل مرة).. النازحون يحتفلون في (فينا) بذكرى (دبنقا) ويتمسكون بالراديو نافذةً إلى العالم
 
 **Editorial status:** Requires analyst review  
@@ -573,18 +609,6 @@ Automated screening identified possible relevance to Eritrea, with topic signals
 
 > Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
-### Eritrea Alhaditha 31 December 2026
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Shabait — Eritrea Ministry of Information  
-**Published:** 2026-12-31  
-**Geographic tags:** Eritrea  
-**Topic tags:** Not classified  
-**Source:** https://shabait.com/2026/12/31/eritrea-alhaditha-31-december-2026/
-
-> Eritrea Alhaditha 31 December 2026 Eritrea Alhaditha 31 December 2026
-Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
 
 ### Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum
 
@@ -730,35 +754,14 @@ Automated screening identified possible relevance to Ethiopia, Sudan — other/u
 > Khartoum – Sudanhorizon Six countries – Egypt, Kuwait, Pakistan, Qatar, Saudi Arabia and Türkiye – have expressed deep concern over recent developments along Sudan’s eastern border, following the crossing of armed elements affiliated with the Rapid Support Forces (RSF) from Ethiopian territory into Sudan. They warned of the potential for military escalation and serious repercussions […] Khartoum – Sudanhorizon Six co
 Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
 
-### Under Al-Burhan’s Chairmanship: Sudan Declares Ethiopia an Aggressor State, Citing Evidence of Attacks
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Ethiopia, Sudan — other/unspecified  
-**Topic tags:** Shelter and non-food items  
-**Source:** https://sudanhorizon.com/under-al-burhans-chairmanship-sudan-declares-ethiopia-an-aggressor-state-citing-evidence-of-attacks/
-
-> Khartoum – Sudanhorizon Sudan’s Security and Defence Council on Sunday declared Ethiopia an “aggressor state” against Sudan, affirming that it possessed sufficient evidence to prove this and stressing that the country would take all necessary measures to protect its interests, safeguard its sovereignty, and defend its territory and people. The announcement followed the council’s regular […] Khartoum – Sudanhorizon Su
-Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.
-
-### Finance Ministry Approves 2027 State Budget Draft and Refers It to Cabinet
-
-**Editorial status:** Requires analyst review  
-**Publisher:** Sudan Horizon  
-**Published:** 2026-12-27  
-**Geographic tags:** Sudan — other/unspecified  
-**Topic tags:** Not classified  
-**Source:** https://sudanhorizon.com/finance-ministry-approves-2027-state-budget-draft-and-refers-it-to-cabinet/
-
-> Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the draft state budget for the 2027 fiscal year, paving the way for its submission to the Council of Ministers to complete the approval process. Finance Minister Dr Jibril Ibrahim announced the decision while chairing a meeting of the Higher Budget Preparation Committee at the […] Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the 
-Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.
-
 
 ## Eastern Sudan current-conflict updates
 
 This is a separate, narrow watchlist: an item must mention an Eastern Sudan location or the Sudan–Ethiopia/Eritrea border context and contain a conflict-related signal. Publisher origin is shown for international coverage; country of publication is shown for regional coverage. This filter is automated and may miss relevant reports or include false positives.
 
+- **[حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسودان ترفض كل مبادرات السلام](https://sudanile.com/%d8%ad%d9%85%d9%8a%d8%af%d8%aa%d9%8a-%d9%84%d9%8a%d8%b3-%d9%84%d8%af%d9%8a%d9%86%d8%a7-%d8%a3%d9%8a-%d9%82%d9%88%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%a7%d9%84/)** — Sudanile (Sudan); 2027-01-02. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين](https://sudanile.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d8%b9%d9%8a-%d9%85%d8%b5%d9%88%d8%b1-%d9%82%d9%86/)** — Sudanile (Sudan); 2027-01-02. PRELIMINARY — REQUIRES ANALYST REVIEW.
+- **[Egypt refuses Ethiopian bid to drag it into Sudan rift](https://www.egyptindependent.com/egypt-refuses-ethiopian-bid-to-drag-it-into-sudan-rift/)** — Egypt Independent (Egypt); 2027-01-02. PRELIMINARY — REQUIRES ANALYST REVIEW.
 - **[البرهان : نملك ادلة تثبت انطلاق الهجمات على القضارف والنيل الأزرق من اثيوبيا](https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%86%d9%85%d9%84%d9%83-%d8%a7%d8%af%d9%84%d8%a9-%d8%aa%d8%ab%d8%a8%d8%aa-%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa)** — Radio Dabanga (Sudan); 2027-01-02. PRELIMINARY — REQUIRES ANALYST REVIEW.
 - **[حميدتي ينفي تدخل إثيوبيا في التطورات بالقضارف ويتهم قوات “تيغراي” بالمشاركة](https://www.dabangasudan.org/ar/all-news/article/%d8%ad%d9%85%d9%8a%d8%af%d8%aa%d9%8a-%d9%8a%d9%86%d9%81%d9%8a-%d8%aa%d8%af%d8%ae%d9%84-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1%d8%a7%d8%aa-%d8%a8)** — Radio Dabanga (Sudan); 2027-01-01. PRELIMINARY — REQUIRES ANALYST REVIEW.
 - **[إثيوبيا تدعو الجامعة العربية إلى دراسة مستقلة لملف السودان](https://www.dabangasudan.org/ar/all-news/article/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%aa%d8%af%d8%b9%d9%88-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%af%d8%b1%d8%a7%d8%b3)** — Radio Dabanga (Sudan); 2027-01-01. PRELIMINARY — REQUIRES ANALYST REVIEW.
@@ -848,7 +851,7 @@ This is a separate, narrow watchlist: an item must mention an Eastern Sudan loca
   - Coverage note: Singapore-based broadcaster's Asia feed. Included only for explicit Eastern Sudan and directly related cross-border conflict coverage.
 - **Ahram Online** (English; Egyptian news publisher): unavailable at this check; 0 matching feed entries. [Publisher website](https://english.ahram.org.eg/) · [RSS feed](https://english.ahram.org.eg/rss/news/newsfeed.aspx/).
   - Coverage note: Egypt-based English-language newspaper. Monitored for Egypt's official and public reporting related to the Eastern Sudan conflict; statements remain attributed.
-- **Egypt Independent** (English; Egyptian independent news publisher): reachable; 0 matching feed entries. [Publisher website](https://www.egyptindependent.com/) · [RSS feed](https://www.egyptindependent.com/feed/).
+- **Egypt Independent** (English; Egyptian independent news publisher): reachable; 1 matching feed entries. [Publisher website](https://www.egyptindependent.com/) · [RSS feed](https://www.egyptindependent.com/feed/).
   - Coverage note: Egypt-based English-language news outlet. Screened for explicit Eastern Sudan and cross-border conflict coverage.
 - **Daily News Egypt** (English; Egyptian English-language newspaper): unavailable at this check; 0 matching feed entries. [Publisher website](https://www.dailynewsegypt.com/) · [RSS feed](https://www.dailynewsegypt.com/feed/).
   - Coverage note: Egypt-based English-language newspaper. Screened for explicit Eastern Sudan and cross-border conflict coverage.
@@ -862,4 +865,4 @@ ESHO does not automatically verify the claims in source items. The report preser
 
 ## Method
 
-This snapshot screened 418 entries across 34 configured public RSS feeds. 27 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.
+This snapshot screened 410 entries across 34 configured public RSS feeds. 27 feeds were reachable. Matching items were deduplicated by source URL. The report is refreshed by the ESHO scheduled workflow.

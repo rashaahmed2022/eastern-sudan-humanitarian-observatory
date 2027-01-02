@@ -1,15 +1,100 @@
 {
   "title": "Eastern Sudan Humanitarian Monitor",
   "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-  "generated_at_utc": "2027-01-02T03:15:33Z",
+  "generated_at_utc": "2027-01-02T11:15:09Z",
   "reporting_window": "Items published in the last 90 days, plus entries without a publication date",
   "source_count": 34,
   "successful_sources": 27,
-  "entries_scanned": 418,
-  "keyword_matches": 148,
-  "unique_article_count": 90,
-  "conflict_update_count": 24,
+  "entries_scanned": 410,
+  "keyword_matches": 149,
+  "unique_article_count": 92,
+  "conflict_update_count": 27,
   "conflict_updates": [
+    {
+      "id": "61ba72422b337f1b",
+      "title": "حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسودان ترفض كل مبادرات السلام",
+      "excerpt": "حميدتي: الادعاءات الزائفة بشأن التدخل الاثيوبي في الصراع السوداني مجرد محاولات كاذبة لتوظيفها في توسيع دائرة الصراع رصد : حسن اسحق خطاب رئيس المجلس الرئاسي محمد حمدان دقلو بمناسبة في الذكرى الحادي والسبعين لاستقلال السودان، بأعياد الميلاد ، يوم الجمعة 1 يناير 2027، وتوجه بالتحية الى الشعوب السودانية العظيمة التي لم تنكسر ارادتها رغم تعاقب […] The post حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسو",
+      "published_raw": "Sat, 02 Jan 2027 10:48:22 +0000",
+      "published_utc": "2027-01-02T10:48:22Z",
+      "published_date": "2027-01-02",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%ad%d9%85%d9%8a%d8%af%d8%aa%d9%8a-%d9%84%d9%8a%d8%b3-%d9%84%d8%af%d9%8a%d9%86%d8%a7-%d8%a3%d9%8a-%d9%82%d9%88%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%a7%d9%84/",
+      "geography": [
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "048ae165d1da1c68",
+      "title": "وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين",
+      "excerpt": "مجموعة محامو الطوارئ : طائرة مسيرة تنفذ هجوم علي فندق الربوة بمدينة القضارف يسفر عن مقتل اربع اشخاص من ضمنهم مصور قناة الجزيرة الصحفي الطيب حسن الطيب متابعات : حسن اسحق أثار مقتل اربع اشخاص في فندق الربوة بولاية القضارف، من بينهم مصور قناة الجزيرة الطيب حسن الطيب، ردود أفعال متباينة، حيث أدانت مجموعة حقوقية […] The post وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين appeared first ",
+      "published_raw": "Sat, 02 Jan 2027 10:46:38 +0000",
+      "published_utc": "2027-01-02T10:46:38Z",
+      "published_date": "2027-01-02",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d8%b9%d9%8a-%d9%85%d8%b5%d9%88%d8%b1-%d9%82%d9%86/",
+      "geography": [
+        "Gedaref"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "370641d855381777",
+      "title": "Egypt refuses Ethiopian bid to drag it into Sudan rift",
+      "excerpt": "Egypt’s Foreign Ministry rejected Ethiopia’s attempts to implicate Cairo in its dispute with Sudan. Foreign Ministry spokesman Ambassador Nader Zaki told Asharq Al-Awsat that Addis Ababa is seeking to “distract” its citizens and divert attention from domestic issues and crises. Addis Ababa’s accusations and Cairo’s rebuttal The rebuke followed remarks by the director-general of Ethiopia’s National Intelligence … The ",
+      "published_raw": "Sat, 02 Jan 2027 04:20:34 +0000",
+      "published_utc": "2027-01-02T04:20:34Z",
+      "published_date": "2027-01-02",
+      "publisher": "Egypt Independent",
+      "source_feed": "Egypt Independent — RSS",
+      "source_type": "Egyptian independent news publisher",
+      "source_note": "Egypt-based English-language news outlet. Screened for explicit Eastern Sudan and cross-border conflict coverage.",
+      "source_country": "Egypt",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.egyptindependent.com/",
+      "language": "English",
+      "url": "https://www.egyptindependent.com/egypt-refuses-ethiopian-bid-to-drag-it-into-sudan-rift/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
+      "update_stream": "regional"
+    },
     {
       "id": "8d5fd76272d0b253",
       "title": "البرهان : نملك ادلة تثبت انطلاق الهجمات على القضارف والنيل الأزرق من اثيوبيا",
@@ -35,7 +120,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -68,7 +153,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Education, Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -96,7 +181,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -125,7 +210,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -154,7 +239,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -182,7 +267,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -216,7 +301,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Protection. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -248,7 +333,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -279,7 +364,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -307,7 +392,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -335,7 +420,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -364,7 +449,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -392,7 +477,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -420,7 +505,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -451,7 +536,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -478,7 +563,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -506,7 +591,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -536,7 +621,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -564,7 +649,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -594,7 +679,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -622,7 +707,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -650,7 +735,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -678,7 +763,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -708,7 +793,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     }
   ],
@@ -719,11 +804,11 @@
     },
     {
       "name": "Ethiopia",
-      "count": 34
+      "count": 36
     },
     {
       "name": "Gedaref",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Eritrea",
@@ -731,7 +816,7 @@
     },
     {
       "name": "Red Sea",
-      "count": 4
+      "count": 5
     }
   ],
   "topics": [
@@ -756,12 +841,12 @@
       "count": 9
     },
     {
-      "name": "Education",
+      "name": "WASH",
       "count": 7
     },
     {
-      "name": "WASH",
-      "count": 7
+      "name": "Education",
+      "count": 6
     },
     {
       "name": "Protection",
@@ -1026,7 +1111,7 @@
       "status": "ok",
       "entries_checked": 40,
       "matches": 38,
-      "unsafe_items_skipped": 8
+      "unsafe_items_skipped": 7
     },
     {
       "name": "Darfur24 — Arabic",
@@ -1279,7 +1364,7 @@
       "international_monitoring": true,
       "conflict_monitoring": true,
       "status": "ok",
-      "entries_checked": 15,
+      "entries_checked": 7,
       "matches": 0,
       "unsafe_items_skipped": 0
     },
@@ -1314,7 +1399,7 @@
       "conflict_monitoring": true,
       "status": "ok",
       "entries_checked": 10,
-      "matches": 0,
+      "matches": 1,
       "unsafe_items_skipped": 0
     },
     {
@@ -1352,8 +1437,119 @@
       "unsafe_items_skipped": 0
     }
   ],
-  "overview": "The 27 reachable feeds returned 418 entries in this snapshot. 90 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
+  "overview": "The 27 reachable feeds returned 410 entries in this snapshot. 92 distinct recent items matched ESHO's Sudan and Eastern Africa relevance screen. These items point to subjects and places covered by the monitored publishers; they are not a count of humanitarian incidents or affected people.",
   "items": [
+    {
+      "id": "61ba72422b337f1b",
+      "title": "حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسودان ترفض كل مبادرات السلام",
+      "excerpt": "حميدتي: الادعاءات الزائفة بشأن التدخل الاثيوبي في الصراع السوداني مجرد محاولات كاذبة لتوظيفها في توسيع دائرة الصراع رصد : حسن اسحق خطاب رئيس المجلس الرئاسي محمد حمدان دقلو بمناسبة في الذكرى الحادي والسبعين لاستقلال السودان، بأعياد الميلاد ، يوم الجمعة 1 يناير 2027، وتوجه بالتحية الى الشعوب السودانية العظيمة التي لم تنكسر ارادتها رغم تعاقب […] The post حميدتي : ليس لدينا أي قوات في الأراضي الاثيوبية والحكومة في بورتسو",
+      "published_raw": "Sat, 02 Jan 2027 10:48:22 +0000",
+      "published_utc": "2027-01-02T10:48:22Z",
+      "published_date": "2027-01-02",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d8%ad%d9%85%d9%8a%d8%af%d8%aa%d9%8a-%d9%84%d9%8a%d8%b3-%d9%84%d8%af%d9%8a%d9%86%d8%a7-%d8%a3%d9%8a-%d9%82%d9%88%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%a7%d9%84/",
+      "geography": [
+        "Red Sea",
+        "Ethiopia"
+      ],
+      "topics": [
+        "Displacement and mobility"
+      ],
+      "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "048ae165d1da1c68",
+      "title": "وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين",
+      "excerpt": "مجموعة محامو الطوارئ : طائرة مسيرة تنفذ هجوم علي فندق الربوة بمدينة القضارف يسفر عن مقتل اربع اشخاص من ضمنهم مصور قناة الجزيرة الصحفي الطيب حسن الطيب متابعات : حسن اسحق أثار مقتل اربع اشخاص في فندق الربوة بولاية القضارف، من بينهم مصور قناة الجزيرة الطيب حسن الطيب، ردود أفعال متباينة، حيث أدانت مجموعة حقوقية […] The post وزارة الخارجية السودانية تنعي مصور قناة الجزيرة وتدين استهداف الإعلاميين والصحفيين appeared first ",
+      "published_raw": "Sat, 02 Jan 2027 10:46:38 +0000",
+      "published_utc": "2027-01-02T10:46:38Z",
+      "published_date": "2027-01-02",
+      "publisher": "Sudanile",
+      "source_feed": "Sudanile — Arabic",
+      "source_type": "Sudanese non-profit online newspaper",
+      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
+      "source_country": "Sudan",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://sudanile.com/",
+      "language": "Arabic",
+      "url": "https://sudanile.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d8%b9%d9%8a-%d9%85%d8%b5%d9%88%d8%b1-%d9%82%d9%86/",
+      "geography": [
+        "Gedaref"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
+      "update_stream": "regional"
+    },
+    {
+      "id": "18245a194ec72cd5",
+      "title": "Eritrea Alhaditha 02 January 2027",
+      "excerpt": "Eritrea Alhaditha 02 January 2027 Eritrea Alhaditha 02 January 2027",
+      "published_raw": "Sat, 02 Jan 2027 07:44:51 +0000",
+      "published_utc": "2027-01-02T07:44:51Z",
+      "published_date": "2027-01-02",
+      "publisher": "Shabait — Eritrea Ministry of Information",
+      "source_feed": "Shabait — English",
+      "source_type": "Official Eritrean state media",
+      "source_note": "Official government statements and state-published domestic news; not an independent source",
+      "source_country": "Eritrea",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://shabait.com/",
+      "language": "English",
+      "url": "https://shabait.com/2027/01/02/eritrea-alhaditha-02-january-2027/",
+      "geography": [
+        "Eritrea"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z"
+    },
+    {
+      "id": "370641d855381777",
+      "title": "Egypt refuses Ethiopian bid to drag it into Sudan rift",
+      "excerpt": "Egypt’s Foreign Ministry rejected Ethiopia’s attempts to implicate Cairo in its dispute with Sudan. Foreign Ministry spokesman Ambassador Nader Zaki told Asharq Al-Awsat that Addis Ababa is seeking to “distract” its citizens and divert attention from domestic issues and crises. Addis Ababa’s accusations and Cairo’s rebuttal The rebuke followed remarks by the director-general of Ethiopia’s National Intelligence … The ",
+      "published_raw": "Sat, 02 Jan 2027 04:20:34 +0000",
+      "published_utc": "2027-01-02T04:20:34Z",
+      "published_date": "2027-01-02",
+      "publisher": "Egypt Independent",
+      "source_feed": "Egypt Independent — RSS",
+      "source_type": "Egyptian independent news publisher",
+      "source_note": "Egypt-based English-language news outlet. Screened for explicit Eastern Sudan and cross-border conflict coverage.",
+      "source_country": "Egypt",
+      "publisher_region": "",
+      "international_monitoring": false,
+      "conflict_monitoring": true,
+      "source_website": "https://www.egyptindependent.com/",
+      "language": "English",
+      "url": "https://www.egyptindependent.com/egypt-refuses-ethiopian-bid-to-drag-it-into-sudan-rift/",
+      "geography": [
+        "Ethiopia",
+        "Sudan — other/unspecified"
+      ],
+      "topics": [],
+      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
+      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
+      "update_stream": "regional"
+    },
     {
       "id": "8d5fd76272d0b253",
       "title": "البرهان : نملك ادلة تثبت انطلاق الهجمات على القضارف والنيل الأزرق من اثيوبيا",
@@ -1379,7 +1575,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1412,7 +1608,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, Education, Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1439,7 +1635,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "d4370544b98e8357",
@@ -1466,7 +1662,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1493,7 +1689,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "88f90fe17dbf76b8",
@@ -1522,7 +1718,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "94713b1cab3f6aa2",
@@ -1550,7 +1746,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1579,7 +1775,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1607,7 +1803,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1637,7 +1833,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "09b88eae0e44f107",
@@ -1663,7 +1859,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "a9e89bc27e14f267",
@@ -1691,7 +1887,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "3b8b013fac731734",
@@ -1719,7 +1915,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "dbec6c31070779fc",
@@ -1745,7 +1941,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "1d77c7b8a273c1d1",
@@ -1778,7 +1974,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Red Sea, Ethiopia, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Protection. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -1806,7 +2002,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "5a8a0d0e7b840a24",
@@ -1832,7 +2028,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "ba4f13b30dc93490",
@@ -1858,7 +2054,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "28fdd8d0dd656d6d",
@@ -1884,7 +2080,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "5c4c7e276380dc3d",
@@ -1913,7 +2109,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Protection. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "61bbff77f1adb05a",
@@ -1942,7 +2138,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "39ff5969a647647b",
@@ -1971,7 +2167,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "c72019367a5ae8df",
@@ -2000,7 +2196,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "911c3454f42ed46e",
@@ -2026,7 +2222,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "61077a388b8d93f3",
@@ -2052,7 +2248,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "c622945f220efe32",
@@ -2082,7 +2278,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for WASH, Education, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "552cdbceddcdae86",
@@ -2113,7 +2309,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Red Sea, with topic signals for Displacement and mobility, Food security and nutrition, WASH, Humanitarian access and response. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2144,7 +2340,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for WASH, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2171,7 +2367,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "a07ed639bcdc09c8",
@@ -2199,7 +2395,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "9f3515f741d0b84d",
@@ -2227,7 +2423,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Education. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "107b366fc0bc7694",
@@ -2254,7 +2450,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2282,7 +2478,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2309,7 +2505,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "f7cce3f66de48860",
@@ -2335,7 +2531,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "96a5625408ffc39b",
@@ -2363,7 +2559,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2392,7 +2588,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "61641ea449a43965",
@@ -2419,37 +2615,8 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Red Sea, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
-    },
-    {
-      "id": "852601b808467e7f",
-      "title": "بيان صحفي: مؤسسة السودان العالمية تدشّن الموسوعة الرقمية للسودان (سودان لايف بيديا)",
-      "excerpt": "بيان صحفي: مؤسسة السودان العالمية تدشّن الموسوعة الرقمية للسودان (سودان لايف بيديا) مبادرة معرفية لحفظ ذاكرة السودان وصون تراثه وتعزيز البحث العلمي والتعليم واستشراف المستقبل 31 ديسمبر 2026 تعلن مؤسسة السودان العالمية عن التدشين الرسمي لمشروع «سودان لايف بيديا»، الموسوعة الرقمية للسودان، يوم الجمعة الموافق الأول من يناير 2027، الساعة التاسعة مساءً بتوقيت السودان عبر […] The post بيان صحفي: مؤسسة السودان العالمية تدشّ",
-      "published_raw": "Fri, 01 Jan 2027 11:17:56 +0000",
-      "published_utc": "2027-01-01T11:17:56Z",
-      "published_date": "2027-01-01",
-      "publisher": "Sudanile",
-      "source_feed": "Sudanile — Arabic",
-      "source_type": "Sudanese non-profit online newspaper",
-      "source_note": "Sudanese national and regional reporting, opinion and social coverage",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanile.com/",
-      "language": "Arabic",
-      "url": "https://sudanile.com/%d8%a8%d9%8a%d8%a7%d9%86-%d8%b5%d8%ad%d9%81%d9%8a-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%aa%d8%af%d8%b4%d9%91/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Displacement and mobility",
-        "Education"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility, Education. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
     },
     {
       "id": "d8d7bfa33872aeb3",
@@ -2477,7 +2644,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "74c868b3c4765f5d",
@@ -2503,7 +2670,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "c499a40d6b3982f3",
@@ -2530,7 +2697,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -2561,7 +2728,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Eritrea, Sudan — other/unspecified, with topic signals for Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2590,7 +2757,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for Protection. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "8bea8b8d3f09a65d",
@@ -2616,34 +2783,8 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
-    },
-    {
-      "id": "78fd5c437ebd2125",
-      "title": "Eritrea Alhaditha 31 December 2026",
-      "excerpt": "Eritrea Alhaditha 31 December 2026 Eritrea Alhaditha 31 December 2026",
-      "published_raw": "Thu, 31 Dec 2026 08:40:26 +0000",
-      "published_utc": "2026-12-31T08:40:26Z",
-      "published_date": "2026-12-31",
-      "publisher": "Shabait — Eritrea Ministry of Information",
-      "source_feed": "Shabait — English",
-      "source_type": "Official Eritrean state media",
-      "source_note": "Official government statements and state-published domestic news; not an independent source",
-      "source_country": "Eritrea",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://shabait.com/",
-      "language": "English",
-      "url": "https://shabait.com/2026/12/31/eritrea-alhaditha-31-december-2026/",
-      "geography": [
-        "Eritrea"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Eritrea, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
     },
     {
       "id": "b1522d22b52b36c7",
@@ -2671,7 +2812,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "784fb157d7e93626",
@@ -2699,7 +2840,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Food security and nutrition. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "8f3a85b39c99e897",
@@ -2726,7 +2867,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -2756,7 +2897,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2785,7 +2926,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Displacement and mobility. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "74e5c7f312acc720",
@@ -2815,7 +2956,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for Health and epidemics, Shelter and non-food items, Livelihoods and markets. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
+      "collected_at_utc": "2027-01-02T11:15:09Z"
     },
     {
       "id": "278ce01cb7646efc",
@@ -2842,7 +2983,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Gedaref, Ethiopia, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2872,7 +3013,7 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2900,7 +3041,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2928,7 +3069,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
     },
     {
@@ -2956,7 +3097,7 @@
       "topics": [],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "international"
     },
     {
@@ -2986,63 +3127,8 @@
       ],
       "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
       "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z",
+      "collected_at_utc": "2027-01-02T11:15:09Z",
       "update_stream": "regional"
-    },
-    {
-      "id": "edc49eb93767bb36",
-      "title": "Under Al-Burhan’s Chairmanship: Sudan Declares Ethiopia an Aggressor State, Citing Evidence of Attacks",
-      "excerpt": "Khartoum – Sudanhorizon Sudan’s Security and Defence Council on Sunday declared Ethiopia an “aggressor state” against Sudan, affirming that it possessed sufficient evidence to prove this and stressing that the country would take all necessary measures to protect its interests, safeguard its sovereignty, and defend its territory and people. The announcement followed the council’s regular […] Khartoum – Sudanhorizon Su",
-      "published_raw": "Sun, 27 Dec 2026 17:53:59 +0000",
-      "published_utc": "2026-12-27T17:53:59Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/under-al-burhans-chairmanship-sudan-declares-ethiopia-an-aggressor-state-citing-evidence-of-attacks/",
-      "geography": [
-        "Ethiopia",
-        "Sudan — other/unspecified"
-      ],
-      "topics": [
-        "Shelter and non-food items"
-      ],
-      "automated_note": "Automated screening identified possible relevance to Ethiopia, Sudan — other/unspecified, with topic signals for Shelter and non-food items. This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
-    },
-    {
-      "id": "4edc55ff1be3e62a",
-      "title": "Finance Ministry Approves 2027 State Budget Draft and Refers It to Cabinet",
-      "excerpt": "Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the draft state budget for the 2027 fiscal year, paving the way for its submission to the Council of Ministers to complete the approval process. Finance Minister Dr Jibril Ibrahim announced the decision while chairing a meeting of the Higher Budget Preparation Committee at the […] Khartoum – Sudanhorizon The Ministry of Finance on Sunday approved the ",
-      "published_raw": "Sun, 27 Dec 2026 17:50:56 +0000",
-      "published_utc": "2026-12-27T17:50:56Z",
-      "published_date": "2026-12-27",
-      "publisher": "Sudan Horizon",
-      "source_feed": "Sudan Horizon — English",
-      "source_type": "Sudanese news publisher",
-      "source_note": "Sudanese public affairs, economy and regional reporting; statements remain attributed",
-      "source_country": "Sudan",
-      "publisher_region": "",
-      "international_monitoring": false,
-      "conflict_monitoring": true,
-      "source_website": "https://sudanhorizon.com/",
-      "language": "English",
-      "url": "https://sudanhorizon.com/finance-ministry-approves-2027-state-budget-draft-and-refers-it-to-cabinet/",
-      "geography": [
-        "Sudan — other/unspecified"
-      ],
-      "topics": [],
-      "automated_note": "Automated screening identified possible relevance to Sudan — other/unspecified, with topic signals for humanitarian context (topic not classified). This is a discovery label, not independent verification.",
-      "editorial_status": "PRELIMINARY — REQUIRES ANALYST REVIEW",
-      "collected_at_utc": "2027-01-02T03:15:33Z"
     }
   ]
 }
